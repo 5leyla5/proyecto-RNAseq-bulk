@@ -4,7 +4,7 @@
 
 **Entrega Parcial 1:** 19 de noviembre de 2026  
 **Corte de metadatos GDC:** 16 de noviembre de 2026  
-**Estado actualizado al 19 de noviembre de 2026:** objetivo A (acceso y QC inicial) y E/01–E/05 (cohorte, clínica, piloto, descarga verificada y QC descriptivo bulk) ejecutados. **La deconvolución celular no se ha ejecutado.**
+**Estado actualizado al 1 de diciembre de 2026:** objetivo A (acceso y QC inicial) y E/01–E/05 (cohorte, clínica, piloto, descarga verificada y QC descriptivo bulk) ejecutados. **La deconvolución celular no se ha ejecutado.**
 **Responsable:** Leyla Victoria Saavedra Quinteros · Estudiante del Magíster en Informática Médica, Universidad de Chile  
 **Repositorio:** https://github.com/5leyla5/proyecto-RNAseq-bulk
 
@@ -45,7 +45,7 @@
 - **Entradas locales:** `data/raw/TCGA_BRCA/gdc_sample_sheet.tsv`, `gdc_manifest.txt` y `cohort_TCGA_BRCA_LSQ.2026-11-16.tsv`; archivos clínicos correctos de **TCGA-BRCA** en `data/raw/TCGA_BRCA/clinical/` y archivos de biospecimen en `data/raw/TCGA_BRCA/biospecimen/`. No mezclar con una exportación previa de `TCGA-CESC`.
 - **Unidad clínica:** un `Case ID` = un paciente. **Unidad de expresión:** una muestra/archivo STAR Counts seleccionado por paciente. Un paciente con varios archivos no se contabiliza varias veces como individuo independiente.
 - **Inventario:** 1.111 archivos STAR Counts, 1.106 `Sample ID` distintos y **1.095 pacientes** distintos; 11 pacientes tienen múltiples archivos (16 archivos adicionales frente al número de pacientes).
-- **Estado:** metadatos y clínica validados; 50 matrices del piloto descargadas e íntegras; lectura y QC descriptivo E/05 ejecutados. La cohorte ampliada de **1.093 archivos** fue descargada en Windows y verificada íntegramente mediante MD5. El QC de expresión de los 1.093 archivos y su transferencia a Kutral siguen pendientes.
+- **Estado:** metadatos y clínica validados; 50 matrices del piloto descargadas e íntegras; lectura y QC descriptivo E/05 ejecutados. La cohorte ampliada de **1.093 archivos** fue descargada en Windows y verificada íntegramente mediante MD5. Los 1.093 archivos se transfirieron a Kutral mediante SCP. La verificación MD5 y el QC se ejecutaron mediante Slurm (E/09-E/12).
 
 ## 3. Cohortes y tabla preliminar para la Entrega 1
 
@@ -85,7 +85,7 @@ Evidencias: [`01_resumen_TCGA_BRCA.csv`](docs/E_Analisis_Bulk/01_cohorte/01_resu
 3. Seleccionar aleatoriamente 50 pacientes con **`set.seed(20261116)`** en E/01. El piloto no se estratifica ni se elige con base en estadio.
 4. E/03 comprueba la coincidencia exacta de los 50 `File ID` con E/01 y el estadio de los pacientes, **sin sustituir casos**.
 
-**Piloto comprobado:** 50 pacientes / 50 archivos de tumor primario; **34 OCT, 16 Unknown y 0 FFPE**; estadio **I: 6, II: 33, III: 10, IV: 1**. El piloto sirve para **factibilidad técnica**, no tiene potencia para inferencias por estadio. La cohorte ampliada de 1.093 pacientes no FFPE ya fue descargada y verificada por MD5; su QC de expresión permanece pendiente.
+**Piloto comprobado:** 50 pacientes / 50 archivos de tumor primario; **34 OCT, 16 Unknown y 0 FFPE**; estadio **I: 6, II: 33, III: 10, IV: 1**. El piloto sirve para **factibilidad técnica**, no tiene potencia para inferencias por estadio. La cohorte ampliada de 1.093 pacientes no FFPE ya fue descargada y verificada por MD5; su QC de expresión se completó en Kutral, sin exclusiones.
 
 Evidencias: [`01_resumen_piloto.csv`](docs/E_Analisis_Bulk/03_piloto/01_resumen_piloto.csv), [`02_estadios_piloto.csv`](docs/E_Analisis_Bulk/03_piloto/02_estadios_piloto.csv), [`03_manifest_piloto_50_FINAL.txt`](docs/E_Analisis_Bulk/03_piloto/03_manifest_piloto_50_FINAL.txt), [`04_criterios_piloto.md`](docs/E_Analisis_Bulk/03_piloto/04_criterios_piloto.md).
 
@@ -131,6 +131,21 @@ El script [`05_leer_QC_expresion_TCGA_BRCA.R`](scripts/E_Analisis_Bulk/05_leer_Q
 Evidencias: [`01_resumen_E05.csv`](docs/E_Analisis_Bulk/05_expresion/01_resumen_E05.csv), [`02_estadisticos_QC.csv`](docs/E_Analisis_Bulk/05_expresion/02_estadisticos_QC.csv), [`03_correspondencia_genes_GSE176078.csv`](docs/E_Analisis_Bulk/05_expresion/03_correspondencia_genes_GSE176078.csv), [`04_metodologia_E05.md`](docs/E_Analisis_Bulk/05_expresion/04_metodologia_E05.md) y [`05_sessionInfo.txt`](docs/E_Analisis_Bulk/05_expresion/05_sessionInfo.txt).
 
 Figuras: [distribución de conteos](figures/E_Analisis_Bulk/05_expresion/01_conteos_por_muestra_hist.png) y [genes detectados](figures/E_Analisis_Bulk/05_expresion/02_genes_detectados_hist.png).
+
+### 4.3 QC de la cohorte completa TCGA-BRCA (E/09-E/12)
+
+**Fecha:** 1 de diciembre de 2026. **Entorno:** Kutral, mediante Slurm.
+
+- E/09: 1.093/1.093 archivos con MD5 correcto.
+- E/10: 1.093 matrices STAR Counts leidas; 60.660 genes por muestra.
+- E/11: 55 muestras con al menos una alerta exploratoria (3 x IQR).
+- E/12: 29/679 OCT y 26/414 Unknown con alertas.
+- No se excluyeron muestras. Las alertas no equivalen a fallas confirmadas.
+- La deconvolucion, validacion por pseudobulk y armonizacion genica siguen pendientes.
+
+Evidencias: `docs/E_Analisis_Bulk/09_integridad_hpc/` a
+`docs/E_Analisis_Bulk/12_auditoria_preservacion/`.
+Scripts: `scripts/E_Analisis_Bulk/09_*` a `12_*`.
 
 ## 5. Entorno de trabajo y reproducibilidad
 
@@ -251,7 +266,8 @@ Revisar los scripts disponibles bajo `scripts/A_Analisis_SingleCell/` y los regi
 | **E/01–E/03. Cohorte TCGA** | Selección, clínica y manifiesto de 50 pacientes | **Ejecutado** |
 | **E/04. Descarga y MD5** | Obtener y auditar los 50 archivos STAR Counts | **Ejecutado y verificado** |
 | **E/05. QC bulk** | Lectura de 50 matrices, QC descriptivo y solapamiento preliminar de símbolos | **Ejecutado en el piloto** |
-| **E/06–E/08. Cohorte completa** | 1.093 archivos seleccionados, descargados y validados por MD5 en Windows | **Integridad completa; QC pendiente** |
+| **E/06–E/08. Cohorte completa** | 1.093 archivos seleccionados, descargados y validados por MD5 en Windows | **Ejecutado** |
+| **E/09–E/12. Integridad y QC HPC** | 1.093 matrices procesadas; 55 alertas exploratorias, sin exclusiones | **Ejecutado en Kutral** |
 | **E posterior. Aplicación** | Armonizar genes, aplicar referencia validada a TCGA-BRCA | **Pendiente** |
 | **F. Discusión** | Sesgos, validez, alcance y limitaciones | **Pendiente** |
 
