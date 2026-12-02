@@ -1,0 +1,3 @@
+"alternativa","n_genes","n_celulas","n_donantes","normalizacion","factor_escala","seleccion","semilla"
+"HVG_2000",2000,100064,26,"LogNormalize",10000,"vst",42
+"HVG_3000",3000,100064,26,"LogNormalize",10000,"vst",42

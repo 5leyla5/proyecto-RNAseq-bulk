@@ -1,0 +1,10 @@
+tipo_celular,concordancia_pc20_pct,concordancia_pc12_pct,diferencia_puntos_porcentuales
+B-cells,92.389,0.0,-92.389
+CAFs,94.417,93.762,-0.654
+Cancer Epithelial,99.673,99.306,-0.368
+Endothelial,99.316,99.356,0.039
+Myeloid,95.225,95.545,0.32
+Normal Epithelial,71.757,71.504,-0.253
+PVL,98.801,98.967,0.166
+Plasmablasts,96.198,96.084,-0.114
+T-cells,98.327,98.532,0.204

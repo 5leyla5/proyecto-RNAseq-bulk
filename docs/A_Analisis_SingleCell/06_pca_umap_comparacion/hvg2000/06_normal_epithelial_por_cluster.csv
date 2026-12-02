@@ -1,0 +1,15 @@
+"Cluster","Tipo","Freq","tipo_dominante","coincide_dominante"
+"17","Normal Epithelial",2029,"Normal Epithelial",TRUE
+"11","Normal Epithelial",1172,"Cancer Epithelial",FALSE
+"21","Normal Epithelial",1096,"Normal Epithelial",TRUE
+"18","Normal Epithelial",30,"Cancer Epithelial",FALSE
+"7","Normal Epithelial",9,"Cancer Epithelial",FALSE
+"14","Normal Epithelial",3,"Cancer Epithelial",FALSE
+"15","Normal Epithelial",3,"Cancer Epithelial",FALSE
+"28","Normal Epithelial",3,"Cancer Epithelial",FALSE
+"0","Normal Epithelial",2,"T-cells",FALSE
+"13","Normal Epithelial",2,"Cancer Epithelial",FALSE
+"23","Normal Epithelial",2,"Cancer Epithelial",FALSE
+"8","Normal Epithelial",2,"Cancer Epithelial",FALSE
+"25","Normal Epithelial",1,"Cancer Epithelial",FALSE
+"6","Normal Epithelial",1,"T-cells",FALSE

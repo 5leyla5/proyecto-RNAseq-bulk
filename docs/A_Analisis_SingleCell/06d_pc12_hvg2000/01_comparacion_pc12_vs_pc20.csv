@@ -1,0 +1,3 @@
+"configuracion","n_celulas","n_clusters","concordancia_dominante_tipo_pct","concordancia_dominante_donante_pct","clusters_100cel_80pct_un_donante","normal_en_clusters_dominados_cancer"
+"HVG2000_PC20_original",100064,32,96.779,44.816,12,1227
+"HVG2000_PC12_nuevo",100064,28,93.786,41.336,9,1240

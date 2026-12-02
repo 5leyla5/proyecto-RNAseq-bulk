@@ -4,7 +4,7 @@
 
 **Entrega Parcial 1:** 19 de noviembre de 2026  
 **Corte de metadatos GDC:** 16 de noviembre de 2026  
-**Estado actualizado al 1 de diciembre de 2026:** objetivo A (acceso y QC inicial) y E/01–E/05 (cohorte, clínica, piloto, descarga verificada y QC descriptivo bulk) ejecutados. **La deconvolución celular no se ha ejecutado.**
+**Estado actualizado al 2 de diciembre de 2026:** A/01–A/06 ejecutados (QC, normalización, PCA/UMAP y comparación HVG/PC); A/07 (marcadores) pendiente. E/01–E/12 ejecutados para la cohorte TCGA-BRCA. **La deconvolución celular no se ha ejecutado.**
 **Responsable:** Leyla Victoria Saavedra Quinteros · Estudiante del Magíster en Informática Médica, Universidad de Chile  
 **Repositorio:** https://github.com/5leyla5/proyecto-RNAseq-bulk
 
@@ -147,6 +147,12 @@ Evidencias: `docs/E_Analisis_Bulk/09_integridad_hpc/` a
 `docs/E_Analisis_Bulk/12_auditoria_preservacion/`.
 Scripts: `scripts/E_Analisis_Bulk/09_*` a `12_*`.
 
+### 4.4 Cierre exploratorio scRNA-seq A/05–A/06 (2 de diciembre de 2026)
+
+Se compararon **2.000 y 3.000 HVG** y **12 frente a 20 PC**. La configuración principal es **2.000 HVG + 20 PC**: 100.064 células, 32 clústeres y 96,779 % de concordancia descriptiva con el tipo dominante de cada clúster. Con 12 PC la concordancia bajó a 93,786 % y 2.977 B-cells quedaron en un clúster dominado por T-cells; las diferencias de 2.000 a 3.000 HVG fueron pequeñas. Estos valores **no miden precisión de deconvolución**.
+
+La justificación y el inventario reproducible se documentan en [DECISION_FINAL_A06.md](docs/A_Analisis_SingleCell/06_pca_umap_comparacion/DECISION_FINAL_A06.md). Las figuras finales están en `figures/A_Analisis_SingleCell/06c_figuras_finales_hvg2000/`. A/07 (marcadores celulares) sigue pendiente.
+
 ## 5. Entorno de trabajo y reproducibilidad
 
 | Componente | Versión / implementación observada |
@@ -257,9 +263,9 @@ Revisar los scripts disponibles bajo `scripts/A_Analisis_SingleCell/` y los regi
 
 ## 7. Flujo de análisis A–F y estado actual
 
-| Objetivo | Trabajo | Estado al 19-11-2026 |
+| Objetivo | Trabajo | Estado al 02-12-2026 |
 |---|---|---|
-| **A. scRNA-seq** | Acceso, carga, controles y QC inicial GSE176078 | **Ejecutado:** QC descriptivo inicial |
+| **A. scRNA-seq** | QC, normalización, PCA y UMAP; comparación de 2.000/3.000 HVG y 12/20 PC | **A/01–A/06 ejecutados; A/07 pendiente** |
 | **B. Referencia celular** | Separar donantes antes de selección de genes y construir perfiles celulares | **Pendiente** |
 | **C. Pseudobulk y deconvolución** | Crear mezclas de donantes reservados; NNLS/MuSiC y comparador basal | **Pendiente** |
 | **D. Evaluación** | MAE, RMSE y errores por tipo celular, evitando pseudorreplicación | **Pendiente** |

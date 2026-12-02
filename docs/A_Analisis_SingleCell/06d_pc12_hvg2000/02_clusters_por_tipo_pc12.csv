@@ -1,0 +1,253 @@
+"Cluster","Tipo","Freq"
+"0","B-cells",33
+"1","B-cells",2977
+"10","B-cells",27
+"11","B-cells",8
+"12","B-cells",0
+"13","B-cells",2
+"14","B-cells",0
+"15","B-cells",0
+"16","B-cells",1
+"17","B-cells",14
+"18","B-cells",0
+"19","B-cells",0
+"2","B-cells",8
+"20","B-cells",0
+"21","B-cells",38
+"22","B-cells",36
+"23","B-cells",0
+"24","B-cells",4
+"25","B-cells",0
+"26","B-cells",0
+"27","B-cells",0
+"3","B-cells",0
+"4","B-cells",24
+"5","B-cells",2
+"6","B-cells",1
+"7","B-cells",0
+"8","B-cells",0
+"9","B-cells",31
+"0","CAFs",3
+"1","CAFs",19
+"10","CAFs",0
+"11","CAFs",0
+"12","CAFs",0
+"13","CAFs",0
+"14","CAFs",0
+"15","CAFs",0
+"16","CAFs",0
+"17","CAFs",0
+"18","CAFs",0
+"19","CAFs",0
+"2","CAFs",3
+"20","CAFs",21
+"21","CAFs",20
+"22","CAFs",0
+"23","CAFs",0
+"24","CAFs",0
+"25","CAFs",0
+"26","CAFs",0
+"27","CAFs",0
+"3","CAFs",6163
+"4","CAFs",1
+"5","CAFs",341
+"6","CAFs",1
+"7","CAFs",0
+"8","CAFs",0
+"9","CAFs",1
+"0","Cancer Epithelial",8
+"1","Cancer Epithelial",4
+"10","Cancer Epithelial",1
+"11","Cancer Epithelial",2147
+"12","Cancer Epithelial",2152
+"13","Cancer Epithelial",15
+"14","Cancer Epithelial",1893
+"15","Cancer Epithelial",1664
+"16","Cancer Epithelial",1471
+"17","Cancer Epithelial",7
+"18","Cancer Epithelial",1166
+"19","Cancer Epithelial",1
+"2","Cancer Epithelial",3
+"20","Cancer Epithelial",954
+"21","Cancer Epithelial",505
+"22","Cancer Epithelial",0
+"23","Cancer Epithelial",1
+"24","Cancer Epithelial",33
+"25","Cancer Epithelial",355
+"26","Cancer Epithelial",1
+"27","Cancer Epithelial",22
+"3","Cancer Epithelial",36
+"4","Cancer Epithelial",0
+"5","Cancer Epithelial",54
+"6","Cancer Epithelial",3986
+"7","Cancer Epithelial",4023
+"8","Cancer Epithelial",3981
+"9","Cancer Epithelial",6
+"0","Endothelial",2
+"1","Endothelial",4
+"10","Endothelial",0
+"11","Endothelial",0
+"12","Endothelial",0
+"13","Endothelial",0
+"14","Endothelial",0
+"15","Endothelial",0
+"16","Endothelial",0
+"17","Endothelial",20
+"18","Endothelial",1
+"19","Endothelial",0
+"2","Endothelial",7088
+"20","Endothelial",1
+"21","Endothelial",1
+"22","Endothelial",0
+"23","Endothelial",468
+"24","Endothelial",0
+"25","Endothelial",0
+"26","Endothelial",0
+"27","Endothelial",0
+"3","Endothelial",1
+"4","Endothelial",1
+"5","Endothelial",2
+"6","Endothelial",0
+"7","Endothelial",1
+"8","Endothelial",0
+"9","Endothelial",15
+"0","Myeloid",14
+"1","Myeloid",328
+"10","Myeloid",1
+"11","Myeloid",3
+"12","Myeloid",3
+"13","Myeloid",0
+"14","Myeloid",0
+"15","Myeloid",0
+"16","Myeloid",1
+"17","Myeloid",29
+"18","Myeloid",0
+"19","Myeloid",0
+"2","Myeloid",39
+"20","Myeloid",1
+"21","Myeloid",7
+"22","Myeloid",0
+"23","Myeloid",0
+"24","Myeloid",392
+"25","Myeloid",0
+"26","Myeloid",1
+"27","Myeloid",0
+"3","Myeloid",1
+"4","Myeloid",5851
+"5","Myeloid",2
+"6","Myeloid",0
+"7","Myeloid",1
+"8","Myeloid",0
+"9","Myeloid",3001
+"0","Normal Epithelial",1
+"1","Normal Epithelial",0
+"10","Normal Epithelial",0
+"11","Normal Epithelial",16
+"12","Normal Epithelial",10
+"13","Normal Epithelial",2025
+"14","Normal Epithelial",0
+"15","Normal Epithelial",7
+"16","Normal Epithelial",11
+"17","Normal Epithelial",0
+"18","Normal Epithelial",0
+"19","Normal Epithelial",1089
+"2","Normal Epithelial",0
+"20","Normal Epithelial",1
+"21","Normal Epithelial",0
+"22","Normal Epithelial",0
+"23","Normal Epithelial",0
+"24","Normal Epithelial",0
+"25","Normal Epithelial",2
+"26","Normal Epithelial",0
+"27","Normal Epithelial",0
+"3","Normal Epithelial",0
+"4","Normal Epithelial",0
+"5","Normal Epithelial",0
+"6","Normal Epithelial",1178
+"7","Normal Epithelial",5
+"8","Normal Epithelial",10
+"9","Normal Epithelial",0
+"0","Plasmablasts",2
+"1","Plasmablasts",57
+"10","Plasmablasts",2581
+"11","Plasmablasts",15
+"12","Plasmablasts",0
+"13","Plasmablasts",0
+"14","Plasmablasts",0
+"15","Plasmablasts",1
+"16","Plasmablasts",0
+"17","Plasmablasts",34
+"18","Plasmablasts",0
+"19","Plasmablasts",1
+"2","Plasmablasts",5
+"20","Plasmablasts",0
+"21","Plasmablasts",1
+"22","Plasmablasts",805
+"23","Plasmablasts",0
+"24","Plasmablasts",0
+"25","Plasmablasts",0
+"26","Plasmablasts",0
+"27","Plasmablasts",0
+"3","Plasmablasts",0
+"4","Plasmablasts",0
+"5","Plasmablasts",6
+"6","Plasmablasts",7
+"7","Plasmablasts",5
+"8","Plasmablasts",4
+"9","Plasmablasts",0
+"0","PVL",0
+"1","PVL",2
+"10","PVL",0
+"11","PVL",1
+"12","PVL",0
+"13","PVL",0
+"14","PVL",0
+"15","PVL",0
+"16","PVL",0
+"17","PVL",0
+"18","PVL",0
+"19","PVL",3
+"2","PVL",2
+"20","PVL",11
+"21","PVL",1
+"22","PVL",0
+"23","PVL",16
+"24","PVL",0
+"25","PVL",0
+"26","PVL",0
+"27","PVL",0
+"3","PVL",16
+"4","PVL",4
+"5","PVL",5367
+"6","PVL",0
+"7","PVL",0
+"8","PVL",0
+"9","PVL",0
+"0","T-cells",28740
+"1","T-cells",4425
+"10","T-cells",19
+"11","T-cells",10
+"12","T-cells",4
+"13","T-cells",4
+"14","T-cells",0
+"15","T-cells",2
+"16","T-cells",0
+"17","T-cells",1377
+"18","T-cells",1
+"19","T-cells",4
+"2","T-cells",23
+"20","T-cells",4
+"21","T-cells",359
+"22","T-cells",13
+"23","T-cells",0
+"24","T-cells",8
+"25","T-cells",0
+"26","T-cells",155
+"27","T-cells",0
+"3","T-cells",8
+"4","T-cells",1
+"5","T-cells",10
+"6","T-cells",13
+"7","T-cells",4
+"8","T-cells",3
+"9","T-cells",27
