@@ -1,0 +1,11 @@
+"preservacion","indicador","n_muestras","n_con_flag","porcentaje_con_flag"
+"OCT","al_menos_un_flag",679,29,4.27098674521355
+"OCT","flag_total_conteos_genicos",679,0,0
+"OCT","flag_genes_con_conteos_positivos",679,1,0.147275405007364
+"OCT","flag_genes_con_10_o_mas_conteos",679,0,0
+"OCT","flag_porcentaje_conteos_protein_coding",679,28,4.12371134020619
+"Unknown","al_menos_un_flag",414,26,6.28019323671498
+"Unknown","flag_total_conteos_genicos",414,0,0
+"Unknown","flag_genes_con_conteos_positivos",414,6,1.44927536231884
+"Unknown","flag_genes_con_10_o_mas_conteos",414,5,1.20772946859903
+"Unknown","flag_porcentaje_conteos_protein_coding",414,25,6.03864734299517
