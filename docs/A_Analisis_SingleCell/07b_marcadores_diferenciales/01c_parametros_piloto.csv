@@ -1,0 +1,2 @@
+"modo","muestra","n_genes_entrada","n_clusters","n_celulas_originales","min_pct","logfc_threshold","only_pos","max_cells_per_ident","semilla","prueba","capa","almacenamiento","densify","return_thresh","comparacion","segundos"
+"piloto","muestreo aleatorio por identidad dentro del test; 100064 celulas originales conservadas",27,32,100064,0,0,FALSE,500,42,"wilcox","RNA/data","row",FALSE,1,"cluster vs resto; no ajuste por donante",23.5

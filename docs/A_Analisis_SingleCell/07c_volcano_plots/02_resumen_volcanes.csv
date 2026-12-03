@@ -1,0 +1,6 @@
+"cluster","n_celulas_cluster_originales","n_celulas_resto_originales","max_celulas_por_grupo","n_genes_reportados","significativos_positivos","significativos_negativos","no_significativos_segun_umbrales","p_adj_igual_cero","segundos"
+"9",3447,96617,1500,29733,598,6458,22677,3,20.9
+"11",2521,97543,1500,29733,4703,1548,23482,2,21.3
+"19",1498,98566,1500,29733,3024,3142,23567,4,21.3
+"23",1028,99036,1500,29733,5715,2914,21104,4,21
+"26",469,99595,1500,29733,5770,1533,22430,0,20.7

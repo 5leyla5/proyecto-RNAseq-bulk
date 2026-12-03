@@ -1,0 +1,28 @@
+"grupo_biologico","gen","presente"
+"B-cells","MS4A1",TRUE
+"B-cells","CD79A",TRUE
+"B-cells","CD79B",TRUE
+"Plasmablasts","MZB1",TRUE
+"Plasmablasts","JCHAIN",TRUE
+"Plasmablasts","XBP1",TRUE
+"T-cells","CD3D",TRUE
+"T-cells","CD3E",TRUE
+"T-cells","TRAC",TRUE
+"Myeloid","LYZ",TRUE
+"Myeloid","LST1",TRUE
+"Myeloid","FCER1G",TRUE
+"CAFs","COL1A1",TRUE
+"CAFs","DCN",TRUE
+"CAFs","LUM",TRUE
+"Endothelial","PECAM1",TRUE
+"Endothelial","VWF",TRUE
+"Endothelial","KDR",TRUE
+"PVL","RGS5",TRUE
+"PVL","CSPG4",TRUE
+"PVL","PDGFRB",TRUE
+"Epithelial (compartidos normal/tumoral)","EPCAM",TRUE
+"Epithelial (compartidos normal/tumoral)","KRT8",TRUE
+"Epithelial (compartidos normal/tumoral)","KRT18",TRUE
+"Epithelial (heterogeneidad, no malignidad)","KRT19",TRUE
+"Epithelial (heterogeneidad, no malignidad)","KRT17",TRUE
+"Epithelial (heterogeneidad, no malignidad)","MKI67",TRUE

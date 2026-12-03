@@ -1,0 +1,2 @@
+"objeto_original","objeto_derivado","directorio_data_rowmajor","n_genes","n_celulas","n_clusters","orden_original","orden_derivado","validacion_submatriz","analisis_diferencial_ejecutado"
+"data/processed/GSE176078/seurat_a06_hvg2000.rds","data/processed/GSE176078/seurat_a07b_rowmajor_hvg2000.rds","data/processed/GSE176078/bpcells_data_rowmajor_hvg2000",29733,100064,32,"col","row","identica 5x5; tolerance=0",FALSE

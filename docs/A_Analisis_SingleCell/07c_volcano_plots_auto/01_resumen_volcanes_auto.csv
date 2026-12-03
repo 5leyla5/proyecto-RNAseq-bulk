@@ -1,0 +1,6 @@
+"cluster","genes_graficados","aumentado","disminuido","no_significativo","p_adj_cero","mayor_y_real_no_cero","y_censura_ceros","y_limite_automatico","escala_eje","archivo"
+9,29733,598,6458,22677,3,305.454270740791,331.699809798002,529.061196627814,"pseudo_log(sigma=6)","figures/A_Analisis_SingleCell/07c_volcano_plots_auto/01_volcano_cluster_09_auto.png"
+11,29733,4703,1548,23482,2,314.203261279612,331.699809798002,529.061196627814,"pseudo_log(sigma=6)","figures/A_Analisis_SingleCell/07c_volcano_plots_auto/01_volcano_cluster_11_auto.png"
+19,29733,3024,3142,23567,4,315.904580760002,331.699809798002,529.061196627814,"pseudo_log(sigma=6)","figures/A_Analisis_SingleCell/07c_volcano_plots_auto/01_volcano_cluster_19_auto.png"
+23,29733,5715,2914,21104,4,300.85339599123,331.699809798002,529.061196627814,"pseudo_log(sigma=6)","figures/A_Analisis_SingleCell/07c_volcano_plots_auto/01_volcano_cluster_23_auto.png"
+26,29733,5770,1533,22430,0,312.207311311767,331.699809798002,529.061196627814,"pseudo_log(sigma=6)","figures/A_Analisis_SingleCell/07c_volcano_plots_auto/01_volcano_cluster_26_auto.png"

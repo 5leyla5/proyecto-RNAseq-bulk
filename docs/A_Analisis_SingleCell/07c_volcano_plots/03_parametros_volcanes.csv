@@ -1,0 +1,2 @@
+"objeto","contrastes","ensayo","capa","formato_data","test","only_pos","min_pct","logfc_threshold_test","max_cells_per_ident","random_seed","densify","ajuste_p","umbral_p_ajustado_grafico","umbral_abs_log2FC_grafico","limite_visual_menos_log10_p","correccion_por_donante"
+"data/processed/GSE176078/seurat_a07b_rowmajor_hvg2000.rds","9;11;19;23;26","RNA","data","BPCells row-major","wilcox",FALSE,0,0,1500,42,FALSE,"Bonferroni de Seurat",0.05,0.25,50,FALSE

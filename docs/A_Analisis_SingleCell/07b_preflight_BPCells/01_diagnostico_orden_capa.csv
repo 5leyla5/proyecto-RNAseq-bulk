@@ -1,0 +1,2 @@
+"entrada","n_genes","n_celulas","n_clusters","clase_data","es_BPCells_IterableMatrix","orden_almacenamiento","destino"
+"data/processed/GSE176078/seurat_a06_hvg2000.rds",29733,100064,32,"RenameDims",TRUE,"col","diagnostico previo a FindAllMarkers; no DE ejecutado"

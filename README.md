@@ -4,7 +4,7 @@
 
 **Entrega Parcial 1:** 19 de noviembre de 2026  
 **Corte de metadatos GDC:** 16 de noviembre de 2026  
-**Estado actualizado al 2 de diciembre de 2026:** A/01–A/06 ejecutados (QC, normalización, PCA/UMAP y comparación HVG/PC); A/07 (marcadores) pendiente. E/01–E/12 ejecutados para la cohorte TCGA-BRCA. **La deconvolución celular no se ha ejecutado.**
+**Estado actualizado al 3 de diciembre de 2026:** A/01–A/07 ejecutados (QC, normalización, PCA/UMAP, marcadores, heatmaps y volcano plots); A/08 (evaluación de resolución de clustering) pendiente. E/01–E/12 ejecutados para la cohorte TCGA-BRCA. **La partición definitiva por donantes, la referencia, el pseudobulk, NNLS/MuSiC y la validación no se han ejecutado.**
 **Responsable:** Leyla Victoria Saavedra Quinteros · Estudiante del Magíster en Informática Médica, Universidad de Chile  
 **Repositorio:** https://github.com/5leyla5/proyecto-RNAseq-bulk
 

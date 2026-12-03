@@ -1,0 +1,2 @@
+"n_clusters","n_asociaciones","n_genes_unicos","n_celulas_graficadas","max_por_cluster","semilla","min_pct_DE","logfc_threshold_DE","max_cells_per_ident_DE","p_adj_top3_max","log2FC_top3_min","delta_pct_top3_min","comparacion","expresion_heatmap"
+32,96,80,1572,50,42,0.1,0.25,1500,0.05,0.5,0.1,"cluster vs resto; sin ajuste por donante","z-score en submuestra, no conteos UMI ni pseudobulk"
