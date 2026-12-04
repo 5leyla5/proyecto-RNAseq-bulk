@@ -4,7 +4,7 @@
 
 **Entrega Parcial 1:** 19 de noviembre de 2026  
 **Corte de metadatos GDC:** 16 de noviembre de 2026  
-**Estado actualizado al 3 de diciembre de 2026:** A/01–A/07 ejecutados (QC, normalización, PCA/UMAP, marcadores, heatmaps y volcano plots); A/08 (evaluación de resolución de clustering) pendiente. E/01–E/12 ejecutados para la cohorte TCGA-BRCA. **La partición definitiva por donantes, la referencia, el pseudobulk, NNLS/MuSiC y la validación no se han ejecutado.**
+**Estado actualizado al 4 de diciembre de 2026:** A/01-A/08 completados. Resolucion final exploratoria 0.2, con 24 clusters. E/01-E/12 ejecutados para la cohorte TCGA-BRCA. **La particion definitiva por donantes, la referencia, el pseudobulk, NNLS/MuSiC y la validacion no se han ejecutado.**
 **Responsable:** Leyla Victoria Saavedra Quinteros · Estudiante del Magíster en Informática Médica, Universidad de Chile  
 **Repositorio:** https://github.com/5leyla5/proyecto-RNAseq-bulk
 
@@ -151,7 +151,76 @@ Scripts: `scripts/E_Analisis_Bulk/09_*` a `12_*`.
 
 Se compararon **2.000 y 3.000 HVG** y **12 frente a 20 PC**. La configuración principal es **2.000 HVG + 20 PC**: 100.064 células, 32 clústeres y 96,779 % de concordancia descriptiva con el tipo dominante de cada clúster. Con 12 PC la concordancia bajó a 93,786 % y 2.977 B-cells quedaron en un clúster dominado por T-cells; las diferencias de 2.000 a 3.000 HVG fueron pequeñas. Estos valores **no miden precisión de deconvolución**.
 
-La justificación y el inventario reproducible se documentan en [DECISION_FINAL_A06.md](docs/A_Analisis_SingleCell/06_pca_umap_comparacion/DECISION_FINAL_A06.md). Las figuras finales están en `figures/A_Analisis_SingleCell/06c_figuras_finales_hvg2000/`. A/07 (marcadores celulares) sigue pendiente.
+La justificación y el inventario reproducible se documentan en [DECISION_FINAL_A06.md](docs/A_Analisis_SingleCell/06_pca_umap_comparacion/DECISION_FINAL_A06.md). Las figuras finales están en `figures/A_Analisis_SingleCell/06c_figuras_finales_hvg2000/`. A/07 fue completado con la configuracion historica de resolucion 0.5.
+
+### 4.5 Evaluacion de resolucion y cierre del objetivo A
+
+**Fecha:** 4 de diciembre de 2026.
+
+**RUN_ID:** `windows_20261204_112143_2880`.
+
+Se compararon cuatro resoluciones sobre un grafo SNN fijo.
+Se conservaron 29.733 genes, 100.064 celulas y 26 donantes.
+Se utilizaron 2.000 HVG, 20 PC y semilla principal 42.
+
+| Resolucion | Clusters | Pureza ponderada | ARI medio | Decision |
+|---:|---:|---:|---:|---|
+| 0.2 | 24 | 96.789% | 0.997046 | Seleccionada |
+| 0.3 | 28 | 96.756% | 0.981003 | Sensibilidad |
+| 0.5 | 33 | 96.775% | 0.846319 | Historica |
+| 0.8 | 38 | 96.733% | 0.823231 | Exploratoria |
+
+**Decision:** resolucion 0.2 por estabilidad algoritmica,
+parsimonia y conservacion de los principales linajes.
+No implica superioridad predictiva demostrada.
+
+![UMAP final A08](figures/A_Analisis_SingleCell/08_comparacion_resoluciones/windows_20261204_112143_2880/08a_umap_r0.2.png)
+
+![Marcadores resolucion 0.2](figures/A_Analisis_SingleCell/08_comparacion_resoluciones/windows_20261204_112143_2880/08c_dotplot_0.2.png)
+
+#### Resultados y trazabilidad
+
+- [Comparacion cuantitativa](docs/A_Analisis_SingleCell/08_comparacion_resoluciones/windows_20261204_112143_2880/08b_resumen.csv)
+- [Estabilidad entre semillas](docs/A_Analisis_SingleCell/08_comparacion_resoluciones/windows_20261204_112143_2880/08c_ARI_semillas.csv)
+- [Estabilidad entre resoluciones](docs/A_Analisis_SingleCell/08_comparacion_resoluciones/windows_20261204_112143_2880/08c_ARI_resoluciones.csv)
+- [Caracterizacion de los 24 clusters](docs/A_Analisis_SingleCell/08_comparacion_resoluciones/windows_20261204_112143_2880/09_seleccion_final/01_caracterizacion_24_clusters.csv)
+- [Configuracion final](docs/A_Analisis_SingleCell/08_comparacion_resoluciones/windows_20261204_112143_2880/09_seleccion_final/07_configuracion_final_A.csv)
+- [Decision metodologica](docs/A_Analisis_SingleCell/08_comparacion_resoluciones/windows_20261204_112143_2880/09_seleccion_final/08_decision_metodologica.md)
+
+#### Contingencia computacional Windows
+
+Ante la indisponibilidad de Kutral, se reconstruyeron
+los objetos A05 y A06 en Windows/Positron.
+Se reutilizaron los 2.000 HVG originales.
+R 4.5.3, Seurat 5.6.0 y BPCells 0.3.1.
+
+La resolucion 0.5 produjo 32 clusters en Kutral
+y 33 clusters en Windows, con purezas ponderadas
+de 96.77906% y 96.77506%, respectivamente.
+No se afirma equivalencia de las asignaciones celulares.
+
+La reproduccion de A06 dentro del entorno local
+obtuvo ARI = 1 para la resolucion 0.5.
+
+Se conservaron intactos los resultados historicos.
+
+Objeto final local: `data/processed/GSE176078/A08/windows_20261204_112143_2880/seurat_a08_final_r02.rds`.
+
+Los objetos RDS y matrices BPCells no se publican en Git.
+
+#### Implicaciones para el objetivo B
+
+- Conservar las anotaciones originales `celltype_major`.
+- No utilizar los 24 clusters como clases automaticas.
+- Seleccionar genes informativos solo con entrenamiento.
+- Mantener independientes los donantes de evaluacion.
+- No utilizar la caracterizacion global A para
+  optimizar la referencia predictiva.
+
+La estabilidad se evaluo con tres semillas y grafo fijo.
+La pureza es relativa a las anotaciones originales.
+La validacion predictiva mediante pseudobulk sigue pendiente.
+
 
 ## 5. Entorno de trabajo y reproducibilidad
 
@@ -265,7 +334,7 @@ Revisar los scripts disponibles bajo `scripts/A_Analisis_SingleCell/` y los regi
 
 | Objetivo | Trabajo | Estado al 02-12-2026 |
 |---|---|---|
-| **A. scRNA-seq** | QC, normalización, PCA y UMAP; comparación de 2.000/3.000 HVG y 12/20 PC | **A/01–A/06 ejecutados; A/07 pendiente** |
+| **A. scRNA-seq** | QC, normalizacion, HVG, PCA, UMAP, marcadores y estabilidad del clustering | **A/01-A/08 completados; resolucion 0.2** |
 | **B. Referencia celular** | Separar donantes antes de selección de genes y construir perfiles celulares | **Pendiente** |
 | **C. Pseudobulk y deconvolución** | Crear mezclas de donantes reservados; NNLS/MuSiC y comparador basal | **Pendiente** |
 | **D. Evaluación** | MAE, RMSE y errores por tipo celular, evitando pseudorreplicación | **Pendiente** |

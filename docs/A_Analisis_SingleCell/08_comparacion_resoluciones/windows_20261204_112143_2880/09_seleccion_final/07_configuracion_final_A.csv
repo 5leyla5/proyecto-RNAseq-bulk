@@ -1,0 +1,2 @@
+"dataset","run_id","n_genes","n_cells","n_donors","n_celltypes","n_hvg","pcs_calculados","pcs_utilizados","resolution","n_clusters","algorithm","seed","graph","weighted_purity","ARI_mean","ARI_min","etiqueta_biologica","uso_clusters","seleccion_marcadores_B","objeto_final"
+"GSE176078","windows_20261204_112143_2880",29733,100064,26,9,2000,30,20,0.2,24,1,42,"RNA_snn",0.967890550047969,0.997046307543663,0.996460488906127,"celltype_major","Caracterizacion_exploratoria_A","Solo_donantes_train","data/processed/GSE176078/A08/windows_20261204_112143_2880/seurat_a08_final_r02.rds"

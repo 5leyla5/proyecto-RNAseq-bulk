@@ -1,0 +1,2 @@
+Windows: PCA recuperado desde A06a local.
+No se recalcularon ScaleData ni PCA en esta ejecucion.
