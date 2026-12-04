@@ -1,0 +1,460 @@
+"config_id","celltype_major","n_perfiles","genes_solicitados","genes_seleccionados"
+"U1_S1_N25","B-cells",13,25,25
+"U1_S1_N25","CAFs",18,25,25
+"U1_S1_N25","Cancer Epithelial",14,25,25
+"U1_S1_N25","Endothelial",18,25,25
+"U1_S1_N25","Myeloid",18,25,25
+"U1_S1_N25","Normal Epithelial",8,25,25
+"U1_S1_N25","Plasmablasts",8,25,25
+"U1_S1_N25","PVL",18,25,25
+"U1_S1_N25","T-cells",18,25,25
+"U25_S1_N25","B-cells",13,25,25
+"U25_S1_N25","CAFs",14,25,25
+"U25_S1_N25","Cancer Epithelial",14,25,25
+"U25_S1_N25","Endothelial",16,25,25
+"U25_S1_N25","Myeloid",18,25,25
+"U25_S1_N25","Normal Epithelial",4,25,25
+"U25_S1_N25","Plasmablasts",8,25,25
+"U25_S1_N25","PVL",16,25,25
+"U25_S1_N25","T-cells",18,25,25
+"U50_S1_N25","B-cells",9,25,25
+"U50_S1_N25","CAFs",10,25,25
+"U50_S1_N25","Cancer Epithelial",14,25,25
+"U50_S1_N25","Endothelial",14,25,25
+"U50_S1_N25","Myeloid",17,25,25
+"U50_S1_N25","Normal Epithelial",3,25,25
+"U50_S1_N25","Plasmablasts",7,25,25
+"U50_S1_N25","PVL",11,25,25
+"U50_S1_N25","T-cells",18,25,25
+"U1_S2_N25","B-cells",13,25,25
+"U1_S2_N25","CAFs",18,25,25
+"U1_S2_N25","Cancer Epithelial",14,25,25
+"U1_S2_N25","Endothelial",18,25,25
+"U1_S2_N25","Myeloid",18,25,25
+"U1_S2_N25","Normal Epithelial",8,25,25
+"U1_S2_N25","Plasmablasts",8,25,25
+"U1_S2_N25","PVL",18,25,25
+"U1_S2_N25","T-cells",18,25,25
+"U25_S2_N25","B-cells",13,25,25
+"U25_S2_N25","CAFs",14,25,25
+"U25_S2_N25","Cancer Epithelial",14,25,25
+"U25_S2_N25","Endothelial",16,25,25
+"U25_S2_N25","Myeloid",18,25,25
+"U25_S2_N25","Normal Epithelial",4,25,25
+"U25_S2_N25","Plasmablasts",8,25,25
+"U25_S2_N25","PVL",16,25,25
+"U25_S2_N25","T-cells",18,25,25
+"U50_S2_N25","B-cells",9,25,25
+"U50_S2_N25","CAFs",10,25,25
+"U50_S2_N25","Cancer Epithelial",14,25,25
+"U50_S2_N25","Endothelial",14,25,25
+"U50_S2_N25","Myeloid",17,25,25
+"U50_S2_N25","Normal Epithelial",3,25,25
+"U50_S2_N25","Plasmablasts",7,25,25
+"U50_S2_N25","PVL",11,25,25
+"U50_S2_N25","T-cells",18,25,25
+"U1_S3_N25","B-cells",13,25,25
+"U1_S3_N25","CAFs",18,25,25
+"U1_S3_N25","Cancer Epithelial",14,25,25
+"U1_S3_N25","Endothelial",18,25,25
+"U1_S3_N25","Myeloid",18,25,25
+"U1_S3_N25","Normal Epithelial",8,25,25
+"U1_S3_N25","Plasmablasts",8,25,25
+"U1_S3_N25","PVL",18,25,25
+"U1_S3_N25","T-cells",18,25,25
+"U25_S3_N25","B-cells",13,25,25
+"U25_S3_N25","CAFs",14,25,25
+"U25_S3_N25","Cancer Epithelial",14,25,25
+"U25_S3_N25","Endothelial",16,25,25
+"U25_S3_N25","Myeloid",18,25,25
+"U25_S3_N25","Normal Epithelial",4,25,25
+"U25_S3_N25","Plasmablasts",8,25,25
+"U25_S3_N25","PVL",16,25,25
+"U25_S3_N25","T-cells",18,25,25
+"U50_S3_N25","B-cells",9,25,25
+"U50_S3_N25","CAFs",10,25,25
+"U50_S3_N25","Cancer Epithelial",14,25,25
+"U50_S3_N25","Endothelial",14,25,25
+"U50_S3_N25","Myeloid",17,25,25
+"U50_S3_N25","Normal Epithelial",3,25,25
+"U50_S3_N25","Plasmablasts",7,25,25
+"U50_S3_N25","PVL",11,25,25
+"U50_S3_N25","T-cells",18,25,25
+"U1_S4_N25","B-cells",13,25,25
+"U1_S4_N25","CAFs",18,25,25
+"U1_S4_N25","Cancer Epithelial",14,25,25
+"U1_S4_N25","Endothelial",18,25,25
+"U1_S4_N25","Myeloid",18,25,25
+"U1_S4_N25","Normal Epithelial",8,25,25
+"U1_S4_N25","Plasmablasts",8,25,25
+"U1_S4_N25","PVL",18,25,25
+"U1_S4_N25","T-cells",18,25,25
+"U25_S4_N25","B-cells",13,25,25
+"U25_S4_N25","CAFs",14,25,25
+"U25_S4_N25","Cancer Epithelial",14,25,25
+"U25_S4_N25","Endothelial",16,25,25
+"U25_S4_N25","Myeloid",18,25,25
+"U25_S4_N25","Normal Epithelial",4,25,25
+"U25_S4_N25","Plasmablasts",8,25,25
+"U25_S4_N25","PVL",16,25,25
+"U25_S4_N25","T-cells",18,25,25
+"U50_S4_N25","B-cells",9,25,25
+"U50_S4_N25","CAFs",10,25,25
+"U50_S4_N25","Cancer Epithelial",14,25,25
+"U50_S4_N25","Endothelial",14,25,25
+"U50_S4_N25","Myeloid",17,25,25
+"U50_S4_N25","Normal Epithelial",3,25,25
+"U50_S4_N25","Plasmablasts",7,25,25
+"U50_S4_N25","PVL",11,25,25
+"U50_S4_N25","T-cells",18,25,25
+"U1_S1_N50","B-cells",13,50,50
+"U1_S1_N50","CAFs",18,50,50
+"U1_S1_N50","Cancer Epithelial",14,50,50
+"U1_S1_N50","Endothelial",18,50,50
+"U1_S1_N50","Myeloid",18,50,50
+"U1_S1_N50","Normal Epithelial",8,50,50
+"U1_S1_N50","Plasmablasts",8,50,50
+"U1_S1_N50","PVL",18,50,50
+"U1_S1_N50","T-cells",18,50,50
+"U25_S1_N50","B-cells",13,50,50
+"U25_S1_N50","CAFs",14,50,50
+"U25_S1_N50","Cancer Epithelial",14,50,50
+"U25_S1_N50","Endothelial",16,50,50
+"U25_S1_N50","Myeloid",18,50,50
+"U25_S1_N50","Normal Epithelial",4,50,50
+"U25_S1_N50","Plasmablasts",8,50,50
+"U25_S1_N50","PVL",16,50,50
+"U25_S1_N50","T-cells",18,50,50
+"U50_S1_N50","B-cells",9,50,50
+"U50_S1_N50","CAFs",10,50,50
+"U50_S1_N50","Cancer Epithelial",14,50,50
+"U50_S1_N50","Endothelial",14,50,50
+"U50_S1_N50","Myeloid",17,50,50
+"U50_S1_N50","Normal Epithelial",3,50,50
+"U50_S1_N50","Plasmablasts",7,50,50
+"U50_S1_N50","PVL",11,50,50
+"U50_S1_N50","T-cells",18,50,50
+"U1_S2_N50","B-cells",13,50,50
+"U1_S2_N50","CAFs",18,50,50
+"U1_S2_N50","Cancer Epithelial",14,50,50
+"U1_S2_N50","Endothelial",18,50,50
+"U1_S2_N50","Myeloid",18,50,50
+"U1_S2_N50","Normal Epithelial",8,50,50
+"U1_S2_N50","Plasmablasts",8,50,50
+"U1_S2_N50","PVL",18,50,50
+"U1_S2_N50","T-cells",18,50,50
+"U25_S2_N50","B-cells",13,50,50
+"U25_S2_N50","CAFs",14,50,50
+"U25_S2_N50","Cancer Epithelial",14,50,50
+"U25_S2_N50","Endothelial",16,50,50
+"U25_S2_N50","Myeloid",18,50,50
+"U25_S2_N50","Normal Epithelial",4,50,50
+"U25_S2_N50","Plasmablasts",8,50,50
+"U25_S2_N50","PVL",16,50,50
+"U25_S2_N50","T-cells",18,50,50
+"U50_S2_N50","B-cells",9,50,50
+"U50_S2_N50","CAFs",10,50,50
+"U50_S2_N50","Cancer Epithelial",14,50,50
+"U50_S2_N50","Endothelial",14,50,50
+"U50_S2_N50","Myeloid",17,50,50
+"U50_S2_N50","Normal Epithelial",3,50,50
+"U50_S2_N50","Plasmablasts",7,50,50
+"U50_S2_N50","PVL",11,50,50
+"U50_S2_N50","T-cells",18,50,50
+"U1_S3_N50","B-cells",13,50,50
+"U1_S3_N50","CAFs",18,50,50
+"U1_S3_N50","Cancer Epithelial",14,50,50
+"U1_S3_N50","Endothelial",18,50,50
+"U1_S3_N50","Myeloid",18,50,50
+"U1_S3_N50","Normal Epithelial",8,50,50
+"U1_S3_N50","Plasmablasts",8,50,50
+"U1_S3_N50","PVL",18,50,50
+"U1_S3_N50","T-cells",18,50,50
+"U25_S3_N50","B-cells",13,50,50
+"U25_S3_N50","CAFs",14,50,50
+"U25_S3_N50","Cancer Epithelial",14,50,50
+"U25_S3_N50","Endothelial",16,50,50
+"U25_S3_N50","Myeloid",18,50,50
+"U25_S3_N50","Normal Epithelial",4,50,50
+"U25_S3_N50","Plasmablasts",8,50,50
+"U25_S3_N50","PVL",16,50,50
+"U25_S3_N50","T-cells",18,50,50
+"U50_S3_N50","B-cells",9,50,50
+"U50_S3_N50","CAFs",10,50,50
+"U50_S3_N50","Cancer Epithelial",14,50,50
+"U50_S3_N50","Endothelial",14,50,50
+"U50_S3_N50","Myeloid",17,50,50
+"U50_S3_N50","Normal Epithelial",3,50,50
+"U50_S3_N50","Plasmablasts",7,50,50
+"U50_S3_N50","PVL",11,50,50
+"U50_S3_N50","T-cells",18,50,50
+"U1_S4_N50","B-cells",13,50,50
+"U1_S4_N50","CAFs",18,50,50
+"U1_S4_N50","Cancer Epithelial",14,50,50
+"U1_S4_N50","Endothelial",18,50,50
+"U1_S4_N50","Myeloid",18,50,50
+"U1_S4_N50","Normal Epithelial",8,50,50
+"U1_S4_N50","Plasmablasts",8,50,50
+"U1_S4_N50","PVL",18,50,50
+"U1_S4_N50","T-cells",18,50,50
+"U25_S4_N50","B-cells",13,50,50
+"U25_S4_N50","CAFs",14,50,50
+"U25_S4_N50","Cancer Epithelial",14,50,50
+"U25_S4_N50","Endothelial",16,50,50
+"U25_S4_N50","Myeloid",18,50,50
+"U25_S4_N50","Normal Epithelial",4,50,50
+"U25_S4_N50","Plasmablasts",8,50,50
+"U25_S4_N50","PVL",16,50,50
+"U25_S4_N50","T-cells",18,50,50
+"U50_S4_N50","B-cells",9,50,50
+"U50_S4_N50","CAFs",10,50,50
+"U50_S4_N50","Cancer Epithelial",14,50,50
+"U50_S4_N50","Endothelial",14,50,50
+"U50_S4_N50","Myeloid",17,50,50
+"U50_S4_N50","Normal Epithelial",3,50,50
+"U50_S4_N50","Plasmablasts",7,50,50
+"U50_S4_N50","PVL",11,50,50
+"U50_S4_N50","T-cells",18,50,50
+"U1_S1_N100","B-cells",13,100,100
+"U1_S1_N100","CAFs",18,100,100
+"U1_S1_N100","Cancer Epithelial",14,100,100
+"U1_S1_N100","Endothelial",18,100,100
+"U1_S1_N100","Myeloid",18,100,100
+"U1_S1_N100","Normal Epithelial",8,100,100
+"U1_S1_N100","Plasmablasts",8,100,100
+"U1_S1_N100","PVL",18,100,100
+"U1_S1_N100","T-cells",18,100,100
+"U25_S1_N100","B-cells",13,100,100
+"U25_S1_N100","CAFs",14,100,100
+"U25_S1_N100","Cancer Epithelial",14,100,100
+"U25_S1_N100","Endothelial",16,100,100
+"U25_S1_N100","Myeloid",18,100,100
+"U25_S1_N100","Normal Epithelial",4,100,100
+"U25_S1_N100","Plasmablasts",8,100,100
+"U25_S1_N100","PVL",16,100,100
+"U25_S1_N100","T-cells",18,100,100
+"U50_S1_N100","B-cells",9,100,100
+"U50_S1_N100","CAFs",10,100,100
+"U50_S1_N100","Cancer Epithelial",14,100,100
+"U50_S1_N100","Endothelial",14,100,100
+"U50_S1_N100","Myeloid",17,100,100
+"U50_S1_N100","Normal Epithelial",3,100,100
+"U50_S1_N100","Plasmablasts",7,100,100
+"U50_S1_N100","PVL",11,100,100
+"U50_S1_N100","T-cells",18,100,100
+"U1_S2_N100","B-cells",13,100,100
+"U1_S2_N100","CAFs",18,100,100
+"U1_S2_N100","Cancer Epithelial",14,100,100
+"U1_S2_N100","Endothelial",18,100,100
+"U1_S2_N100","Myeloid",18,100,100
+"U1_S2_N100","Normal Epithelial",8,100,100
+"U1_S2_N100","Plasmablasts",8,100,100
+"U1_S2_N100","PVL",18,100,100
+"U1_S2_N100","T-cells",18,100,100
+"U25_S2_N100","B-cells",13,100,100
+"U25_S2_N100","CAFs",14,100,100
+"U25_S2_N100","Cancer Epithelial",14,100,100
+"U25_S2_N100","Endothelial",16,100,100
+"U25_S2_N100","Myeloid",18,100,100
+"U25_S2_N100","Normal Epithelial",4,100,100
+"U25_S2_N100","Plasmablasts",8,100,100
+"U25_S2_N100","PVL",16,100,100
+"U25_S2_N100","T-cells",18,100,100
+"U50_S2_N100","B-cells",9,100,100
+"U50_S2_N100","CAFs",10,100,100
+"U50_S2_N100","Cancer Epithelial",14,100,100
+"U50_S2_N100","Endothelial",14,100,100
+"U50_S2_N100","Myeloid",17,100,100
+"U50_S2_N100","Normal Epithelial",3,100,100
+"U50_S2_N100","Plasmablasts",7,100,100
+"U50_S2_N100","PVL",11,100,100
+"U50_S2_N100","T-cells",18,100,100
+"U1_S3_N100","B-cells",13,100,100
+"U1_S3_N100","CAFs",18,100,100
+"U1_S3_N100","Cancer Epithelial",14,100,100
+"U1_S3_N100","Endothelial",18,100,100
+"U1_S3_N100","Myeloid",18,100,100
+"U1_S3_N100","Normal Epithelial",8,100,100
+"U1_S3_N100","Plasmablasts",8,100,100
+"U1_S3_N100","PVL",18,100,100
+"U1_S3_N100","T-cells",18,100,100
+"U25_S3_N100","B-cells",13,100,100
+"U25_S3_N100","CAFs",14,100,100
+"U25_S3_N100","Cancer Epithelial",14,100,100
+"U25_S3_N100","Endothelial",16,100,100
+"U25_S3_N100","Myeloid",18,100,100
+"U25_S3_N100","Normal Epithelial",4,100,100
+"U25_S3_N100","Plasmablasts",8,100,100
+"U25_S3_N100","PVL",16,100,100
+"U25_S3_N100","T-cells",18,100,100
+"U50_S3_N100","B-cells",9,100,100
+"U50_S3_N100","CAFs",10,100,100
+"U50_S3_N100","Cancer Epithelial",14,100,100
+"U50_S3_N100","Endothelial",14,100,100
+"U50_S3_N100","Myeloid",17,100,100
+"U50_S3_N100","Normal Epithelial",3,100,100
+"U50_S3_N100","Plasmablasts",7,100,100
+"U50_S3_N100","PVL",11,100,100
+"U50_S3_N100","T-cells",18,100,100
+"U1_S4_N100","B-cells",13,100,100
+"U1_S4_N100","CAFs",18,100,100
+"U1_S4_N100","Cancer Epithelial",14,100,100
+"U1_S4_N100","Endothelial",18,100,100
+"U1_S4_N100","Myeloid",18,100,100
+"U1_S4_N100","Normal Epithelial",8,100,100
+"U1_S4_N100","Plasmablasts",8,100,100
+"U1_S4_N100","PVL",18,100,100
+"U1_S4_N100","T-cells",18,100,100
+"U25_S4_N100","B-cells",13,100,100
+"U25_S4_N100","CAFs",14,100,100
+"U25_S4_N100","Cancer Epithelial",14,100,100
+"U25_S4_N100","Endothelial",16,100,100
+"U25_S4_N100","Myeloid",18,100,100
+"U25_S4_N100","Normal Epithelial",4,100,100
+"U25_S4_N100","Plasmablasts",8,100,100
+"U25_S4_N100","PVL",16,100,100
+"U25_S4_N100","T-cells",18,100,100
+"U50_S4_N100","B-cells",9,100,100
+"U50_S4_N100","CAFs",10,100,100
+"U50_S4_N100","Cancer Epithelial",14,100,100
+"U50_S4_N100","Endothelial",14,100,100
+"U50_S4_N100","Myeloid",17,100,100
+"U50_S4_N100","Normal Epithelial",3,100,100
+"U50_S4_N100","Plasmablasts",7,100,100
+"U50_S4_N100","PVL",11,100,100
+"U50_S4_N100","T-cells",18,100,100
+"U1_S1_N200","B-cells",13,200,200
+"U1_S1_N200","CAFs",18,200,200
+"U1_S1_N200","Cancer Epithelial",14,200,200
+"U1_S1_N200","Endothelial",18,200,200
+"U1_S1_N200","Myeloid",18,200,200
+"U1_S1_N200","Normal Epithelial",8,200,200
+"U1_S1_N200","Plasmablasts",8,200,200
+"U1_S1_N200","PVL",18,200,200
+"U1_S1_N200","T-cells",18,200,200
+"U25_S1_N200","B-cells",13,200,200
+"U25_S1_N200","CAFs",14,200,200
+"U25_S1_N200","Cancer Epithelial",14,200,200
+"U25_S1_N200","Endothelial",16,200,200
+"U25_S1_N200","Myeloid",18,200,200
+"U25_S1_N200","Normal Epithelial",4,200,200
+"U25_S1_N200","Plasmablasts",8,200,200
+"U25_S1_N200","PVL",16,200,200
+"U25_S1_N200","T-cells",18,200,200
+"U50_S1_N200","B-cells",9,200,200
+"U50_S1_N200","CAFs",10,200,200
+"U50_S1_N200","Cancer Epithelial",14,200,200
+"U50_S1_N200","Endothelial",14,200,200
+"U50_S1_N200","Myeloid",17,200,200
+"U50_S1_N200","Normal Epithelial",3,200,200
+"U50_S1_N200","Plasmablasts",7,200,200
+"U50_S1_N200","PVL",11,200,200
+"U50_S1_N200","T-cells",18,200,200
+"U1_S2_N200","B-cells",13,200,200
+"U1_S2_N200","CAFs",18,200,200
+"U1_S2_N200","Cancer Epithelial",14,200,200
+"U1_S2_N200","Endothelial",18,200,200
+"U1_S2_N200","Myeloid",18,200,200
+"U1_S2_N200","Normal Epithelial",8,200,200
+"U1_S2_N200","Plasmablasts",8,200,200
+"U1_S2_N200","PVL",18,200,200
+"U1_S2_N200","T-cells",18,200,200
+"U25_S2_N200","B-cells",13,200,200
+"U25_S2_N200","CAFs",14,200,200
+"U25_S2_N200","Cancer Epithelial",14,200,200
+"U25_S2_N200","Endothelial",16,200,200
+"U25_S2_N200","Myeloid",18,200,200
+"U25_S2_N200","Normal Epithelial",4,200,200
+"U25_S2_N200","Plasmablasts",8,200,200
+"U25_S2_N200","PVL",16,200,200
+"U25_S2_N200","T-cells",18,200,200
+"U50_S2_N200","B-cells",9,200,200
+"U50_S2_N200","CAFs",10,200,200
+"U50_S2_N200","Cancer Epithelial",14,200,200
+"U50_S2_N200","Endothelial",14,200,200
+"U50_S2_N200","Myeloid",17,200,200
+"U50_S2_N200","Normal Epithelial",3,200,200
+"U50_S2_N200","Plasmablasts",7,200,200
+"U50_S2_N200","PVL",11,200,200
+"U50_S2_N200","T-cells",18,200,200
+"U1_S3_N200","B-cells",13,200,138
+"U1_S3_N200","CAFs",18,200,200
+"U1_S3_N200","Cancer Epithelial",14,200,200
+"U1_S3_N200","Endothelial",18,200,200
+"U1_S3_N200","Myeloid",18,200,200
+"U1_S3_N200","Normal Epithelial",8,200,200
+"U1_S3_N200","Plasmablasts",8,200,167
+"U1_S3_N200","PVL",18,200,200
+"U1_S3_N200","T-cells",18,200,200
+"U25_S3_N200","B-cells",13,200,133
+"U25_S3_N200","CAFs",14,200,200
+"U25_S3_N200","Cancer Epithelial",14,200,200
+"U25_S3_N200","Endothelial",16,200,200
+"U25_S3_N200","Myeloid",18,200,200
+"U25_S3_N200","Normal Epithelial",4,200,200
+"U25_S3_N200","Plasmablasts",8,200,167
+"U25_S3_N200","PVL",16,200,200
+"U25_S3_N200","T-cells",18,200,200
+"U50_S3_N200","B-cells",9,200,195
+"U50_S3_N200","CAFs",10,200,200
+"U50_S3_N200","Cancer Epithelial",14,200,200
+"U50_S3_N200","Endothelial",14,200,200
+"U50_S3_N200","Myeloid",17,200,200
+"U50_S3_N200","Normal Epithelial",3,200,200
+"U50_S3_N200","Plasmablasts",7,200,182
+"U50_S3_N200","PVL",11,200,200
+"U50_S3_N200","T-cells",18,200,200
+"U1_S4_N200","B-cells",13,200,138
+"U1_S4_N200","CAFs",18,200,200
+"U1_S4_N200","Cancer Epithelial",14,200,200
+"U1_S4_N200","Endothelial",18,200,200
+"U1_S4_N200","Myeloid",18,200,200
+"U1_S4_N200","Normal Epithelial",8,200,200
+"U1_S4_N200","Plasmablasts",8,200,167
+"U1_S4_N200","PVL",18,200,200
+"U1_S4_N200","T-cells",18,200,200
+"U25_S4_N200","B-cells",13,200,133
+"U25_S4_N200","CAFs",14,200,200
+"U25_S4_N200","Cancer Epithelial",14,200,200
+"U25_S4_N200","Endothelial",16,200,200
+"U25_S4_N200","Myeloid",18,200,200
+"U25_S4_N200","Normal Epithelial",4,200,200
+"U25_S4_N200","Plasmablasts",8,200,167
+"U25_S4_N200","PVL",16,200,200
+"U25_S4_N200","T-cells",18,200,200
+"U50_S4_N200","B-cells",9,200,195
+"U50_S4_N200","CAFs",10,200,200
+"U50_S4_N200","Cancer Epithelial",14,200,200
+"U50_S4_N200","Endothelial",14,200,200
+"U50_S4_N200","Myeloid",17,200,200
+"U50_S4_N200","Normal Epithelial",3,200,200
+"U50_S4_N200","Plasmablasts",7,200,182
+"U50_S4_N200","PVL",11,200,200
+"U50_S4_N200","T-cells",18,200,200
+"U1_S5_NALL","B-cells",13,NA,NA
+"U1_S5_NALL","CAFs",18,NA,NA
+"U1_S5_NALL","Cancer Epithelial",14,NA,NA
+"U1_S5_NALL","Endothelial",18,NA,NA
+"U1_S5_NALL","Myeloid",18,NA,NA
+"U1_S5_NALL","Normal Epithelial",8,NA,NA
+"U1_S5_NALL","Plasmablasts",8,NA,NA
+"U1_S5_NALL","PVL",18,NA,NA
+"U1_S5_NALL","T-cells",18,NA,NA
+"U25_S5_NALL","B-cells",13,NA,NA
+"U25_S5_NALL","CAFs",14,NA,NA
+"U25_S5_NALL","Cancer Epithelial",14,NA,NA
+"U25_S5_NALL","Endothelial",16,NA,NA
+"U25_S5_NALL","Myeloid",18,NA,NA
+"U25_S5_NALL","Normal Epithelial",4,NA,NA
+"U25_S5_NALL","Plasmablasts",8,NA,NA
+"U25_S5_NALL","PVL",16,NA,NA
+"U25_S5_NALL","T-cells",18,NA,NA
+"U50_S5_NALL","B-cells",9,NA,NA
+"U50_S5_NALL","CAFs",10,NA,NA
+"U50_S5_NALL","Cancer Epithelial",14,NA,NA
+"U50_S5_NALL","Endothelial",14,NA,NA
+"U50_S5_NALL","Myeloid",17,NA,NA
+"U50_S5_NALL","Normal Epithelial",3,NA,NA
+"U50_S5_NALL","Plasmablasts",7,NA,NA
+"U50_S5_NALL","PVL",11,NA,NA
+"U50_S5_NALL","T-cells",18,NA,NA

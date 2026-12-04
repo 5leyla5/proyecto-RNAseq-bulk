@@ -1,0 +1,8 @@
+"parametro","valor"
+"clusters","celltype_major"
+"samples","Patient"
+"markers","NULL"
+"cell_size","NULL"
+"ct.cov","FALSE"
+"centered","FALSE"
+"normalize","FALSE"

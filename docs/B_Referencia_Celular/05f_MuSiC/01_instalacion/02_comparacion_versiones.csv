@@ -1,0 +1,10 @@
+"paquete","antes","despues","sin_cambios"
+"Seurat","5.6.0","5.6.0",TRUE
+"SeuratObject","5.4.0","5.4.0",TRUE
+"Matrix","1.7.4","1.7.4",TRUE
+"BPCells","0.3.1","0.3.1",TRUE
+"ggplot2","4.0.3","4.0.3",TRUE
+"SingleCellExperiment","1.32.0","1.32.0",TRUE
+"SummarizedExperiment","1.40.0","1.40.0",TRUE
+"Biobase","2.70.0","2.70.0",TRUE
+"nnls","1.6","1.6",TRUE

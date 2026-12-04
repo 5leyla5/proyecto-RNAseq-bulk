@@ -1,0 +1,2 @@
+"dataset","semilla","algoritmo_rng","intento_seleccionado","max_intentos","n_train","n_test","umbral_celulas","min_donantes_train_por_tipo","min_donantes_test_por_tipo","min_elegibles4_por_subtipo_y_conjunto","criterio","expresion_genica_utilizada","marcadores_utilizados","desempeno_utilizado"
+"GSE176078",20261204,"Mersenne-Twister;Inversion;Rejection",1,10000,18,8,50,3,1,1,"Primera_particion_admisible",FALSE,FALSE,FALSE

@@ -330,12 +330,42 @@ El script E/05 requiere los 50 archivos, sus MD5 correctos y el ZIP de GSE176078
 
 Revisar los scripts disponibles bajo `scripts/A_Analisis_SingleCell/` y los registros del directorio `docs/`. Los insumos originales son GSE176078/SCP1039. El QC inicial A/01–A/04 se ejecutó en Kutral mediante Slurm, R 4.5.1 y Seurat 6.0.0; sus objetos `.rds` y el almacén BPCells son locales. **La restauración completa de A desde un clon limpio aún está pendiente de prueba y documentación detallada.**
 
+
+### 6.1. Objetivo B - Referencia celular completada
+
+Se utilizaron 18 donantes TRAIN, 56.093 celulas
+y nueve tipos celulares. Los ocho donantes TEST
+permanecen reservados.
+
+Resultados de validacion interna LODO
+(errores en puntos porcentuales):
+
+| Metodo | MAE simulado | RMSE simulado |
+|---|---:|---:|
+| Basal | 8.30 | 11.79 |
+| NNLS | 8.44 | 14.38 |
+| MuSiC | 6.40 | 10.13 |
+
+MuSiC se selecciono como metodo principal.
+NNLS conserva la firma U50_S4_N50 de 450 genes.
+Las referencias definitivas quedaron congeladas en B06.
+
+- [Metodologia y resultados B](docs/B_Referencia_Celular/README.md)
+- [Scripts reproducibles B](scripts/B_Referencia_Celular/)
+- [Figuras B](figures/B_Referencia_Celular/)
+- [Metricas internas](docs/B_Referencia_Celular/05f_MuSiC/04_LODO/01_metricas_globales.csv)
+- [Configuracion congelada](docs/B_Referencia_Celular/06_referencias_definitivas/06_configuracion_congelada.csv)
+
+La validacion interna no sustituye la evaluacion
+independiente con TEST. La reconstruccion integral
+desde un clon limpio sigue pendiente de prueba.
+
 ## 7. Flujo de análisis A–F y estado actual
 
-| Objetivo | Trabajo | Estado al 02-12-2026 |
+| Objetivo | Trabajo | Estado al 04-12-2026 |
 |---|---|---|
 | **A. scRNA-seq** | QC, normalizacion, HVG, PCA, UMAP, marcadores y estabilidad del clustering | **A/01-A/08 completados; resolucion 0.2** |
-| **B. Referencia celular** | Separar donantes antes de selección de genes y construir perfiles celulares | **Pendiente** |
+| **B. Referencia celular** | Particion por donante, firmas NNLS y MuSiC, validacion LODO y referencias congeladas | **Completado** |
 | **C. Pseudobulk y deconvolución** | Crear mezclas de donantes reservados; NNLS/MuSiC y comparador basal | **Pendiente** |
 | **D. Evaluación** | MAE, RMSE y errores por tipo celular, evitando pseudorreplicación | **Pendiente** |
 | **E/01–E/03. Cohorte TCGA** | Selección, clínica y manifiesto de 50 pacientes | **Ejecutado** |
@@ -346,7 +376,7 @@ Revisar los scripts disponibles bajo `scripts/A_Analisis_SingleCell/` y los regi
 | **E posterior. Aplicación** | Armonizar genes, aplicar referencia validada a TCGA-BRCA | **Pendiente** |
 | **F. Discusión** | Sesgos, validez, alcance y limitaciones | **Pendiente** |
 
-**Diseño de validación propuesto, todavía no ejecutado:** partición aproximada **70/30 por donante** (18 entrenamiento y 8 prueba, sujeta a distribución de ER+/HER2+/TNBC y cobertura celular), con semilla y asignación documentadas. La selección de genes y construcción de firmas se hará **solo sobre entrenamiento**. Las mezclas pseudobulk de prueba sumarán conteos UMI crudos de células de donantes reservados; se conservarán la composición celular conocida, el total de células y la identidad del donante. Se compararán NNLS y, si es factible, MuSiC contra un basal de composición promedio del entrenamiento, con MAE, RMSE y sesgos por tipo. La unidad independiente de resumen será **el donante**: varias mezclas de una misma persona no son réplicas biológicas independientes. No se utilizarán los donantes de evaluación para optimizar marcadores.
+**Diseno de validacion:** particion ejecutada de 18 donantes TRAIN y 8 TEST, estratificada por subtipo molecular con semilla 20261204. La seleccion predictiva de genes y la construccion de referencias utilizaron exclusivamente TRAIN. Se evaluaron internamente 558 mezclas pseudobulk mediante LODO, con 17 donantes de ajuste por fold. Los ocho donantes TEST permanecen reservados para los objetivos C y D. La unidad biologica independiente es el donante.
 
 **Precauciones:** TCGA-BRCA no aporta proporciones celulares verdaderas para validar las predicciones. La asociación de composición celular estimada con estadio AJCC será observacional y **exploratoria**, incluso si posteriormente se amplía la cohorte; los 20 pacientes estadio IV de la cohorte completa y la categoría de preservación `Unknown` limitan la interpretación. No confundir asociación con causalidad.
 
@@ -384,7 +414,7 @@ El informe se regenera a partir de **resultados tabulados ya versionados**, sin 
 - **Entrenamiento y validación:** verificar cobertura desigual de categorías por donante (13/26 Normal Epithelial; 14/26 Plasmablasts), mantener a los donantes de evaluación fuera de selección de genes y ajuste, y resumir errores por donante, no por célula o mezcla.
 - **Entorno:** probar `renv::restore()` desde un clon limpio antes de declarar reproducibilidad integral; revisar dependencias de BPCells y rutas locales.
 - **Análisis clínico:** el piloto no está diseñado para comparaciones por estadio; realizar QC de la cohorte ampliada de 1.093 archivos y comprobar cuántos pacientes tienen simultáneamente expresión elegible, calidad aceptable y estadio conocido.
-- **Referencias metodológicas:** MuSiC y NNLS son métodos **propuestos**. No hay todavía proporciones estimadas, métricas de desempeño ni asociaciones clínicas.
+- **Referencias metodologicas:** NNLS y MuSiC implementados y evaluados internamente. La evaluacion independiente TEST y las asociaciones clinicas en TCGA-BRCA siguen pendientes.
 
 ## 10. Referencias y documentación
 
@@ -398,7 +428,7 @@ El informe se regenera a partir de **resultados tabulados ya versionados**, sin 
 
 ---
 
-**Integridad científica:** las cifras documentadas provienen de CSV generados por scripts ejecutados y versionados. B–D y la aplicación final de E siguen pendientes. No se distribuyen matrices crudas ni datos clínicos originales por paciente en GitHub; **sí** se distribuyen tablas de metadatos con identificadores públicos GDC necesarios para auditar la selección, como se aclara en la sección 5.
+**Integridad científica:** las cifras documentadas provienen de CSV generados por scripts ejecutados y versionados. C-D y la aplicacion final de E siguen pendientes. No se distribuyen matrices crudas ni datos clínicos originales por paciente en GitHub; **sí** se distribuyen tablas de metadatos con identificadores públicos GDC necesarios para auditar la selección, como se aclara en la sección 5.
 
 ## Estructura de objetivos (A-F)
 

@@ -1,0 +1,7 @@
+"subtype","conjunto","n_donantes","n_cells","elegibles_4_tipos_ge50"
+"ER+","train",8,23592,3
+"ER+","test",3,14649,2
+"HER2+","train",3,10109,1
+"HER2+","test",2,9202,1
+"TNBC","train",7,22392,2
+"TNBC","test",3,20120,3

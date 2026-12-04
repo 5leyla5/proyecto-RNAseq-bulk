@@ -1,0 +1,2 @@
+"dataset","conjunto","clase","clase_counts","n_genes","n_cells","n_donantes","n_tipos","n_perfiles","total_UMI","valores_no_cero","donantes_test_incluidos","conteos_crudos","normalizacion","seleccion_genes","filtrado_adicional","archivo"
+"GSE176078","train","SingleCellExperiment","dgCMatrix",29733,56093,18,9,133,412051903,103464429,0,TRUE,FALSE,FALSE,FALSE,"data/processed/GSE176078/B/05f_MuSiC/01_sce_train.rds"

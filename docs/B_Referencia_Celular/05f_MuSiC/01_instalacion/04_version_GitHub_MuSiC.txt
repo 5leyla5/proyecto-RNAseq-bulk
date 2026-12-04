@@ -1,0 +1,17 @@
+$Package
+[1] "MuSiC"
+
+$Version
+[1] "1.0.0"
+
+$RemoteRepo
+[1] "MuSiC"
+
+$RemoteUsername
+[1] "xuranw"
+
+$RemoteRef
+[1] "HEAD"
+
+$RemoteSha
+[1] "f21fe67f5670d5e9fca0ad7550abaae3423eb59c"

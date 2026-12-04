@@ -1,0 +1,28 @@
+"subtype","celltype_major","n_donantes","n_cells","donantes_ge1","donantes_ge25","donantes_ge50","donantes_ge100"
+"ER+","B-cells",11,606,8,8,7,2
+"ER+","CAFs",11,2573,11,9,7,7
+"ER+","Cancer Epithelial",11,11878,9,9,9,9
+"ER+","Endothelial",11,5206,11,11,10,8
+"ER+","Myeloid",11,1831,11,11,10,7
+"ER+","Normal Epithelial",11,2430,5,3,2,2
+"ER+","Plasmablasts",11,631,7,7,6,1
+"ER+","PVL",11,3265,11,11,8,5
+"ER+","T-cells",11,9821,11,11,11,10
+"HER2+","B-cells",5,624,5,5,3,2
+"HER2+","CAFs",5,1449,5,5,4,4
+"HER2+","Cancer Epithelial",5,1775,3,3,3,3
+"HER2+","Endothelial",5,1016,5,4,4,3
+"HER2+","Myeloid",5,1422,5,5,5,5
+"HER2+","Normal Epithelial",5,968,2,2,2,2
+"HER2+","Plasmablasts",5,226,2,2,2,1
+"HER2+","PVL",5,894,5,3,3,2
+"HER2+","T-cells",5,10937,5,5,5,5
+"TNBC","B-cells",10,1976,7,7,5,4
+"TNBC","CAFs",10,2551,10,8,7,7
+"TNBC","Cancer Epithelial",10,10836,8,8,8,8
+"TNBC","Endothelial",10,1383,10,9,8,8
+"TNBC","Myeloid",10,6422,10,10,10,10
+"TNBC","Normal Epithelial",10,957,6,3,2,2
+"TNBC","Plasmablasts",10,2667,5,5,3,3
+"TNBC","PVL",10,1264,10,9,7,5
+"TNBC","T-cells",10,14456,10,10,10,9

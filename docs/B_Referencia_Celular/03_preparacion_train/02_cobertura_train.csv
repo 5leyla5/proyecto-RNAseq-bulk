@@ -1,0 +1,10 @@
+"celltype_major","n_cells","donantes_ge1","donantes_ge25","donantes_ge50","donantes_ge100"
+"B-cells",934,13,13,9,2
+"CAFs",4455,18,14,10,10
+"Cancer Epithelial",14033,14,14,14,14
+"Endothelial",5300,18,16,14,11
+"Myeloid",6284,18,18,17,15
+"Normal Epithelial",2470,8,4,3,3
+"Plasmablasts",2099,8,8,7,3
+"PVL",4229,18,16,11,8
+"T-cells",16289,18,18,18,16

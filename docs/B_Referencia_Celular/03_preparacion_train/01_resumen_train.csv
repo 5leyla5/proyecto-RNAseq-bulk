@@ -1,0 +1,2 @@
+"dataset","conjunto","n_genes","n_cells","n_donantes","n_tipos","donantes_test_incluidos","total_UMI","mediana_UMI","conteos_crudos","conteos_identicos_origen","normalizacion_aplicada","seleccion_genes","filtrado_adicional","matriz","metadatos"
+"GSE176078","train",29733,56093,18,9,0,412051903,4019,TRUE,TRUE,FALSE,FALSE,FALSE,"data/processed/GSE176078/B/03_train/bpcells_counts_train","data/processed/GSE176078/B/03_train/metadata_train.rds"

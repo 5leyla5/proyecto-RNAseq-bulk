@@ -1,0 +1,2 @@
+"dataset","conjunto","n_genes","n_profiles","n_donantes","n_tipos","n_cells","total_UMI","perfiles_ge50","perfiles_lt50","donantes_test_incluidos","conservacion_conteos","filtrado_perfiles","seleccion_genes"
+"GSE176078","train",29733,133,18,9,56093,412051903,103,30,0,TRUE,FALSE,FALSE
