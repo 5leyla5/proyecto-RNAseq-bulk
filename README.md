@@ -360,13 +360,50 @@ La validacion interna no sustituye la evaluacion
 independiente con TEST. La reconstruccion integral
 desde un clon limpio sigue pendiente de prueba.
 
+
+### 6.2. Objetivo C - Pseudobulk y deconvolucion
+
+Se construyeron 248 mezclas pseudobulk de ocho
+donantes TEST independientes:
+
+- 8 naturales.
+- 80 uniformes.
+- 80 equilibradas.
+- 80 variables.
+
+Las mezclas simuladas contienen 500 celulas.
+
+Se utilizaron conteos UMI crudos y se registraron
+las proporciones celulares conocidas.
+
+Los tres metodos fueron ejecutados correctamente:
+
+| Metodo | Mezclas | Predicciones |
+|---|---:|---:|
+| Basal | 248 | 2232 |
+| NNLS | 248 | 2232 |
+| MuSiC | 248 | 2232 |
+
+Total: 6696 registros consolidados.
+No existen predicciones faltantes.
+
+Las referencias B06 permanecen intactas.
+
+- [Metodologia y resultados C](docs/C_Pseudobulk_Deconvolucion/README.md)
+- [Scripts reproducibles C](scripts/C_Pseudobulk_Deconvolucion/)
+- [Fundamentacion bibliografica](docs/C_Pseudobulk_Deconvolucion/02_mezclas_pseudobulk/09_fundamentacion_bibliografica.md)
+- [Predicciones consolidadas](docs/C_Pseudobulk_Deconvolucion/06_predicciones_consolidadas/01_predicciones_TEST_consolidadas.csv)
+
+La evaluacion de precision predictiva corresponde
+al objetivo D.
+
 ## 7. Flujo de análisis A–F y estado actual
 
 | Objetivo | Trabajo | Estado al 04-12-2026 |
 |---|---|---|
 | **A. scRNA-seq** | QC, normalizacion, HVG, PCA, UMAP, marcadores y estabilidad del clustering | **A/01-A/08 completados; resolucion 0.2** |
 | **B. Referencia celular** | Particion por donante, firmas NNLS y MuSiC, validacion LODO y referencias congeladas | **Completado** |
-| **C. Pseudobulk y deconvolución** | Crear mezclas de donantes reservados; NNLS/MuSiC y comparador basal | **Pendiente** |
+| **C. Pseudobulk y deconvolucion** | 248 mezclas TEST; basal, NNLS y MuSiC; 6696 predicciones consolidadas | **Completado** |
 | **D. Evaluación** | MAE, RMSE y errores por tipo celular, evitando pseudorreplicación | **Pendiente** |
 | **E/01–E/03. Cohorte TCGA** | Selección, clínica y manifiesto de 50 pacientes | **Ejecutado** |
 | **E/04. Descarga y MD5** | Obtener y auditar los 50 archivos STAR Counts | **Ejecutado y verificado** |
@@ -428,7 +465,7 @@ El informe se regenera a partir de **resultados tabulados ya versionados**, sin 
 
 ---
 
-**Integridad científica:** las cifras documentadas provienen de CSV generados por scripts ejecutados y versionados. C-D y la aplicacion final de E siguen pendientes. No se distribuyen matrices crudas ni datos clínicos originales por paciente en GitHub; **sí** se distribuyen tablas de metadatos con identificadores públicos GDC necesarios para auditar la selección, como se aclara en la sección 5.
+**Integridad científica:** las cifras documentadas provienen de CSV generados por scripts ejecutados y versionados. D y la aplicacion final de E siguen pendientes. No se distribuyen matrices crudas ni datos clínicos originales por paciente en GitHub; **sí** se distribuyen tablas de metadatos con identificadores públicos GDC necesarios para auditar la selección, como se aclara en la sección 5.
 
 ## Estructura de objetivos (A-F)
 

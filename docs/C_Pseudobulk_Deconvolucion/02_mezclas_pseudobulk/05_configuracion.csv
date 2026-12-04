@@ -1,0 +1,2 @@
+"seed","n_cells_simulated","reps_per_scenario","n_donors","n_mixes","n_natural","n_simulated","replacement_within_mixture","raw_counts"
+20261205,500,10,8,248,8,240,FALSE,TRUE

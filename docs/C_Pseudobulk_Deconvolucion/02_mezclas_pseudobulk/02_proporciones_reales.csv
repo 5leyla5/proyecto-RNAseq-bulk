@@ -1,0 +1,2233 @@
+"mix_id","Patient","scenario","celltype_major","n_cells_type","n_cells_total","truth"
+"CID3586__natural","CID3586","natural","B-cells",321,6178,0.0519585626416316
+"CID3586__natural","CID3586","natural","CAFs",185,6178,0.029944966008417
+"CID3586__natural","CID3586","natural","Cancer Epithelial",0,6178,0
+"CID3586__natural","CID3586","natural","Endothelial",157,6178,0.0254127549368728
+"CID3586__natural","CID3586","natural","Myeloid",200,6178,0.0323729362253156
+"CID3586__natural","CID3586","natural","Normal Epithelial",698,6178,0.112981547426352
+"CID3586__natural","CID3586","natural","Plasmablasts",0,6178,0
+"CID3586__natural","CID3586","natural","PVL",21,6178,0.00339915830365814
+"CID3586__natural","CID3586","natural","T-cells",4596,6178,0.743930074457753
+"CID3586__uniform_1","CID3586","uniform","B-cells",22,500,0.044
+"CID3586__uniform_1","CID3586","uniform","CAFs",14,500,0.028
+"CID3586__uniform_1","CID3586","uniform","Cancer Epithelial",0,500,0
+"CID3586__uniform_1","CID3586","uniform","Endothelial",15,500,0.03
+"CID3586__uniform_1","CID3586","uniform","Myeloid",21,500,0.042
+"CID3586__uniform_1","CID3586","uniform","Normal Epithelial",50,500,0.1
+"CID3586__uniform_1","CID3586","uniform","Plasmablasts",0,500,0
+"CID3586__uniform_1","CID3586","uniform","PVL",1,500,0.002
+"CID3586__uniform_1","CID3586","uniform","T-cells",377,500,0.754
+"CID3586__uniform_2","CID3586","uniform","B-cells",31,500,0.062
+"CID3586__uniform_2","CID3586","uniform","CAFs",14,500,0.028
+"CID3586__uniform_2","CID3586","uniform","Cancer Epithelial",0,500,0
+"CID3586__uniform_2","CID3586","uniform","Endothelial",9,500,0.018
+"CID3586__uniform_2","CID3586","uniform","Myeloid",22,500,0.044
+"CID3586__uniform_2","CID3586","uniform","Normal Epithelial",58,500,0.116
+"CID3586__uniform_2","CID3586","uniform","Plasmablasts",0,500,0
+"CID3586__uniform_2","CID3586","uniform","PVL",0,500,0
+"CID3586__uniform_2","CID3586","uniform","T-cells",366,500,0.732
+"CID3586__uniform_3","CID3586","uniform","B-cells",31,500,0.062
+"CID3586__uniform_3","CID3586","uniform","CAFs",21,500,0.042
+"CID3586__uniform_3","CID3586","uniform","Cancer Epithelial",0,500,0
+"CID3586__uniform_3","CID3586","uniform","Endothelial",17,500,0.034
+"CID3586__uniform_3","CID3586","uniform","Myeloid",12,500,0.024
+"CID3586__uniform_3","CID3586","uniform","Normal Epithelial",61,500,0.122
+"CID3586__uniform_3","CID3586","uniform","Plasmablasts",0,500,0
+"CID3586__uniform_3","CID3586","uniform","PVL",2,500,0.004
+"CID3586__uniform_3","CID3586","uniform","T-cells",356,500,0.712
+"CID3586__uniform_4","CID3586","uniform","B-cells",26,500,0.052
+"CID3586__uniform_4","CID3586","uniform","CAFs",17,500,0.034
+"CID3586__uniform_4","CID3586","uniform","Cancer Epithelial",0,500,0
+"CID3586__uniform_4","CID3586","uniform","Endothelial",12,500,0.024
+"CID3586__uniform_4","CID3586","uniform","Myeloid",15,500,0.03
+"CID3586__uniform_4","CID3586","uniform","Normal Epithelial",56,500,0.112
+"CID3586__uniform_4","CID3586","uniform","Plasmablasts",0,500,0
+"CID3586__uniform_4","CID3586","uniform","PVL",3,500,0.006
+"CID3586__uniform_4","CID3586","uniform","T-cells",371,500,0.742
+"CID3586__uniform_5","CID3586","uniform","B-cells",25,500,0.05
+"CID3586__uniform_5","CID3586","uniform","CAFs",16,500,0.032
+"CID3586__uniform_5","CID3586","uniform","Cancer Epithelial",0,500,0
+"CID3586__uniform_5","CID3586","uniform","Endothelial",14,500,0.028
+"CID3586__uniform_5","CID3586","uniform","Myeloid",17,500,0.034
+"CID3586__uniform_5","CID3586","uniform","Normal Epithelial",62,500,0.124
+"CID3586__uniform_5","CID3586","uniform","Plasmablasts",0,500,0
+"CID3586__uniform_5","CID3586","uniform","PVL",5,500,0.01
+"CID3586__uniform_5","CID3586","uniform","T-cells",361,500,0.722
+"CID3586__uniform_6","CID3586","uniform","B-cells",36,500,0.072
+"CID3586__uniform_6","CID3586","uniform","CAFs",9,500,0.018
+"CID3586__uniform_6","CID3586","uniform","Cancer Epithelial",0,500,0
+"CID3586__uniform_6","CID3586","uniform","Endothelial",11,500,0.022
+"CID3586__uniform_6","CID3586","uniform","Myeloid",15,500,0.03
+"CID3586__uniform_6","CID3586","uniform","Normal Epithelial",57,500,0.114
+"CID3586__uniform_6","CID3586","uniform","Plasmablasts",0,500,0
+"CID3586__uniform_6","CID3586","uniform","PVL",1,500,0.002
+"CID3586__uniform_6","CID3586","uniform","T-cells",371,500,0.742
+"CID3586__uniform_7","CID3586","uniform","B-cells",26,500,0.052
+"CID3586__uniform_7","CID3586","uniform","CAFs",19,500,0.038
+"CID3586__uniform_7","CID3586","uniform","Cancer Epithelial",0,500,0
+"CID3586__uniform_7","CID3586","uniform","Endothelial",20,500,0.04
+"CID3586__uniform_7","CID3586","uniform","Myeloid",19,500,0.038
+"CID3586__uniform_7","CID3586","uniform","Normal Epithelial",64,500,0.128
+"CID3586__uniform_7","CID3586","uniform","Plasmablasts",0,500,0
+"CID3586__uniform_7","CID3586","uniform","PVL",2,500,0.004
+"CID3586__uniform_7","CID3586","uniform","T-cells",350,500,0.7
+"CID3586__uniform_8","CID3586","uniform","B-cells",25,500,0.05
+"CID3586__uniform_8","CID3586","uniform","CAFs",11,500,0.022
+"CID3586__uniform_8","CID3586","uniform","Cancer Epithelial",0,500,0
+"CID3586__uniform_8","CID3586","uniform","Endothelial",16,500,0.032
+"CID3586__uniform_8","CID3586","uniform","Myeloid",15,500,0.03
+"CID3586__uniform_8","CID3586","uniform","Normal Epithelial",51,500,0.102
+"CID3586__uniform_8","CID3586","uniform","Plasmablasts",0,500,0
+"CID3586__uniform_8","CID3586","uniform","PVL",0,500,0
+"CID3586__uniform_8","CID3586","uniform","T-cells",382,500,0.764
+"CID3586__uniform_9","CID3586","uniform","B-cells",26,500,0.052
+"CID3586__uniform_9","CID3586","uniform","CAFs",8,500,0.016
+"CID3586__uniform_9","CID3586","uniform","Cancer Epithelial",0,500,0
+"CID3586__uniform_9","CID3586","uniform","Endothelial",12,500,0.024
+"CID3586__uniform_9","CID3586","uniform","Myeloid",20,500,0.04
+"CID3586__uniform_9","CID3586","uniform","Normal Epithelial",49,500,0.098
+"CID3586__uniform_9","CID3586","uniform","Plasmablasts",0,500,0
+"CID3586__uniform_9","CID3586","uniform","PVL",3,500,0.006
+"CID3586__uniform_9","CID3586","uniform","T-cells",382,500,0.764
+"CID3586__uniform_10","CID3586","uniform","B-cells",26,500,0.052
+"CID3586__uniform_10","CID3586","uniform","CAFs",16,500,0.032
+"CID3586__uniform_10","CID3586","uniform","Cancer Epithelial",0,500,0
+"CID3586__uniform_10","CID3586","uniform","Endothelial",16,500,0.032
+"CID3586__uniform_10","CID3586","uniform","Myeloid",12,500,0.024
+"CID3586__uniform_10","CID3586","uniform","Normal Epithelial",57,500,0.114
+"CID3586__uniform_10","CID3586","uniform","Plasmablasts",0,500,0
+"CID3586__uniform_10","CID3586","uniform","PVL",1,500,0.002
+"CID3586__uniform_10","CID3586","uniform","T-cells",372,500,0.744
+"CID3586__balanced_1","CID3586","balanced","B-cells",77,500,0.154
+"CID3586__balanced_1","CID3586","balanced","CAFs",84,500,0.168
+"CID3586__balanced_1","CID3586","balanced","Cancer Epithelial",0,500,0
+"CID3586__balanced_1","CID3586","balanced","Endothelial",58,500,0.116
+"CID3586__balanced_1","CID3586","balanced","Myeloid",87,500,0.174
+"CID3586__balanced_1","CID3586","balanced","Normal Epithelial",82,500,0.164
+"CID3586__balanced_1","CID3586","balanced","Plasmablasts",0,500,0
+"CID3586__balanced_1","CID3586","balanced","PVL",21,500,0.042
+"CID3586__balanced_1","CID3586","balanced","T-cells",91,500,0.182
+"CID3586__balanced_2","CID3586","balanced","B-cells",78,500,0.156
+"CID3586__balanced_2","CID3586","balanced","CAFs",79,500,0.158
+"CID3586__balanced_2","CID3586","balanced","Cancer Epithelial",0,500,0
+"CID3586__balanced_2","CID3586","balanced","Endothelial",67,500,0.134
+"CID3586__balanced_2","CID3586","balanced","Myeloid",66,500,0.132
+"CID3586__balanced_2","CID3586","balanced","Normal Epithelial",96,500,0.192
+"CID3586__balanced_2","CID3586","balanced","Plasmablasts",0,500,0
+"CID3586__balanced_2","CID3586","balanced","PVL",21,500,0.042
+"CID3586__balanced_2","CID3586","balanced","T-cells",93,500,0.186
+"CID3586__balanced_3","CID3586","balanced","B-cells",76,500,0.152
+"CID3586__balanced_3","CID3586","balanced","CAFs",77,500,0.154
+"CID3586__balanced_3","CID3586","balanced","Cancer Epithelial",0,500,0
+"CID3586__balanced_3","CID3586","balanced","Endothelial",68,500,0.136
+"CID3586__balanced_3","CID3586","balanced","Myeloid",72,500,0.144
+"CID3586__balanced_3","CID3586","balanced","Normal Epithelial",84,500,0.168
+"CID3586__balanced_3","CID3586","balanced","Plasmablasts",0,500,0
+"CID3586__balanced_3","CID3586","balanced","PVL",21,500,0.042
+"CID3586__balanced_3","CID3586","balanced","T-cells",102,500,0.204
+"CID3586__balanced_4","CID3586","balanced","B-cells",74,500,0.148
+"CID3586__balanced_4","CID3586","balanced","CAFs",80,500,0.16
+"CID3586__balanced_4","CID3586","balanced","Cancer Epithelial",0,500,0
+"CID3586__balanced_4","CID3586","balanced","Endothelial",70,500,0.14
+"CID3586__balanced_4","CID3586","balanced","Myeloid",72,500,0.144
+"CID3586__balanced_4","CID3586","balanced","Normal Epithelial",87,500,0.174
+"CID3586__balanced_4","CID3586","balanced","Plasmablasts",0,500,0
+"CID3586__balanced_4","CID3586","balanced","PVL",21,500,0.042
+"CID3586__balanced_4","CID3586","balanced","T-cells",96,500,0.192
+"CID3586__balanced_5","CID3586","balanced","B-cells",79,500,0.158
+"CID3586__balanced_5","CID3586","balanced","CAFs",81,500,0.162
+"CID3586__balanced_5","CID3586","balanced","Cancer Epithelial",0,500,0
+"CID3586__balanced_5","CID3586","balanced","Endothelial",72,500,0.144
+"CID3586__balanced_5","CID3586","balanced","Myeloid",68,500,0.136
+"CID3586__balanced_5","CID3586","balanced","Normal Epithelial",87,500,0.174
+"CID3586__balanced_5","CID3586","balanced","Plasmablasts",0,500,0
+"CID3586__balanced_5","CID3586","balanced","PVL",21,500,0.042
+"CID3586__balanced_5","CID3586","balanced","T-cells",92,500,0.184
+"CID3586__balanced_6","CID3586","balanced","B-cells",80,500,0.16
+"CID3586__balanced_6","CID3586","balanced","CAFs",77,500,0.154
+"CID3586__balanced_6","CID3586","balanced","Cancer Epithelial",0,500,0
+"CID3586__balanced_6","CID3586","balanced","Endothelial",66,500,0.132
+"CID3586__balanced_6","CID3586","balanced","Myeloid",89,500,0.178
+"CID3586__balanced_6","CID3586","balanced","Normal Epithelial",75,500,0.15
+"CID3586__balanced_6","CID3586","balanced","Plasmablasts",0,500,0
+"CID3586__balanced_6","CID3586","balanced","PVL",21,500,0.042
+"CID3586__balanced_6","CID3586","balanced","T-cells",92,500,0.184
+"CID3586__balanced_7","CID3586","balanced","B-cells",85,500,0.17
+"CID3586__balanced_7","CID3586","balanced","CAFs",61,500,0.122
+"CID3586__balanced_7","CID3586","balanced","Cancer Epithelial",0,500,0
+"CID3586__balanced_7","CID3586","balanced","Endothelial",67,500,0.134
+"CID3586__balanced_7","CID3586","balanced","Myeloid",69,500,0.138
+"CID3586__balanced_7","CID3586","balanced","Normal Epithelial",85,500,0.17
+"CID3586__balanced_7","CID3586","balanced","Plasmablasts",0,500,0
+"CID3586__balanced_7","CID3586","balanced","PVL",21,500,0.042
+"CID3586__balanced_7","CID3586","balanced","T-cells",112,500,0.224
+"CID3586__balanced_8","CID3586","balanced","B-cells",84,500,0.168
+"CID3586__balanced_8","CID3586","balanced","CAFs",72,500,0.144
+"CID3586__balanced_8","CID3586","balanced","Cancer Epithelial",0,500,0
+"CID3586__balanced_8","CID3586","balanced","Endothelial",68,500,0.136
+"CID3586__balanced_8","CID3586","balanced","Myeloid",78,500,0.156
+"CID3586__balanced_8","CID3586","balanced","Normal Epithelial",94,500,0.188
+"CID3586__balanced_8","CID3586","balanced","Plasmablasts",0,500,0
+"CID3586__balanced_8","CID3586","balanced","PVL",20,500,0.04
+"CID3586__balanced_8","CID3586","balanced","T-cells",84,500,0.168
+"CID3586__balanced_9","CID3586","balanced","B-cells",75,500,0.15
+"CID3586__balanced_9","CID3586","balanced","CAFs",75,500,0.15
+"CID3586__balanced_9","CID3586","balanced","Cancer Epithelial",0,500,0
+"CID3586__balanced_9","CID3586","balanced","Endothelial",67,500,0.134
+"CID3586__balanced_9","CID3586","balanced","Myeloid",71,500,0.142
+"CID3586__balanced_9","CID3586","balanced","Normal Epithelial",94,500,0.188
+"CID3586__balanced_9","CID3586","balanced","Plasmablasts",0,500,0
+"CID3586__balanced_9","CID3586","balanced","PVL",21,500,0.042
+"CID3586__balanced_9","CID3586","balanced","T-cells",97,500,0.194
+"CID3586__balanced_10","CID3586","balanced","B-cells",78,500,0.156
+"CID3586__balanced_10","CID3586","balanced","CAFs",81,500,0.162
+"CID3586__balanced_10","CID3586","balanced","Cancer Epithelial",0,500,0
+"CID3586__balanced_10","CID3586","balanced","Endothelial",69,500,0.138
+"CID3586__balanced_10","CID3586","balanced","Myeloid",74,500,0.148
+"CID3586__balanced_10","CID3586","balanced","Normal Epithelial",78,500,0.156
+"CID3586__balanced_10","CID3586","balanced","Plasmablasts",0,500,0
+"CID3586__balanced_10","CID3586","balanced","PVL",21,500,0.042
+"CID3586__balanced_10","CID3586","balanced","T-cells",99,500,0.198
+"CID3586__variable_1","CID3586","variable","B-cells",32,500,0.064
+"CID3586__variable_1","CID3586","variable","CAFs",75,500,0.15
+"CID3586__variable_1","CID3586","variable","Cancer Epithelial",0,500,0
+"CID3586__variable_1","CID3586","variable","Endothelial",26,500,0.052
+"CID3586__variable_1","CID3586","variable","Myeloid",122,500,0.244
+"CID3586__variable_1","CID3586","variable","Normal Epithelial",31,500,0.062
+"CID3586__variable_1","CID3586","variable","Plasmablasts",0,500,0
+"CID3586__variable_1","CID3586","variable","PVL",20,500,0.04
+"CID3586__variable_1","CID3586","variable","T-cells",194,500,0.388
+"CID3586__variable_2","CID3586","variable","B-cells",118,500,0.236
+"CID3586__variable_2","CID3586","variable","CAFs",10,500,0.02
+"CID3586__variable_2","CID3586","variable","Cancer Epithelial",0,500,0
+"CID3586__variable_2","CID3586","variable","Endothelial",78,500,0.156
+"CID3586__variable_2","CID3586","variable","Myeloid",135,500,0.27
+"CID3586__variable_2","CID3586","variable","Normal Epithelial",53,500,0.106
+"CID3586__variable_2","CID3586","variable","Plasmablasts",0,500,0
+"CID3586__variable_2","CID3586","variable","PVL",21,500,0.042
+"CID3586__variable_2","CID3586","variable","T-cells",85,500,0.17
+"CID3586__variable_3","CID3586","variable","B-cells",87,500,0.174
+"CID3586__variable_3","CID3586","variable","CAFs",103,500,0.206
+"CID3586__variable_3","CID3586","variable","Cancer Epithelial",0,500,0
+"CID3586__variable_3","CID3586","variable","Endothelial",60,500,0.12
+"CID3586__variable_3","CID3586","variable","Myeloid",102,500,0.204
+"CID3586__variable_3","CID3586","variable","Normal Epithelial",112,500,0.224
+"CID3586__variable_3","CID3586","variable","Plasmablasts",0,500,0
+"CID3586__variable_3","CID3586","variable","PVL",19,500,0.038
+"CID3586__variable_3","CID3586","variable","T-cells",17,500,0.034
+"CID3586__variable_4","CID3586","variable","B-cells",54,500,0.108
+"CID3586__variable_4","CID3586","variable","CAFs",90,500,0.18
+"CID3586__variable_4","CID3586","variable","Cancer Epithelial",0,500,0
+"CID3586__variable_4","CID3586","variable","Endothelial",22,500,0.044
+"CID3586__variable_4","CID3586","variable","Myeloid",57,500,0.114
+"CID3586__variable_4","CID3586","variable","Normal Epithelial",26,500,0.052
+"CID3586__variable_4","CID3586","variable","Plasmablasts",0,500,0
+"CID3586__variable_4","CID3586","variable","PVL",21,500,0.042
+"CID3586__variable_4","CID3586","variable","T-cells",230,500,0.46
+"CID3586__variable_5","CID3586","variable","B-cells",118,500,0.236
+"CID3586__variable_5","CID3586","variable","CAFs",72,500,0.144
+"CID3586__variable_5","CID3586","variable","Cancer Epithelial",0,500,0
+"CID3586__variable_5","CID3586","variable","Endothelial",50,500,0.1
+"CID3586__variable_5","CID3586","variable","Myeloid",57,500,0.114
+"CID3586__variable_5","CID3586","variable","Normal Epithelial",150,500,0.3
+"CID3586__variable_5","CID3586","variable","Plasmablasts",0,500,0
+"CID3586__variable_5","CID3586","variable","PVL",19,500,0.038
+"CID3586__variable_5","CID3586","variable","T-cells",34,500,0.068
+"CID3586__variable_6","CID3586","variable","B-cells",155,500,0.31
+"CID3586__variable_6","CID3586","variable","CAFs",58,500,0.116
+"CID3586__variable_6","CID3586","variable","Cancer Epithelial",0,500,0
+"CID3586__variable_6","CID3586","variable","Endothelial",1,500,0.002
+"CID3586__variable_6","CID3586","variable","Myeloid",60,500,0.12
+"CID3586__variable_6","CID3586","variable","Normal Epithelial",163,500,0.326
+"CID3586__variable_6","CID3586","variable","Plasmablasts",0,500,0
+"CID3586__variable_6","CID3586","variable","PVL",21,500,0.042
+"CID3586__variable_6","CID3586","variable","T-cells",42,500,0.084
+"CID3586__variable_7","CID3586","variable","B-cells",107,500,0.214
+"CID3586__variable_7","CID3586","variable","CAFs",9,500,0.018
+"CID3586__variable_7","CID3586","variable","Cancer Epithelial",0,500,0
+"CID3586__variable_7","CID3586","variable","Endothelial",134,500,0.268
+"CID3586__variable_7","CID3586","variable","Myeloid",64,500,0.128
+"CID3586__variable_7","CID3586","variable","Normal Epithelial",17,500,0.034
+"CID3586__variable_7","CID3586","variable","Plasmablasts",0,500,0
+"CID3586__variable_7","CID3586","variable","PVL",21,500,0.042
+"CID3586__variable_7","CID3586","variable","T-cells",148,500,0.296
+"CID3586__variable_8","CID3586","variable","B-cells",79,500,0.158
+"CID3586__variable_8","CID3586","variable","CAFs",102,500,0.204
+"CID3586__variable_8","CID3586","variable","Cancer Epithelial",0,500,0
+"CID3586__variable_8","CID3586","variable","Endothelial",134,500,0.268
+"CID3586__variable_8","CID3586","variable","Myeloid",97,500,0.194
+"CID3586__variable_8","CID3586","variable","Normal Epithelial",64,500,0.128
+"CID3586__variable_8","CID3586","variable","Plasmablasts",0,500,0
+"CID3586__variable_8","CID3586","variable","PVL",21,500,0.042
+"CID3586__variable_8","CID3586","variable","T-cells",3,500,0.006
+"CID3586__variable_9","CID3586","variable","B-cells",174,500,0.348
+"CID3586__variable_9","CID3586","variable","CAFs",20,500,0.04
+"CID3586__variable_9","CID3586","variable","Cancer Epithelial",0,500,0
+"CID3586__variable_9","CID3586","variable","Endothelial",75,500,0.15
+"CID3586__variable_9","CID3586","variable","Myeloid",70,500,0.14
+"CID3586__variable_9","CID3586","variable","Normal Epithelial",65,500,0.13
+"CID3586__variable_9","CID3586","variable","Plasmablasts",0,500,0
+"CID3586__variable_9","CID3586","variable","PVL",21,500,0.042
+"CID3586__variable_9","CID3586","variable","T-cells",75,500,0.15
+"CID3586__variable_10","CID3586","variable","B-cells",48,500,0.096
+"CID3586__variable_10","CID3586","variable","CAFs",32,500,0.064
+"CID3586__variable_10","CID3586","variable","Cancer Epithelial",0,500,0
+"CID3586__variable_10","CID3586","variable","Endothelial",22,500,0.044
+"CID3586__variable_10","CID3586","variable","Myeloid",172,500,0.344
+"CID3586__variable_10","CID3586","variable","Normal Epithelial",91,500,0.182
+"CID3586__variable_10","CID3586","variable","Plasmablasts",0,500,0
+"CID3586__variable_10","CID3586","variable","PVL",21,500,0.042
+"CID3586__variable_10","CID3586","variable","T-cells",114,500,0.228
+"CID3921__natural","CID3921","natural","B-cells",162,3024,0.0535714285714286
+"CID3921__natural","CID3921","natural","CAFs",106,3024,0.0350529100529101
+"CID3921__natural","CID3921","natural","Cancer Epithelial",441,3024,0.145833333333333
+"CID3921__natural","CID3921","natural","Endothelial",210,3024,0.0694444444444444
+"CID3921__natural","CID3921","natural","Myeloid",385,3024,0.127314814814815
+"CID3921__natural","CID3921","natural","Normal Epithelial",0,3024,0
+"CID3921__natural","CID3921","natural","Plasmablasts",175,3024,0.0578703703703704
+"CID3921__natural","CID3921","natural","PVL",72,3024,0.0238095238095238
+"CID3921__natural","CID3921","natural","T-cells",1473,3024,0.487103174603175
+"CID3921__uniform_1","CID3921","uniform","B-cells",29,500,0.058
+"CID3921__uniform_1","CID3921","uniform","CAFs",13,500,0.026
+"CID3921__uniform_1","CID3921","uniform","Cancer Epithelial",65,500,0.13
+"CID3921__uniform_1","CID3921","uniform","Endothelial",35,500,0.07
+"CID3921__uniform_1","CID3921","uniform","Myeloid",66,500,0.132
+"CID3921__uniform_1","CID3921","uniform","Normal Epithelial",0,500,0
+"CID3921__uniform_1","CID3921","uniform","Plasmablasts",31,500,0.062
+"CID3921__uniform_1","CID3921","uniform","PVL",5,500,0.01
+"CID3921__uniform_1","CID3921","uniform","T-cells",256,500,0.512
+"CID3921__uniform_2","CID3921","uniform","B-cells",33,500,0.066
+"CID3921__uniform_2","CID3921","uniform","CAFs",16,500,0.032
+"CID3921__uniform_2","CID3921","uniform","Cancer Epithelial",75,500,0.15
+"CID3921__uniform_2","CID3921","uniform","Endothelial",35,500,0.07
+"CID3921__uniform_2","CID3921","uniform","Myeloid",60,500,0.12
+"CID3921__uniform_2","CID3921","uniform","Normal Epithelial",0,500,0
+"CID3921__uniform_2","CID3921","uniform","Plasmablasts",26,500,0.052
+"CID3921__uniform_2","CID3921","uniform","PVL",12,500,0.024
+"CID3921__uniform_2","CID3921","uniform","T-cells",243,500,0.486
+"CID3921__uniform_3","CID3921","uniform","B-cells",25,500,0.05
+"CID3921__uniform_3","CID3921","uniform","CAFs",15,500,0.03
+"CID3921__uniform_3","CID3921","uniform","Cancer Epithelial",69,500,0.138
+"CID3921__uniform_3","CID3921","uniform","Endothelial",43,500,0.086
+"CID3921__uniform_3","CID3921","uniform","Myeloid",62,500,0.124
+"CID3921__uniform_3","CID3921","uniform","Normal Epithelial",0,500,0
+"CID3921__uniform_3","CID3921","uniform","Plasmablasts",35,500,0.07
+"CID3921__uniform_3","CID3921","uniform","PVL",9,500,0.018
+"CID3921__uniform_3","CID3921","uniform","T-cells",242,500,0.484
+"CID3921__uniform_4","CID3921","uniform","B-cells",21,500,0.042
+"CID3921__uniform_4","CID3921","uniform","CAFs",15,500,0.03
+"CID3921__uniform_4","CID3921","uniform","Cancer Epithelial",76,500,0.152
+"CID3921__uniform_4","CID3921","uniform","Endothelial",33,500,0.066
+"CID3921__uniform_4","CID3921","uniform","Myeloid",61,500,0.122
+"CID3921__uniform_4","CID3921","uniform","Normal Epithelial",0,500,0
+"CID3921__uniform_4","CID3921","uniform","Plasmablasts",29,500,0.058
+"CID3921__uniform_4","CID3921","uniform","PVL",9,500,0.018
+"CID3921__uniform_4","CID3921","uniform","T-cells",256,500,0.512
+"CID3921__uniform_5","CID3921","uniform","B-cells",28,500,0.056
+"CID3921__uniform_5","CID3921","uniform","CAFs",18,500,0.036
+"CID3921__uniform_5","CID3921","uniform","Cancer Epithelial",69,500,0.138
+"CID3921__uniform_5","CID3921","uniform","Endothelial",23,500,0.046
+"CID3921__uniform_5","CID3921","uniform","Myeloid",60,500,0.12
+"CID3921__uniform_5","CID3921","uniform","Normal Epithelial",0,500,0
+"CID3921__uniform_5","CID3921","uniform","Plasmablasts",30,500,0.06
+"CID3921__uniform_5","CID3921","uniform","PVL",15,500,0.03
+"CID3921__uniform_5","CID3921","uniform","T-cells",257,500,0.514
+"CID3921__uniform_6","CID3921","uniform","B-cells",24,500,0.048
+"CID3921__uniform_6","CID3921","uniform","CAFs",17,500,0.034
+"CID3921__uniform_6","CID3921","uniform","Cancer Epithelial",66,500,0.132
+"CID3921__uniform_6","CID3921","uniform","Endothelial",23,500,0.046
+"CID3921__uniform_6","CID3921","uniform","Myeloid",62,500,0.124
+"CID3921__uniform_6","CID3921","uniform","Normal Epithelial",0,500,0
+"CID3921__uniform_6","CID3921","uniform","Plasmablasts",35,500,0.07
+"CID3921__uniform_6","CID3921","uniform","PVL",10,500,0.02
+"CID3921__uniform_6","CID3921","uniform","T-cells",263,500,0.526
+"CID3921__uniform_7","CID3921","uniform","B-cells",29,500,0.058
+"CID3921__uniform_7","CID3921","uniform","CAFs",22,500,0.044
+"CID3921__uniform_7","CID3921","uniform","Cancer Epithelial",61,500,0.122
+"CID3921__uniform_7","CID3921","uniform","Endothelial",31,500,0.062
+"CID3921__uniform_7","CID3921","uniform","Myeloid",64,500,0.128
+"CID3921__uniform_7","CID3921","uniform","Normal Epithelial",0,500,0
+"CID3921__uniform_7","CID3921","uniform","Plasmablasts",28,500,0.056
+"CID3921__uniform_7","CID3921","uniform","PVL",13,500,0.026
+"CID3921__uniform_7","CID3921","uniform","T-cells",252,500,0.504
+"CID3921__uniform_8","CID3921","uniform","B-cells",29,500,0.058
+"CID3921__uniform_8","CID3921","uniform","CAFs",18,500,0.036
+"CID3921__uniform_8","CID3921","uniform","Cancer Epithelial",67,500,0.134
+"CID3921__uniform_8","CID3921","uniform","Endothelial",39,500,0.078
+"CID3921__uniform_8","CID3921","uniform","Myeloid",65,500,0.13
+"CID3921__uniform_8","CID3921","uniform","Normal Epithelial",0,500,0
+"CID3921__uniform_8","CID3921","uniform","Plasmablasts",25,500,0.05
+"CID3921__uniform_8","CID3921","uniform","PVL",8,500,0.016
+"CID3921__uniform_8","CID3921","uniform","T-cells",249,500,0.498
+"CID3921__uniform_9","CID3921","uniform","B-cells",33,500,0.066
+"CID3921__uniform_9","CID3921","uniform","CAFs",15,500,0.03
+"CID3921__uniform_9","CID3921","uniform","Cancer Epithelial",69,500,0.138
+"CID3921__uniform_9","CID3921","uniform","Endothelial",33,500,0.066
+"CID3921__uniform_9","CID3921","uniform","Myeloid",68,500,0.136
+"CID3921__uniform_9","CID3921","uniform","Normal Epithelial",0,500,0
+"CID3921__uniform_9","CID3921","uniform","Plasmablasts",32,500,0.064
+"CID3921__uniform_9","CID3921","uniform","PVL",10,500,0.02
+"CID3921__uniform_9","CID3921","uniform","T-cells",240,500,0.48
+"CID3921__uniform_10","CID3921","uniform","B-cells",26,500,0.052
+"CID3921__uniform_10","CID3921","uniform","CAFs",12,500,0.024
+"CID3921__uniform_10","CID3921","uniform","Cancer Epithelial",64,500,0.128
+"CID3921__uniform_10","CID3921","uniform","Endothelial",34,500,0.068
+"CID3921__uniform_10","CID3921","uniform","Myeloid",52,500,0.104
+"CID3921__uniform_10","CID3921","uniform","Normal Epithelial",0,500,0
+"CID3921__uniform_10","CID3921","uniform","Plasmablasts",28,500,0.056
+"CID3921__uniform_10","CID3921","uniform","PVL",17,500,0.034
+"CID3921__uniform_10","CID3921","uniform","T-cells",267,500,0.534
+"CID3921__balanced_1","CID3921","balanced","B-cells",55,500,0.11
+"CID3921__balanced_1","CID3921","balanced","CAFs",55,500,0.11
+"CID3921__balanced_1","CID3921","balanced","Cancer Epithelial",70,500,0.14
+"CID3921__balanced_1","CID3921","balanced","Endothelial",65,500,0.13
+"CID3921__balanced_1","CID3921","balanced","Myeloid",78,500,0.156
+"CID3921__balanced_1","CID3921","balanced","Normal Epithelial",0,500,0
+"CID3921__balanced_1","CID3921","balanced","Plasmablasts",60,500,0.12
+"CID3921__balanced_1","CID3921","balanced","PVL",45,500,0.09
+"CID3921__balanced_1","CID3921","balanced","T-cells",72,500,0.144
+"CID3921__balanced_2","CID3921","balanced","B-cells",54,500,0.108
+"CID3921__balanced_2","CID3921","balanced","CAFs",51,500,0.102
+"CID3921__balanced_2","CID3921","balanced","Cancer Epithelial",72,500,0.144
+"CID3921__balanced_2","CID3921","balanced","Endothelial",68,500,0.136
+"CID3921__balanced_2","CID3921","balanced","Myeloid",58,500,0.116
+"CID3921__balanced_2","CID3921","balanced","Normal Epithelial",0,500,0
+"CID3921__balanced_2","CID3921","balanced","Plasmablasts",63,500,0.126
+"CID3921__balanced_2","CID3921","balanced","PVL",50,500,0.1
+"CID3921__balanced_2","CID3921","balanced","T-cells",84,500,0.168
+"CID3921__balanced_3","CID3921","balanced","B-cells",58,500,0.116
+"CID3921__balanced_3","CID3921","balanced","CAFs",54,500,0.108
+"CID3921__balanced_3","CID3921","balanced","Cancer Epithelial",78,500,0.156
+"CID3921__balanced_3","CID3921","balanced","Endothelial",69,500,0.138
+"CID3921__balanced_3","CID3921","balanced","Myeloid",63,500,0.126
+"CID3921__balanced_3","CID3921","balanced","Normal Epithelial",0,500,0
+"CID3921__balanced_3","CID3921","balanced","Plasmablasts",60,500,0.12
+"CID3921__balanced_3","CID3921","balanced","PVL",47,500,0.094
+"CID3921__balanced_3","CID3921","balanced","T-cells",71,500,0.142
+"CID3921__balanced_4","CID3921","balanced","B-cells",68,500,0.136
+"CID3921__balanced_4","CID3921","balanced","CAFs",58,500,0.116
+"CID3921__balanced_4","CID3921","balanced","Cancer Epithelial",69,500,0.138
+"CID3921__balanced_4","CID3921","balanced","Endothelial",64,500,0.128
+"CID3921__balanced_4","CID3921","balanced","Myeloid",64,500,0.128
+"CID3921__balanced_4","CID3921","balanced","Normal Epithelial",0,500,0
+"CID3921__balanced_4","CID3921","balanced","Plasmablasts",64,500,0.128
+"CID3921__balanced_4","CID3921","balanced","PVL",51,500,0.102
+"CID3921__balanced_4","CID3921","balanced","T-cells",62,500,0.124
+"CID3921__balanced_5","CID3921","balanced","B-cells",56,500,0.112
+"CID3921__balanced_5","CID3921","balanced","CAFs",64,500,0.128
+"CID3921__balanced_5","CID3921","balanced","Cancer Epithelial",70,500,0.14
+"CID3921__balanced_5","CID3921","balanced","Endothelial",59,500,0.118
+"CID3921__balanced_5","CID3921","balanced","Myeloid",57,500,0.114
+"CID3921__balanced_5","CID3921","balanced","Normal Epithelial",0,500,0
+"CID3921__balanced_5","CID3921","balanced","Plasmablasts",68,500,0.136
+"CID3921__balanced_5","CID3921","balanced","PVL",42,500,0.084
+"CID3921__balanced_5","CID3921","balanced","T-cells",84,500,0.168
+"CID3921__balanced_6","CID3921","balanced","B-cells",61,500,0.122
+"CID3921__balanced_6","CID3921","balanced","CAFs",49,500,0.098
+"CID3921__balanced_6","CID3921","balanced","Cancer Epithelial",66,500,0.132
+"CID3921__balanced_6","CID3921","balanced","Endothelial",68,500,0.136
+"CID3921__balanced_6","CID3921","balanced","Myeloid",58,500,0.116
+"CID3921__balanced_6","CID3921","balanced","Normal Epithelial",0,500,0
+"CID3921__balanced_6","CID3921","balanced","Plasmablasts",57,500,0.114
+"CID3921__balanced_6","CID3921","balanced","PVL",51,500,0.102
+"CID3921__balanced_6","CID3921","balanced","T-cells",90,500,0.18
+"CID3921__balanced_7","CID3921","balanced","B-cells",61,500,0.122
+"CID3921__balanced_7","CID3921","balanced","CAFs",51,500,0.102
+"CID3921__balanced_7","CID3921","balanced","Cancer Epithelial",75,500,0.15
+"CID3921__balanced_7","CID3921","balanced","Endothelial",70,500,0.14
+"CID3921__balanced_7","CID3921","balanced","Myeloid",71,500,0.142
+"CID3921__balanced_7","CID3921","balanced","Normal Epithelial",0,500,0
+"CID3921__balanced_7","CID3921","balanced","Plasmablasts",51,500,0.102
+"CID3921__balanced_7","CID3921","balanced","PVL",49,500,0.098
+"CID3921__balanced_7","CID3921","balanced","T-cells",72,500,0.144
+"CID3921__balanced_8","CID3921","balanced","B-cells",63,500,0.126
+"CID3921__balanced_8","CID3921","balanced","CAFs",57,500,0.114
+"CID3921__balanced_8","CID3921","balanced","Cancer Epithelial",64,500,0.128
+"CID3921__balanced_8","CID3921","balanced","Endothelial",60,500,0.12
+"CID3921__balanced_8","CID3921","balanced","Myeloid",57,500,0.114
+"CID3921__balanced_8","CID3921","balanced","Normal Epithelial",0,500,0
+"CID3921__balanced_8","CID3921","balanced","Plasmablasts",71,500,0.142
+"CID3921__balanced_8","CID3921","balanced","PVL",47,500,0.094
+"CID3921__balanced_8","CID3921","balanced","T-cells",81,500,0.162
+"CID3921__balanced_9","CID3921","balanced","B-cells",60,500,0.12
+"CID3921__balanced_9","CID3921","balanced","CAFs",59,500,0.118
+"CID3921__balanced_9","CID3921","balanced","Cancer Epithelial",77,500,0.154
+"CID3921__balanced_9","CID3921","balanced","Endothelial",59,500,0.118
+"CID3921__balanced_9","CID3921","balanced","Myeloid",71,500,0.142
+"CID3921__balanced_9","CID3921","balanced","Normal Epithelial",0,500,0
+"CID3921__balanced_9","CID3921","balanced","Plasmablasts",60,500,0.12
+"CID3921__balanced_9","CID3921","balanced","PVL",48,500,0.096
+"CID3921__balanced_9","CID3921","balanced","T-cells",66,500,0.132
+"CID3921__balanced_10","CID3921","balanced","B-cells",70,500,0.14
+"CID3921__balanced_10","CID3921","balanced","CAFs",55,500,0.11
+"CID3921__balanced_10","CID3921","balanced","Cancer Epithelial",65,500,0.13
+"CID3921__balanced_10","CID3921","balanced","Endothelial",75,500,0.15
+"CID3921__balanced_10","CID3921","balanced","Myeloid",62,500,0.124
+"CID3921__balanced_10","CID3921","balanced","Normal Epithelial",0,500,0
+"CID3921__balanced_10","CID3921","balanced","Plasmablasts",57,500,0.114
+"CID3921__balanced_10","CID3921","balanced","PVL",44,500,0.088
+"CID3921__balanced_10","CID3921","balanced","T-cells",72,500,0.144
+"CID3921__variable_1","CID3921","variable","B-cells",87,500,0.174
+"CID3921__variable_1","CID3921","variable","CAFs",100,500,0.2
+"CID3921__variable_1","CID3921","variable","Cancer Epithelial",24,500,0.048
+"CID3921__variable_1","CID3921","variable","Endothelial",124,500,0.248
+"CID3921__variable_1","CID3921","variable","Myeloid",14,500,0.028
+"CID3921__variable_1","CID3921","variable","Normal Epithelial",0,500,0
+"CID3921__variable_1","CID3921","variable","Plasmablasts",40,500,0.08
+"CID3921__variable_1","CID3921","variable","PVL",64,500,0.128
+"CID3921__variable_1","CID3921","variable","T-cells",47,500,0.094
+"CID3921__variable_2","CID3921","variable","B-cells",29,500,0.058
+"CID3921__variable_2","CID3921","variable","CAFs",36,500,0.072
+"CID3921__variable_2","CID3921","variable","Cancer Epithelial",143,500,0.286
+"CID3921__variable_2","CID3921","variable","Endothelial",98,500,0.196
+"CID3921__variable_2","CID3921","variable","Myeloid",17,500,0.034
+"CID3921__variable_2","CID3921","variable","Normal Epithelial",0,500,0
+"CID3921__variable_2","CID3921","variable","Plasmablasts",6,500,0.012
+"CID3921__variable_2","CID3921","variable","PVL",61,500,0.122
+"CID3921__variable_2","CID3921","variable","T-cells",110,500,0.22
+"CID3921__variable_3","CID3921","variable","B-cells",6,500,0.012
+"CID3921__variable_3","CID3921","variable","CAFs",35,500,0.07
+"CID3921__variable_3","CID3921","variable","Cancer Epithelial",103,500,0.206
+"CID3921__variable_3","CID3921","variable","Endothelial",54,500,0.108
+"CID3921__variable_3","CID3921","variable","Myeloid",198,500,0.396
+"CID3921__variable_3","CID3921","variable","Normal Epithelial",0,500,0
+"CID3921__variable_3","CID3921","variable","Plasmablasts",78,500,0.156
+"CID3921__variable_3","CID3921","variable","PVL",11,500,0.022
+"CID3921__variable_3","CID3921","variable","T-cells",15,500,0.03
+"CID3921__variable_4","CID3921","variable","B-cells",18,500,0.036
+"CID3921__variable_4","CID3921","variable","CAFs",8,500,0.016
+"CID3921__variable_4","CID3921","variable","Cancer Epithelial",96,500,0.192
+"CID3921__variable_4","CID3921","variable","Endothelial",39,500,0.078
+"CID3921__variable_4","CID3921","variable","Myeloid",203,500,0.406
+"CID3921__variable_4","CID3921","variable","Normal Epithelial",0,500,0
+"CID3921__variable_4","CID3921","variable","Plasmablasts",20,500,0.04
+"CID3921__variable_4","CID3921","variable","PVL",29,500,0.058
+"CID3921__variable_4","CID3921","variable","T-cells",87,500,0.174
+"CID3921__variable_5","CID3921","variable","B-cells",22,500,0.044
+"CID3921__variable_5","CID3921","variable","CAFs",23,500,0.046
+"CID3921__variable_5","CID3921","variable","Cancer Epithelial",35,500,0.07
+"CID3921__variable_5","CID3921","variable","Endothelial",106,500,0.212
+"CID3921__variable_5","CID3921","variable","Myeloid",102,500,0.204
+"CID3921__variable_5","CID3921","variable","Normal Epithelial",0,500,0
+"CID3921__variable_5","CID3921","variable","Plasmablasts",9,500,0.018
+"CID3921__variable_5","CID3921","variable","PVL",49,500,0.098
+"CID3921__variable_5","CID3921","variable","T-cells",154,500,0.308
+"CID3921__variable_6","CID3921","variable","B-cells",121,500,0.242
+"CID3921__variable_6","CID3921","variable","CAFs",52,500,0.104
+"CID3921__variable_6","CID3921","variable","Cancer Epithelial",22,500,0.044
+"CID3921__variable_6","CID3921","variable","Endothelial",90,500,0.18
+"CID3921__variable_6","CID3921","variable","Myeloid",75,500,0.15
+"CID3921__variable_6","CID3921","variable","Normal Epithelial",0,500,0
+"CID3921__variable_6","CID3921","variable","Plasmablasts",2,500,0.004
+"CID3921__variable_6","CID3921","variable","PVL",10,500,0.02
+"CID3921__variable_6","CID3921","variable","T-cells",128,500,0.256
+"CID3921__variable_7","CID3921","variable","B-cells",17,500,0.034
+"CID3921__variable_7","CID3921","variable","CAFs",3,500,0.006
+"CID3921__variable_7","CID3921","variable","Cancer Epithelial",60,500,0.12
+"CID3921__variable_7","CID3921","variable","Endothelial",108,500,0.216
+"CID3921__variable_7","CID3921","variable","Myeloid",49,500,0.098
+"CID3921__variable_7","CID3921","variable","Normal Epithelial",0,500,0
+"CID3921__variable_7","CID3921","variable","Plasmablasts",8,500,0.016
+"CID3921__variable_7","CID3921","variable","PVL",62,500,0.124
+"CID3921__variable_7","CID3921","variable","T-cells",193,500,0.386
+"CID3921__variable_8","CID3921","variable","B-cells",74,500,0.148
+"CID3921__variable_8","CID3921","variable","CAFs",61,500,0.122
+"CID3921__variable_8","CID3921","variable","Cancer Epithelial",63,500,0.126
+"CID3921__variable_8","CID3921","variable","Endothelial",9,500,0.018
+"CID3921__variable_8","CID3921","variable","Myeloid",106,500,0.212
+"CID3921__variable_8","CID3921","variable","Normal Epithelial",0,500,0
+"CID3921__variable_8","CID3921","variable","Plasmablasts",35,500,0.07
+"CID3921__variable_8","CID3921","variable","PVL",51,500,0.102
+"CID3921__variable_8","CID3921","variable","T-cells",101,500,0.202
+"CID3921__variable_9","CID3921","variable","B-cells",134,500,0.268
+"CID3921__variable_9","CID3921","variable","CAFs",57,500,0.114
+"CID3921__variable_9","CID3921","variable","Cancer Epithelial",168,500,0.336
+"CID3921__variable_9","CID3921","variable","Endothelial",63,500,0.126
+"CID3921__variable_9","CID3921","variable","Myeloid",21,500,0.042
+"CID3921__variable_9","CID3921","variable","Normal Epithelial",0,500,0
+"CID3921__variable_9","CID3921","variable","Plasmablasts",5,500,0.01
+"CID3921__variable_9","CID3921","variable","PVL",44,500,0.088
+"CID3921__variable_9","CID3921","variable","T-cells",8,500,0.016
+"CID3921__variable_10","CID3921","variable","B-cells",114,500,0.228
+"CID3921__variable_10","CID3921","variable","CAFs",75,500,0.15
+"CID3921__variable_10","CID3921","variable","Cancer Epithelial",46,500,0.092
+"CID3921__variable_10","CID3921","variable","Endothelial",44,500,0.088
+"CID3921__variable_10","CID3921","variable","Myeloid",119,500,0.238
+"CID3921__variable_10","CID3921","variable","Normal Epithelial",0,500,0
+"CID3921__variable_10","CID3921","variable","Plasmablasts",31,500,0.062
+"CID3921__variable_10","CID3921","variable","PVL",15,500,0.03
+"CID3921__variable_10","CID3921","variable","T-cells",56,500,0.112
+"CID4290A__natural","CID4290A","natural","B-cells",117,5789,0.0202107445154604
+"CID4290A__natural","CID4290A","natural","CAFs",280,5789,0.0483675937122128
+"CID4290A__natural","CID4290A","natural","Cancer Epithelial",4053,5789,0.700120918984281
+"CID4290A__natural","CID4290A","natural","Endothelial",298,5789,0.0514769390222836
+"CID4290A__natural","CID4290A","natural","Myeloid",341,5789,0.0589048194852306
+"CID4290A__natural","CID4290A","natural","Normal Epithelial",18,5789,0.00310934531007082
+"CID4290A__natural","CID4290A","natural","Plasmablasts",0,5789,0
+"CID4290A__natural","CID4290A","natural","PVL",140,5789,0.0241837968561064
+"CID4290A__natural","CID4290A","natural","T-cells",542,5789,0.0936258421143548
+"CID4290A__uniform_1","CID4290A","uniform","B-cells",5,500,0.01
+"CID4290A__uniform_1","CID4290A","uniform","CAFs",26,500,0.052
+"CID4290A__uniform_1","CID4290A","uniform","Cancer Epithelial",340,500,0.68
+"CID4290A__uniform_1","CID4290A","uniform","Endothelial",36,500,0.072
+"CID4290A__uniform_1","CID4290A","uniform","Myeloid",30,500,0.06
+"CID4290A__uniform_1","CID4290A","uniform","Normal Epithelial",2,500,0.004
+"CID4290A__uniform_1","CID4290A","uniform","Plasmablasts",0,500,0
+"CID4290A__uniform_1","CID4290A","uniform","PVL",15,500,0.03
+"CID4290A__uniform_1","CID4290A","uniform","T-cells",46,500,0.092
+"CID4290A__uniform_2","CID4290A","uniform","B-cells",9,500,0.018
+"CID4290A__uniform_2","CID4290A","uniform","CAFs",20,500,0.04
+"CID4290A__uniform_2","CID4290A","uniform","Cancer Epithelial",363,500,0.726
+"CID4290A__uniform_2","CID4290A","uniform","Endothelial",22,500,0.044
+"CID4290A__uniform_2","CID4290A","uniform","Myeloid",24,500,0.048
+"CID4290A__uniform_2","CID4290A","uniform","Normal Epithelial",4,500,0.008
+"CID4290A__uniform_2","CID4290A","uniform","Plasmablasts",0,500,0
+"CID4290A__uniform_2","CID4290A","uniform","PVL",8,500,0.016
+"CID4290A__uniform_2","CID4290A","uniform","T-cells",50,500,0.1
+"CID4290A__uniform_3","CID4290A","uniform","B-cells",11,500,0.022
+"CID4290A__uniform_3","CID4290A","uniform","CAFs",25,500,0.05
+"CID4290A__uniform_3","CID4290A","uniform","Cancer Epithelial",351,500,0.702
+"CID4290A__uniform_3","CID4290A","uniform","Endothelial",28,500,0.056
+"CID4290A__uniform_3","CID4290A","uniform","Myeloid",30,500,0.06
+"CID4290A__uniform_3","CID4290A","uniform","Normal Epithelial",1,500,0.002
+"CID4290A__uniform_3","CID4290A","uniform","Plasmablasts",0,500,0
+"CID4290A__uniform_3","CID4290A","uniform","PVL",12,500,0.024
+"CID4290A__uniform_3","CID4290A","uniform","T-cells",42,500,0.084
+"CID4290A__uniform_4","CID4290A","uniform","B-cells",9,500,0.018
+"CID4290A__uniform_4","CID4290A","uniform","CAFs",28,500,0.056
+"CID4290A__uniform_4","CID4290A","uniform","Cancer Epithelial",349,500,0.698
+"CID4290A__uniform_4","CID4290A","uniform","Endothelial",25,500,0.05
+"CID4290A__uniform_4","CID4290A","uniform","Myeloid",32,500,0.064
+"CID4290A__uniform_4","CID4290A","uniform","Normal Epithelial",1,500,0.002
+"CID4290A__uniform_4","CID4290A","uniform","Plasmablasts",0,500,0
+"CID4290A__uniform_4","CID4290A","uniform","PVL",9,500,0.018
+"CID4290A__uniform_4","CID4290A","uniform","T-cells",47,500,0.094
+"CID4290A__uniform_5","CID4290A","uniform","B-cells",6,500,0.012
+"CID4290A__uniform_5","CID4290A","uniform","CAFs",27,500,0.054
+"CID4290A__uniform_5","CID4290A","uniform","Cancer Epithelial",346,500,0.692
+"CID4290A__uniform_5","CID4290A","uniform","Endothelial",29,500,0.058
+"CID4290A__uniform_5","CID4290A","uniform","Myeloid",29,500,0.058
+"CID4290A__uniform_5","CID4290A","uniform","Normal Epithelial",0,500,0
+"CID4290A__uniform_5","CID4290A","uniform","Plasmablasts",0,500,0
+"CID4290A__uniform_5","CID4290A","uniform","PVL",9,500,0.018
+"CID4290A__uniform_5","CID4290A","uniform","T-cells",54,500,0.108
+"CID4290A__uniform_6","CID4290A","uniform","B-cells",7,500,0.014
+"CID4290A__uniform_6","CID4290A","uniform","CAFs",28,500,0.056
+"CID4290A__uniform_6","CID4290A","uniform","Cancer Epithelial",362,500,0.724
+"CID4290A__uniform_6","CID4290A","uniform","Endothelial",16,500,0.032
+"CID4290A__uniform_6","CID4290A","uniform","Myeloid",24,500,0.048
+"CID4290A__uniform_6","CID4290A","uniform","Normal Epithelial",3,500,0.006
+"CID4290A__uniform_6","CID4290A","uniform","Plasmablasts",0,500,0
+"CID4290A__uniform_6","CID4290A","uniform","PVL",7,500,0.014
+"CID4290A__uniform_6","CID4290A","uniform","T-cells",53,500,0.106
+"CID4290A__uniform_7","CID4290A","uniform","B-cells",5,500,0.01
+"CID4290A__uniform_7","CID4290A","uniform","CAFs",28,500,0.056
+"CID4290A__uniform_7","CID4290A","uniform","Cancer Epithelial",358,500,0.716
+"CID4290A__uniform_7","CID4290A","uniform","Endothelial",22,500,0.044
+"CID4290A__uniform_7","CID4290A","uniform","Myeloid",28,500,0.056
+"CID4290A__uniform_7","CID4290A","uniform","Normal Epithelial",5,500,0.01
+"CID4290A__uniform_7","CID4290A","uniform","Plasmablasts",0,500,0
+"CID4290A__uniform_7","CID4290A","uniform","PVL",8,500,0.016
+"CID4290A__uniform_7","CID4290A","uniform","T-cells",46,500,0.092
+"CID4290A__uniform_8","CID4290A","uniform","B-cells",11,500,0.022
+"CID4290A__uniform_8","CID4290A","uniform","CAFs",22,500,0.044
+"CID4290A__uniform_8","CID4290A","uniform","Cancer Epithelial",344,500,0.688
+"CID4290A__uniform_8","CID4290A","uniform","Endothelial",34,500,0.068
+"CID4290A__uniform_8","CID4290A","uniform","Myeloid",39,500,0.078
+"CID4290A__uniform_8","CID4290A","uniform","Normal Epithelial",3,500,0.006
+"CID4290A__uniform_8","CID4290A","uniform","Plasmablasts",0,500,0
+"CID4290A__uniform_8","CID4290A","uniform","PVL",12,500,0.024
+"CID4290A__uniform_8","CID4290A","uniform","T-cells",35,500,0.07
+"CID4290A__uniform_9","CID4290A","uniform","B-cells",9,500,0.018
+"CID4290A__uniform_9","CID4290A","uniform","CAFs",22,500,0.044
+"CID4290A__uniform_9","CID4290A","uniform","Cancer Epithelial",359,500,0.718
+"CID4290A__uniform_9","CID4290A","uniform","Endothelial",20,500,0.04
+"CID4290A__uniform_9","CID4290A","uniform","Myeloid",30,500,0.06
+"CID4290A__uniform_9","CID4290A","uniform","Normal Epithelial",1,500,0.002
+"CID4290A__uniform_9","CID4290A","uniform","Plasmablasts",0,500,0
+"CID4290A__uniform_9","CID4290A","uniform","PVL",11,500,0.022
+"CID4290A__uniform_9","CID4290A","uniform","T-cells",48,500,0.096
+"CID4290A__uniform_10","CID4290A","uniform","B-cells",14,500,0.028
+"CID4290A__uniform_10","CID4290A","uniform","CAFs",26,500,0.052
+"CID4290A__uniform_10","CID4290A","uniform","Cancer Epithelial",350,500,0.7
+"CID4290A__uniform_10","CID4290A","uniform","Endothelial",27,500,0.054
+"CID4290A__uniform_10","CID4290A","uniform","Myeloid",29,500,0.058
+"CID4290A__uniform_10","CID4290A","uniform","Normal Epithelial",1,500,0.002
+"CID4290A__uniform_10","CID4290A","uniform","Plasmablasts",0,500,0
+"CID4290A__uniform_10","CID4290A","uniform","PVL",12,500,0.024
+"CID4290A__uniform_10","CID4290A","uniform","T-cells",41,500,0.082
+"CID4290A__balanced_1","CID4290A","balanced","B-cells",59,500,0.118
+"CID4290A__balanced_1","CID4290A","balanced","CAFs",68,500,0.136
+"CID4290A__balanced_1","CID4290A","balanced","Cancer Epithelial",68,500,0.136
+"CID4290A__balanced_1","CID4290A","balanced","Endothelial",75,500,0.15
+"CID4290A__balanced_1","CID4290A","balanced","Myeloid",63,500,0.126
+"CID4290A__balanced_1","CID4290A","balanced","Normal Epithelial",18,500,0.036
+"CID4290A__balanced_1","CID4290A","balanced","Plasmablasts",0,500,0
+"CID4290A__balanced_1","CID4290A","balanced","PVL",72,500,0.144
+"CID4290A__balanced_1","CID4290A","balanced","T-cells",77,500,0.154
+"CID4290A__balanced_2","CID4290A","balanced","B-cells",63,500,0.126
+"CID4290A__balanced_2","CID4290A","balanced","CAFs",76,500,0.152
+"CID4290A__balanced_2","CID4290A","balanced","Cancer Epithelial",66,500,0.132
+"CID4290A__balanced_2","CID4290A","balanced","Endothelial",54,500,0.108
+"CID4290A__balanced_2","CID4290A","balanced","Myeloid",68,500,0.136
+"CID4290A__balanced_2","CID4290A","balanced","Normal Epithelial",18,500,0.036
+"CID4290A__balanced_2","CID4290A","balanced","Plasmablasts",0,500,0
+"CID4290A__balanced_2","CID4290A","balanced","PVL",66,500,0.132
+"CID4290A__balanced_2","CID4290A","balanced","T-cells",89,500,0.178
+"CID4290A__balanced_3","CID4290A","balanced","B-cells",52,500,0.104
+"CID4290A__balanced_3","CID4290A","balanced","CAFs",63,500,0.126
+"CID4290A__balanced_3","CID4290A","balanced","Cancer Epithelial",88,500,0.176
+"CID4290A__balanced_3","CID4290A","balanced","Endothelial",61,500,0.122
+"CID4290A__balanced_3","CID4290A","balanced","Myeloid",80,500,0.16
+"CID4290A__balanced_3","CID4290A","balanced","Normal Epithelial",18,500,0.036
+"CID4290A__balanced_3","CID4290A","balanced","Plasmablasts",0,500,0
+"CID4290A__balanced_3","CID4290A","balanced","PVL",64,500,0.128
+"CID4290A__balanced_3","CID4290A","balanced","T-cells",74,500,0.148
+"CID4290A__balanced_4","CID4290A","balanced","B-cells",55,500,0.11
+"CID4290A__balanced_4","CID4290A","balanced","CAFs",64,500,0.128
+"CID4290A__balanced_4","CID4290A","balanced","Cancer Epithelial",88,500,0.176
+"CID4290A__balanced_4","CID4290A","balanced","Endothelial",70,500,0.14
+"CID4290A__balanced_4","CID4290A","balanced","Myeloid",61,500,0.122
+"CID4290A__balanced_4","CID4290A","balanced","Normal Epithelial",17,500,0.034
+"CID4290A__balanced_4","CID4290A","balanced","Plasmablasts",0,500,0
+"CID4290A__balanced_4","CID4290A","balanced","PVL",54,500,0.108
+"CID4290A__balanced_4","CID4290A","balanced","T-cells",91,500,0.182
+"CID4290A__balanced_5","CID4290A","balanced","B-cells",55,500,0.11
+"CID4290A__balanced_5","CID4290A","balanced","CAFs",59,500,0.118
+"CID4290A__balanced_5","CID4290A","balanced","Cancer Epithelial",74,500,0.148
+"CID4290A__balanced_5","CID4290A","balanced","Endothelial",78,500,0.156
+"CID4290A__balanced_5","CID4290A","balanced","Myeloid",74,500,0.148
+"CID4290A__balanced_5","CID4290A","balanced","Normal Epithelial",18,500,0.036
+"CID4290A__balanced_5","CID4290A","balanced","Plasmablasts",0,500,0
+"CID4290A__balanced_5","CID4290A","balanced","PVL",63,500,0.126
+"CID4290A__balanced_5","CID4290A","balanced","T-cells",79,500,0.158
+"CID4290A__balanced_6","CID4290A","balanced","B-cells",65,500,0.13
+"CID4290A__balanced_6","CID4290A","balanced","CAFs",75,500,0.15
+"CID4290A__balanced_6","CID4290A","balanced","Cancer Epithelial",72,500,0.144
+"CID4290A__balanced_6","CID4290A","balanced","Endothelial",67,500,0.134
+"CID4290A__balanced_6","CID4290A","balanced","Myeloid",74,500,0.148
+"CID4290A__balanced_6","CID4290A","balanced","Normal Epithelial",18,500,0.036
+"CID4290A__balanced_6","CID4290A","balanced","Plasmablasts",0,500,0
+"CID4290A__balanced_6","CID4290A","balanced","PVL",65,500,0.13
+"CID4290A__balanced_6","CID4290A","balanced","T-cells",64,500,0.128
+"CID4290A__balanced_7","CID4290A","balanced","B-cells",56,500,0.112
+"CID4290A__balanced_7","CID4290A","balanced","CAFs",68,500,0.136
+"CID4290A__balanced_7","CID4290A","balanced","Cancer Epithelial",97,500,0.194
+"CID4290A__balanced_7","CID4290A","balanced","Endothelial",73,500,0.146
+"CID4290A__balanced_7","CID4290A","balanced","Myeloid",64,500,0.128
+"CID4290A__balanced_7","CID4290A","balanced","Normal Epithelial",17,500,0.034
+"CID4290A__balanced_7","CID4290A","balanced","Plasmablasts",0,500,0
+"CID4290A__balanced_7","CID4290A","balanced","PVL",60,500,0.12
+"CID4290A__balanced_7","CID4290A","balanced","T-cells",65,500,0.13
+"CID4290A__balanced_8","CID4290A","balanced","B-cells",55,500,0.11
+"CID4290A__balanced_8","CID4290A","balanced","CAFs",70,500,0.14
+"CID4290A__balanced_8","CID4290A","balanced","Cancer Epithelial",70,500,0.14
+"CID4290A__balanced_8","CID4290A","balanced","Endothelial",70,500,0.14
+"CID4290A__balanced_8","CID4290A","balanced","Myeloid",73,500,0.146
+"CID4290A__balanced_8","CID4290A","balanced","Normal Epithelial",18,500,0.036
+"CID4290A__balanced_8","CID4290A","balanced","Plasmablasts",0,500,0
+"CID4290A__balanced_8","CID4290A","balanced","PVL",73,500,0.146
+"CID4290A__balanced_8","CID4290A","balanced","T-cells",71,500,0.142
+"CID4290A__balanced_9","CID4290A","balanced","B-cells",56,500,0.112
+"CID4290A__balanced_9","CID4290A","balanced","CAFs",66,500,0.132
+"CID4290A__balanced_9","CID4290A","balanced","Cancer Epithelial",90,500,0.18
+"CID4290A__balanced_9","CID4290A","balanced","Endothelial",61,500,0.122
+"CID4290A__balanced_9","CID4290A","balanced","Myeloid",70,500,0.14
+"CID4290A__balanced_9","CID4290A","balanced","Normal Epithelial",18,500,0.036
+"CID4290A__balanced_9","CID4290A","balanced","Plasmablasts",0,500,0
+"CID4290A__balanced_9","CID4290A","balanced","PVL",61,500,0.122
+"CID4290A__balanced_9","CID4290A","balanced","T-cells",78,500,0.156
+"CID4290A__balanced_10","CID4290A","balanced","B-cells",67,500,0.134
+"CID4290A__balanced_10","CID4290A","balanced","CAFs",73,500,0.146
+"CID4290A__balanced_10","CID4290A","balanced","Cancer Epithelial",67,500,0.134
+"CID4290A__balanced_10","CID4290A","balanced","Endothelial",67,500,0.134
+"CID4290A__balanced_10","CID4290A","balanced","Myeloid",73,500,0.146
+"CID4290A__balanced_10","CID4290A","balanced","Normal Epithelial",18,500,0.036
+"CID4290A__balanced_10","CID4290A","balanced","Plasmablasts",0,500,0
+"CID4290A__balanced_10","CID4290A","balanced","PVL",58,500,0.116
+"CID4290A__balanced_10","CID4290A","balanced","T-cells",77,500,0.154
+"CID4290A__variable_1","CID4290A","variable","B-cells",11,500,0.022
+"CID4290A__variable_1","CID4290A","variable","CAFs",29,500,0.058
+"CID4290A__variable_1","CID4290A","variable","Cancer Epithelial",164,500,0.328
+"CID4290A__variable_1","CID4290A","variable","Endothelial",68,500,0.136
+"CID4290A__variable_1","CID4290A","variable","Myeloid",130,500,0.26
+"CID4290A__variable_1","CID4290A","variable","Normal Epithelial",18,500,0.036
+"CID4290A__variable_1","CID4290A","variable","Plasmablasts",0,500,0
+"CID4290A__variable_1","CID4290A","variable","PVL",15,500,0.03
+"CID4290A__variable_1","CID4290A","variable","T-cells",65,500,0.13
+"CID4290A__variable_2","CID4290A","variable","B-cells",70,500,0.14
+"CID4290A__variable_2","CID4290A","variable","CAFs",104,500,0.208
+"CID4290A__variable_2","CID4290A","variable","Cancer Epithelial",9,500,0.018
+"CID4290A__variable_2","CID4290A","variable","Endothelial",123,500,0.246
+"CID4290A__variable_2","CID4290A","variable","Myeloid",59,500,0.118
+"CID4290A__variable_2","CID4290A","variable","Normal Epithelial",3,500,0.006
+"CID4290A__variable_2","CID4290A","variable","Plasmablasts",0,500,0
+"CID4290A__variable_2","CID4290A","variable","PVL",99,500,0.198
+"CID4290A__variable_2","CID4290A","variable","T-cells",33,500,0.066
+"CID4290A__variable_3","CID4290A","variable","B-cells",86,500,0.172
+"CID4290A__variable_3","CID4290A","variable","CAFs",11,500,0.022
+"CID4290A__variable_3","CID4290A","variable","Cancer Epithelial",11,500,0.022
+"CID4290A__variable_3","CID4290A","variable","Endothelial",84,500,0.168
+"CID4290A__variable_3","CID4290A","variable","Myeloid",155,500,0.31
+"CID4290A__variable_3","CID4290A","variable","Normal Epithelial",18,500,0.036
+"CID4290A__variable_3","CID4290A","variable","Plasmablasts",0,500,0
+"CID4290A__variable_3","CID4290A","variable","PVL",50,500,0.1
+"CID4290A__variable_3","CID4290A","variable","T-cells",85,500,0.17
+"CID4290A__variable_4","CID4290A","variable","B-cells",84,500,0.168
+"CID4290A__variable_4","CID4290A","variable","CAFs",182,500,0.364
+"CID4290A__variable_4","CID4290A","variable","Cancer Epithelial",99,500,0.198
+"CID4290A__variable_4","CID4290A","variable","Endothelial",72,500,0.144
+"CID4290A__variable_4","CID4290A","variable","Myeloid",0,500,0
+"CID4290A__variable_4","CID4290A","variable","Normal Epithelial",14,500,0.028
+"CID4290A__variable_4","CID4290A","variable","Plasmablasts",0,500,0
+"CID4290A__variable_4","CID4290A","variable","PVL",45,500,0.09
+"CID4290A__variable_4","CID4290A","variable","T-cells",4,500,0.008
+"CID4290A__variable_5","CID4290A","variable","B-cells",89,500,0.178
+"CID4290A__variable_5","CID4290A","variable","CAFs",21,500,0.042
+"CID4290A__variable_5","CID4290A","variable","Cancer Epithelial",47,500,0.094
+"CID4290A__variable_5","CID4290A","variable","Endothelial",104,500,0.208
+"CID4290A__variable_5","CID4290A","variable","Myeloid",181,500,0.362
+"CID4290A__variable_5","CID4290A","variable","Normal Epithelial",18,500,0.036
+"CID4290A__variable_5","CID4290A","variable","Plasmablasts",0,500,0
+"CID4290A__variable_5","CID4290A","variable","PVL",14,500,0.028
+"CID4290A__variable_5","CID4290A","variable","T-cells",26,500,0.052
+"CID4290A__variable_6","CID4290A","variable","B-cells",107,500,0.214
+"CID4290A__variable_6","CID4290A","variable","CAFs",25,500,0.05
+"CID4290A__variable_6","CID4290A","variable","Cancer Epithelial",94,500,0.188
+"CID4290A__variable_6","CID4290A","variable","Endothelial",151,500,0.302
+"CID4290A__variable_6","CID4290A","variable","Myeloid",2,500,0.004
+"CID4290A__variable_6","CID4290A","variable","Normal Epithelial",18,500,0.036
+"CID4290A__variable_6","CID4290A","variable","Plasmablasts",0,500,0
+"CID4290A__variable_6","CID4290A","variable","PVL",28,500,0.056
+"CID4290A__variable_6","CID4290A","variable","T-cells",75,500,0.15
+"CID4290A__variable_7","CID4290A","variable","B-cells",32,500,0.064
+"CID4290A__variable_7","CID4290A","variable","CAFs",21,500,0.042
+"CID4290A__variable_7","CID4290A","variable","Cancer Epithelial",167,500,0.334
+"CID4290A__variable_7","CID4290A","variable","Endothelial",38,500,0.076
+"CID4290A__variable_7","CID4290A","variable","Myeloid",33,500,0.066
+"CID4290A__variable_7","CID4290A","variable","Normal Epithelial",18,500,0.036
+"CID4290A__variable_7","CID4290A","variable","Plasmablasts",0,500,0
+"CID4290A__variable_7","CID4290A","variable","PVL",6,500,0.012
+"CID4290A__variable_7","CID4290A","variable","T-cells",185,500,0.37
+"CID4290A__variable_8","CID4290A","variable","B-cells",31,500,0.062
+"CID4290A__variable_8","CID4290A","variable","CAFs",2,500,0.004
+"CID4290A__variable_8","CID4290A","variable","Cancer Epithelial",164,500,0.328
+"CID4290A__variable_8","CID4290A","variable","Endothelial",50,500,0.1
+"CID4290A__variable_8","CID4290A","variable","Myeloid",77,500,0.154
+"CID4290A__variable_8","CID4290A","variable","Normal Epithelial",18,500,0.036
+"CID4290A__variable_8","CID4290A","variable","Plasmablasts",0,500,0
+"CID4290A__variable_8","CID4290A","variable","PVL",66,500,0.132
+"CID4290A__variable_8","CID4290A","variable","T-cells",92,500,0.184
+"CID4290A__variable_9","CID4290A","variable","B-cells",103,500,0.206
+"CID4290A__variable_9","CID4290A","variable","CAFs",2,500,0.004
+"CID4290A__variable_9","CID4290A","variable","Cancer Epithelial",122,500,0.244
+"CID4290A__variable_9","CID4290A","variable","Endothelial",106,500,0.212
+"CID4290A__variable_9","CID4290A","variable","Myeloid",38,500,0.076
+"CID4290A__variable_9","CID4290A","variable","Normal Epithelial",10,500,0.02
+"CID4290A__variable_9","CID4290A","variable","Plasmablasts",0,500,0
+"CID4290A__variable_9","CID4290A","variable","PVL",26,500,0.052
+"CID4290A__variable_9","CID4290A","variable","T-cells",93,500,0.186
+"CID4290A__variable_10","CID4290A","variable","B-cells",14,500,0.028
+"CID4290A__variable_10","CID4290A","variable","CAFs",62,500,0.124
+"CID4290A__variable_10","CID4290A","variable","Cancer Epithelial",53,500,0.106
+"CID4290A__variable_10","CID4290A","variable","Endothelial",50,500,0.1
+"CID4290A__variable_10","CID4290A","variable","Myeloid",59,500,0.118
+"CID4290A__variable_10","CID4290A","variable","Normal Epithelial",18,500,0.036
+"CID4290A__variable_10","CID4290A","variable","Plasmablasts",0,500,0
+"CID4290A__variable_10","CID4290A","variable","PVL",99,500,0.198
+"CID4290A__variable_10","CID4290A","variable","T-cells",145,500,0.29
+"CID4398__natural","CID4398","natural","B-cells",36,4451,0.0080880700966075
+"CID4398__natural","CID4398","natural","CAFs",178,4451,0.0399910132554482
+"CID4398__natural","CID4398","natural","Cancer Epithelial",0,4451,0
+"CID4398__natural","CID4398","natural","Endothelial",101,4451,0.0226915299932599
+"CID4398__natural","CID4398","natural","Myeloid",225,4451,0.0505504381037969
+"CID4398__natural","CID4398","natural","Normal Epithelial",0,4451,0
+"CID4398__natural","CID4398","natural","Plasmablasts",91,4451,0.0204448438553134
+"CID4398__natural","CID4398","natural","PVL",87,4451,0.0195461694001348
+"CID4398__natural","CID4398","natural","T-cells",3733,4451,0.838687935295439
+"CID4398__uniform_1","CID4398","uniform","B-cells",5,500,0.01
+"CID4398__uniform_1","CID4398","uniform","CAFs",19,500,0.038
+"CID4398__uniform_1","CID4398","uniform","Cancer Epithelial",0,500,0
+"CID4398__uniform_1","CID4398","uniform","Endothelial",11,500,0.022
+"CID4398__uniform_1","CID4398","uniform","Myeloid",21,500,0.042
+"CID4398__uniform_1","CID4398","uniform","Normal Epithelial",0,500,0
+"CID4398__uniform_1","CID4398","uniform","Plasmablasts",18,500,0.036
+"CID4398__uniform_1","CID4398","uniform","PVL",9,500,0.018
+"CID4398__uniform_1","CID4398","uniform","T-cells",417,500,0.834
+"CID4398__uniform_2","CID4398","uniform","B-cells",2,500,0.004
+"CID4398__uniform_2","CID4398","uniform","CAFs",18,500,0.036
+"CID4398__uniform_2","CID4398","uniform","Cancer Epithelial",0,500,0
+"CID4398__uniform_2","CID4398","uniform","Endothelial",13,500,0.026
+"CID4398__uniform_2","CID4398","uniform","Myeloid",21,500,0.042
+"CID4398__uniform_2","CID4398","uniform","Normal Epithelial",0,500,0
+"CID4398__uniform_2","CID4398","uniform","Plasmablasts",17,500,0.034
+"CID4398__uniform_2","CID4398","uniform","PVL",10,500,0.02
+"CID4398__uniform_2","CID4398","uniform","T-cells",419,500,0.838
+"CID4398__uniform_3","CID4398","uniform","B-cells",5,500,0.01
+"CID4398__uniform_3","CID4398","uniform","CAFs",22,500,0.044
+"CID4398__uniform_3","CID4398","uniform","Cancer Epithelial",0,500,0
+"CID4398__uniform_3","CID4398","uniform","Endothelial",16,500,0.032
+"CID4398__uniform_3","CID4398","uniform","Myeloid",18,500,0.036
+"CID4398__uniform_3","CID4398","uniform","Normal Epithelial",0,500,0
+"CID4398__uniform_3","CID4398","uniform","Plasmablasts",12,500,0.024
+"CID4398__uniform_3","CID4398","uniform","PVL",9,500,0.018
+"CID4398__uniform_3","CID4398","uniform","T-cells",418,500,0.836
+"CID4398__uniform_4","CID4398","uniform","B-cells",1,500,0.002
+"CID4398__uniform_4","CID4398","uniform","CAFs",22,500,0.044
+"CID4398__uniform_4","CID4398","uniform","Cancer Epithelial",0,500,0
+"CID4398__uniform_4","CID4398","uniform","Endothelial",10,500,0.02
+"CID4398__uniform_4","CID4398","uniform","Myeloid",24,500,0.048
+"CID4398__uniform_4","CID4398","uniform","Normal Epithelial",0,500,0
+"CID4398__uniform_4","CID4398","uniform","Plasmablasts",11,500,0.022
+"CID4398__uniform_4","CID4398","uniform","PVL",13,500,0.026
+"CID4398__uniform_4","CID4398","uniform","T-cells",419,500,0.838
+"CID4398__uniform_5","CID4398","uniform","B-cells",4,500,0.008
+"CID4398__uniform_5","CID4398","uniform","CAFs",15,500,0.03
+"CID4398__uniform_5","CID4398","uniform","Cancer Epithelial",0,500,0
+"CID4398__uniform_5","CID4398","uniform","Endothelial",6,500,0.012
+"CID4398__uniform_5","CID4398","uniform","Myeloid",31,500,0.062
+"CID4398__uniform_5","CID4398","uniform","Normal Epithelial",0,500,0
+"CID4398__uniform_5","CID4398","uniform","Plasmablasts",8,500,0.016
+"CID4398__uniform_5","CID4398","uniform","PVL",14,500,0.028
+"CID4398__uniform_5","CID4398","uniform","T-cells",422,500,0.844
+"CID4398__uniform_6","CID4398","uniform","B-cells",2,500,0.004
+"CID4398__uniform_6","CID4398","uniform","CAFs",22,500,0.044
+"CID4398__uniform_6","CID4398","uniform","Cancer Epithelial",0,500,0
+"CID4398__uniform_6","CID4398","uniform","Endothelial",13,500,0.026
+"CID4398__uniform_6","CID4398","uniform","Myeloid",26,500,0.052
+"CID4398__uniform_6","CID4398","uniform","Normal Epithelial",0,500,0
+"CID4398__uniform_6","CID4398","uniform","Plasmablasts",12,500,0.024
+"CID4398__uniform_6","CID4398","uniform","PVL",13,500,0.026
+"CID4398__uniform_6","CID4398","uniform","T-cells",412,500,0.824
+"CID4398__uniform_7","CID4398","uniform","B-cells",3,500,0.006
+"CID4398__uniform_7","CID4398","uniform","CAFs",17,500,0.034
+"CID4398__uniform_7","CID4398","uniform","Cancer Epithelial",0,500,0
+"CID4398__uniform_7","CID4398","uniform","Endothelial",8,500,0.016
+"CID4398__uniform_7","CID4398","uniform","Myeloid",15,500,0.03
+"CID4398__uniform_7","CID4398","uniform","Normal Epithelial",0,500,0
+"CID4398__uniform_7","CID4398","uniform","Plasmablasts",14,500,0.028
+"CID4398__uniform_7","CID4398","uniform","PVL",7,500,0.014
+"CID4398__uniform_7","CID4398","uniform","T-cells",436,500,0.872
+"CID4398__uniform_8","CID4398","uniform","B-cells",2,500,0.004
+"CID4398__uniform_8","CID4398","uniform","CAFs",20,500,0.04
+"CID4398__uniform_8","CID4398","uniform","Cancer Epithelial",0,500,0
+"CID4398__uniform_8","CID4398","uniform","Endothelial",13,500,0.026
+"CID4398__uniform_8","CID4398","uniform","Myeloid",27,500,0.054
+"CID4398__uniform_8","CID4398","uniform","Normal Epithelial",0,500,0
+"CID4398__uniform_8","CID4398","uniform","Plasmablasts",10,500,0.02
+"CID4398__uniform_8","CID4398","uniform","PVL",15,500,0.03
+"CID4398__uniform_8","CID4398","uniform","T-cells",413,500,0.826
+"CID4398__uniform_9","CID4398","uniform","B-cells",5,500,0.01
+"CID4398__uniform_9","CID4398","uniform","CAFs",24,500,0.048
+"CID4398__uniform_9","CID4398","uniform","Cancer Epithelial",0,500,0
+"CID4398__uniform_9","CID4398","uniform","Endothelial",12,500,0.024
+"CID4398__uniform_9","CID4398","uniform","Myeloid",25,500,0.05
+"CID4398__uniform_9","CID4398","uniform","Normal Epithelial",0,500,0
+"CID4398__uniform_9","CID4398","uniform","Plasmablasts",11,500,0.022
+"CID4398__uniform_9","CID4398","uniform","PVL",15,500,0.03
+"CID4398__uniform_9","CID4398","uniform","T-cells",408,500,0.816
+"CID4398__uniform_10","CID4398","uniform","B-cells",5,500,0.01
+"CID4398__uniform_10","CID4398","uniform","CAFs",22,500,0.044
+"CID4398__uniform_10","CID4398","uniform","Cancer Epithelial",0,500,0
+"CID4398__uniform_10","CID4398","uniform","Endothelial",14,500,0.028
+"CID4398__uniform_10","CID4398","uniform","Myeloid",20,500,0.04
+"CID4398__uniform_10","CID4398","uniform","Normal Epithelial",0,500,0
+"CID4398__uniform_10","CID4398","uniform","Plasmablasts",11,500,0.022
+"CID4398__uniform_10","CID4398","uniform","PVL",9,500,0.018
+"CID4398__uniform_10","CID4398","uniform","T-cells",419,500,0.838
+"CID4398__balanced_1","CID4398","balanced","B-cells",34,500,0.068
+"CID4398__balanced_1","CID4398","balanced","CAFs",83,500,0.166
+"CID4398__balanced_1","CID4398","balanced","Cancer Epithelial",0,500,0
+"CID4398__balanced_1","CID4398","balanced","Endothelial",66,500,0.132
+"CID4398__balanced_1","CID4398","balanced","Myeloid",89,500,0.178
+"CID4398__balanced_1","CID4398","balanced","Normal Epithelial",0,500,0
+"CID4398__balanced_1","CID4398","balanced","Plasmablasts",56,500,0.112
+"CID4398__balanced_1","CID4398","balanced","PVL",59,500,0.118
+"CID4398__balanced_1","CID4398","balanced","T-cells",113,500,0.226
+"CID4398__balanced_2","CID4398","balanced","B-cells",35,500,0.07
+"CID4398__balanced_2","CID4398","balanced","CAFs",77,500,0.154
+"CID4398__balanced_2","CID4398","balanced","Cancer Epithelial",0,500,0
+"CID4398__balanced_2","CID4398","balanced","Endothelial",69,500,0.138
+"CID4398__balanced_2","CID4398","balanced","Myeloid",86,500,0.172
+"CID4398__balanced_2","CID4398","balanced","Normal Epithelial",0,500,0
+"CID4398__balanced_2","CID4398","balanced","Plasmablasts",65,500,0.13
+"CID4398__balanced_2","CID4398","balanced","PVL",64,500,0.128
+"CID4398__balanced_2","CID4398","balanced","T-cells",104,500,0.208
+"CID4398__balanced_3","CID4398","balanced","B-cells",34,500,0.068
+"CID4398__balanced_3","CID4398","balanced","CAFs",82,500,0.164
+"CID4398__balanced_3","CID4398","balanced","Cancer Epithelial",0,500,0
+"CID4398__balanced_3","CID4398","balanced","Endothelial",66,500,0.132
+"CID4398__balanced_3","CID4398","balanced","Myeloid",84,500,0.168
+"CID4398__balanced_3","CID4398","balanced","Normal Epithelial",0,500,0
+"CID4398__balanced_3","CID4398","balanced","Plasmablasts",68,500,0.136
+"CID4398__balanced_3","CID4398","balanced","PVL",52,500,0.104
+"CID4398__balanced_3","CID4398","balanced","T-cells",114,500,0.228
+"CID4398__balanced_4","CID4398","balanced","B-cells",33,500,0.066
+"CID4398__balanced_4","CID4398","balanced","CAFs",85,500,0.17
+"CID4398__balanced_4","CID4398","balanced","Cancer Epithelial",0,500,0
+"CID4398__balanced_4","CID4398","balanced","Endothelial",73,500,0.146
+"CID4398__balanced_4","CID4398","balanced","Myeloid",72,500,0.144
+"CID4398__balanced_4","CID4398","balanced","Normal Epithelial",0,500,0
+"CID4398__balanced_4","CID4398","balanced","Plasmablasts",65,500,0.13
+"CID4398__balanced_4","CID4398","balanced","PVL",65,500,0.13
+"CID4398__balanced_4","CID4398","balanced","T-cells",107,500,0.214
+"CID4398__balanced_5","CID4398","balanced","B-cells",34,500,0.068
+"CID4398__balanced_5","CID4398","balanced","CAFs",89,500,0.178
+"CID4398__balanced_5","CID4398","balanced","Cancer Epithelial",0,500,0
+"CID4398__balanced_5","CID4398","balanced","Endothelial",66,500,0.132
+"CID4398__balanced_5","CID4398","balanced","Myeloid",85,500,0.17
+"CID4398__balanced_5","CID4398","balanced","Normal Epithelial",0,500,0
+"CID4398__balanced_5","CID4398","balanced","Plasmablasts",66,500,0.132
+"CID4398__balanced_5","CID4398","balanced","PVL",61,500,0.122
+"CID4398__balanced_5","CID4398","balanced","T-cells",99,500,0.198
+"CID4398__balanced_6","CID4398","balanced","B-cells",33,500,0.066
+"CID4398__balanced_6","CID4398","balanced","CAFs",83,500,0.166
+"CID4398__balanced_6","CID4398","balanced","Cancer Epithelial",0,500,0
+"CID4398__balanced_6","CID4398","balanced","Endothelial",59,500,0.118
+"CID4398__balanced_6","CID4398","balanced","Myeloid",98,500,0.196
+"CID4398__balanced_6","CID4398","balanced","Normal Epithelial",0,500,0
+"CID4398__balanced_6","CID4398","balanced","Plasmablasts",69,500,0.138
+"CID4398__balanced_6","CID4398","balanced","PVL",64,500,0.128
+"CID4398__balanced_6","CID4398","balanced","T-cells",94,500,0.188
+"CID4398__balanced_7","CID4398","balanced","B-cells",36,500,0.072
+"CID4398__balanced_7","CID4398","balanced","CAFs",73,500,0.146
+"CID4398__balanced_7","CID4398","balanced","Cancer Epithelial",0,500,0
+"CID4398__balanced_7","CID4398","balanced","Endothelial",65,500,0.13
+"CID4398__balanced_7","CID4398","balanced","Myeloid",67,500,0.134
+"CID4398__balanced_7","CID4398","balanced","Normal Epithelial",0,500,0
+"CID4398__balanced_7","CID4398","balanced","Plasmablasts",64,500,0.128
+"CID4398__balanced_7","CID4398","balanced","PVL",68,500,0.136
+"CID4398__balanced_7","CID4398","balanced","T-cells",127,500,0.254
+"CID4398__balanced_8","CID4398","balanced","B-cells",34,500,0.068
+"CID4398__balanced_8","CID4398","balanced","CAFs",85,500,0.17
+"CID4398__balanced_8","CID4398","balanced","Cancer Epithelial",0,500,0
+"CID4398__balanced_8","CID4398","balanced","Endothelial",72,500,0.144
+"CID4398__balanced_8","CID4398","balanced","Myeloid",85,500,0.17
+"CID4398__balanced_8","CID4398","balanced","Normal Epithelial",0,500,0
+"CID4398__balanced_8","CID4398","balanced","Plasmablasts",64,500,0.128
+"CID4398__balanced_8","CID4398","balanced","PVL",55,500,0.11
+"CID4398__balanced_8","CID4398","balanced","T-cells",105,500,0.21
+"CID4398__balanced_9","CID4398","balanced","B-cells",34,500,0.068
+"CID4398__balanced_9","CID4398","balanced","CAFs",81,500,0.162
+"CID4398__balanced_9","CID4398","balanced","Cancer Epithelial",0,500,0
+"CID4398__balanced_9","CID4398","balanced","Endothelial",70,500,0.14
+"CID4398__balanced_9","CID4398","balanced","Myeloid",88,500,0.176
+"CID4398__balanced_9","CID4398","balanced","Normal Epithelial",0,500,0
+"CID4398__balanced_9","CID4398","balanced","Plasmablasts",63,500,0.126
+"CID4398__balanced_9","CID4398","balanced","PVL",57,500,0.114
+"CID4398__balanced_9","CID4398","balanced","T-cells",107,500,0.214
+"CID4398__balanced_10","CID4398","balanced","B-cells",35,500,0.07
+"CID4398__balanced_10","CID4398","balanced","CAFs",88,500,0.176
+"CID4398__balanced_10","CID4398","balanced","Cancer Epithelial",0,500,0
+"CID4398__balanced_10","CID4398","balanced","Endothelial",69,500,0.138
+"CID4398__balanced_10","CID4398","balanced","Myeloid",82,500,0.164
+"CID4398__balanced_10","CID4398","balanced","Normal Epithelial",0,500,0
+"CID4398__balanced_10","CID4398","balanced","Plasmablasts",66,500,0.132
+"CID4398__balanced_10","CID4398","balanced","PVL",58,500,0.116
+"CID4398__balanced_10","CID4398","balanced","T-cells",102,500,0.204
+"CID4398__variable_1","CID4398","variable","B-cells",24,500,0.048
+"CID4398__variable_1","CID4398","variable","CAFs",78,500,0.156
+"CID4398__variable_1","CID4398","variable","Cancer Epithelial",0,500,0
+"CID4398__variable_1","CID4398","variable","Endothelial",101,500,0.202
+"CID4398__variable_1","CID4398","variable","Myeloid",32,500,0.064
+"CID4398__variable_1","CID4398","variable","Normal Epithelial",0,500,0
+"CID4398__variable_1","CID4398","variable","Plasmablasts",83,500,0.166
+"CID4398__variable_1","CID4398","variable","PVL",63,500,0.126
+"CID4398__variable_1","CID4398","variable","T-cells",119,500,0.238
+"CID4398__variable_2","CID4398","variable","B-cells",36,500,0.072
+"CID4398__variable_2","CID4398","variable","CAFs",50,500,0.1
+"CID4398__variable_2","CID4398","variable","Cancer Epithelial",0,500,0
+"CID4398__variable_2","CID4398","variable","Endothelial",33,500,0.066
+"CID4398__variable_2","CID4398","variable","Myeloid",73,500,0.146
+"CID4398__variable_2","CID4398","variable","Normal Epithelial",0,500,0
+"CID4398__variable_2","CID4398","variable","Plasmablasts",63,500,0.126
+"CID4398__variable_2","CID4398","variable","PVL",32,500,0.064
+"CID4398__variable_2","CID4398","variable","T-cells",213,500,0.426
+"CID4398__variable_3","CID4398","variable","B-cells",18,500,0.036
+"CID4398__variable_3","CID4398","variable","CAFs",55,500,0.11
+"CID4398__variable_3","CID4398","variable","Cancer Epithelial",0,500,0
+"CID4398__variable_3","CID4398","variable","Endothelial",89,500,0.178
+"CID4398__variable_3","CID4398","variable","Myeloid",221,500,0.442
+"CID4398__variable_3","CID4398","variable","Normal Epithelial",0,500,0
+"CID4398__variable_3","CID4398","variable","Plasmablasts",20,500,0.04
+"CID4398__variable_3","CID4398","variable","PVL",82,500,0.164
+"CID4398__variable_3","CID4398","variable","T-cells",15,500,0.03
+"CID4398__variable_4","CID4398","variable","B-cells",28,500,0.056
+"CID4398__variable_4","CID4398","variable","CAFs",91,500,0.182
+"CID4398__variable_4","CID4398","variable","Cancer Epithelial",0,500,0
+"CID4398__variable_4","CID4398","variable","Endothelial",54,500,0.108
+"CID4398__variable_4","CID4398","variable","Myeloid",21,500,0.042
+"CID4398__variable_4","CID4398","variable","Normal Epithelial",0,500,0
+"CID4398__variable_4","CID4398","variable","Plasmablasts",78,500,0.156
+"CID4398__variable_4","CID4398","variable","PVL",36,500,0.072
+"CID4398__variable_4","CID4398","variable","T-cells",192,500,0.384
+"CID4398__variable_5","CID4398","variable","B-cells",22,500,0.044
+"CID4398__variable_5","CID4398","variable","CAFs",65,500,0.13
+"CID4398__variable_5","CID4398","variable","Cancer Epithelial",0,500,0
+"CID4398__variable_5","CID4398","variable","Endothelial",77,500,0.154
+"CID4398__variable_5","CID4398","variable","Myeloid",177,500,0.354
+"CID4398__variable_5","CID4398","variable","Normal Epithelial",0,500,0
+"CID4398__variable_5","CID4398","variable","Plasmablasts",1,500,0.002
+"CID4398__variable_5","CID4398","variable","PVL",79,500,0.158
+"CID4398__variable_5","CID4398","variable","T-cells",79,500,0.158
+"CID4398__variable_6","CID4398","variable","B-cells",36,500,0.072
+"CID4398__variable_6","CID4398","variable","CAFs",78,500,0.156
+"CID4398__variable_6","CID4398","variable","Cancer Epithelial",0,500,0
+"CID4398__variable_6","CID4398","variable","Endothelial",99,500,0.198
+"CID4398__variable_6","CID4398","variable","Myeloid",103,500,0.206
+"CID4398__variable_6","CID4398","variable","Normal Epithelial",0,500,0
+"CID4398__variable_6","CID4398","variable","Plasmablasts",91,500,0.182
+"CID4398__variable_6","CID4398","variable","PVL",27,500,0.054
+"CID4398__variable_6","CID4398","variable","T-cells",66,500,0.132
+"CID4398__variable_7","CID4398","variable","B-cells",2,500,0.004
+"CID4398__variable_7","CID4398","variable","CAFs",16,500,0.032
+"CID4398__variable_7","CID4398","variable","Cancer Epithelial",0,500,0
+"CID4398__variable_7","CID4398","variable","Endothelial",93,500,0.186
+"CID4398__variable_7","CID4398","variable","Myeloid",174,500,0.348
+"CID4398__variable_7","CID4398","variable","Normal Epithelial",0,500,0
+"CID4398__variable_7","CID4398","variable","Plasmablasts",56,500,0.112
+"CID4398__variable_7","CID4398","variable","PVL",85,500,0.17
+"CID4398__variable_7","CID4398","variable","T-cells",74,500,0.148
+"CID4398__variable_8","CID4398","variable","B-cells",31,500,0.062
+"CID4398__variable_8","CID4398","variable","CAFs",64,500,0.128
+"CID4398__variable_8","CID4398","variable","Cancer Epithelial",0,500,0
+"CID4398__variable_8","CID4398","variable","Endothelial",85,500,0.17
+"CID4398__variable_8","CID4398","variable","Myeloid",168,500,0.336
+"CID4398__variable_8","CID4398","variable","Normal Epithelial",0,500,0
+"CID4398__variable_8","CID4398","variable","Plasmablasts",80,500,0.16
+"CID4398__variable_8","CID4398","variable","PVL",57,500,0.114
+"CID4398__variable_8","CID4398","variable","T-cells",15,500,0.03
+"CID4398__variable_9","CID4398","variable","B-cells",26,500,0.052
+"CID4398__variable_9","CID4398","variable","CAFs",161,500,0.322
+"CID4398__variable_9","CID4398","variable","Cancer Epithelial",0,500,0
+"CID4398__variable_9","CID4398","variable","Endothelial",23,500,0.046
+"CID4398__variable_9","CID4398","variable","Myeloid",100,500,0.2
+"CID4398__variable_9","CID4398","variable","Normal Epithelial",0,500,0
+"CID4398__variable_9","CID4398","variable","Plasmablasts",52,500,0.104
+"CID4398__variable_9","CID4398","variable","PVL",37,500,0.074
+"CID4398__variable_9","CID4398","variable","T-cells",101,500,0.202
+"CID4398__variable_10","CID4398","variable","B-cells",32,500,0.064
+"CID4398__variable_10","CID4398","variable","CAFs",44,500,0.088
+"CID4398__variable_10","CID4398","variable","Cancer Epithelial",0,500,0
+"CID4398__variable_10","CID4398","variable","Endothelial",61,500,0.122
+"CID4398__variable_10","CID4398","variable","Myeloid",47,500,0.094
+"CID4398__variable_10","CID4398","variable","Normal Epithelial",0,500,0
+"CID4398__variable_10","CID4398","variable","Plasmablasts",71,500,0.142
+"CID4398__variable_10","CID4398","variable","PVL",86,500,0.172
+"CID4398__variable_10","CID4398","variable","T-cells",159,500,0.318
+"CID4495__natural","CID4495","natural","B-cells",773,7985,0.0968065122103945
+"CID4495__natural","CID4495","natural","CAFs",232,7985,0.0290544771446462
+"CID4495__natural","CID4495","natural","Cancer Epithelial",1184,7985,0.148278021289919
+"CID4495__natural","CID4495","natural","Endothelial",184,7985,0.0230432060112711
+"CID4495__natural","CID4495","natural","Myeloid",897,7985,0.112335629304947
+"CID4495__natural","CID4495","natural","Normal Epithelial",0,7985,0
+"CID4495__natural","CID4495","natural","Plasmablasts",1020,7985,0.12773951158422
+"CID4495__natural","CID4495","natural","PVL",191,7985,0.0239198497182217
+"CID4495__natural","CID4495","natural","T-cells",3504,7985,0.438822792736381
+"CID4495__uniform_1","CID4495","uniform","B-cells",29,500,0.058
+"CID4495__uniform_1","CID4495","uniform","CAFs",12,500,0.024
+"CID4495__uniform_1","CID4495","uniform","Cancer Epithelial",93,500,0.186
+"CID4495__uniform_1","CID4495","uniform","Endothelial",12,500,0.024
+"CID4495__uniform_1","CID4495","uniform","Myeloid",46,500,0.092
+"CID4495__uniform_1","CID4495","uniform","Normal Epithelial",0,500,0
+"CID4495__uniform_1","CID4495","uniform","Plasmablasts",72,500,0.144
+"CID4495__uniform_1","CID4495","uniform","PVL",15,500,0.03
+"CID4495__uniform_1","CID4495","uniform","T-cells",221,500,0.442
+"CID4495__uniform_2","CID4495","uniform","B-cells",46,500,0.092
+"CID4495__uniform_2","CID4495","uniform","CAFs",23,500,0.046
+"CID4495__uniform_2","CID4495","uniform","Cancer Epithelial",70,500,0.14
+"CID4495__uniform_2","CID4495","uniform","Endothelial",10,500,0.02
+"CID4495__uniform_2","CID4495","uniform","Myeloid",56,500,0.112
+"CID4495__uniform_2","CID4495","uniform","Normal Epithelial",0,500,0
+"CID4495__uniform_2","CID4495","uniform","Plasmablasts",72,500,0.144
+"CID4495__uniform_2","CID4495","uniform","PVL",11,500,0.022
+"CID4495__uniform_2","CID4495","uniform","T-cells",212,500,0.424
+"CID4495__uniform_3","CID4495","uniform","B-cells",54,500,0.108
+"CID4495__uniform_3","CID4495","uniform","CAFs",16,500,0.032
+"CID4495__uniform_3","CID4495","uniform","Cancer Epithelial",73,500,0.146
+"CID4495__uniform_3","CID4495","uniform","Endothelial",14,500,0.028
+"CID4495__uniform_3","CID4495","uniform","Myeloid",58,500,0.116
+"CID4495__uniform_3","CID4495","uniform","Normal Epithelial",0,500,0
+"CID4495__uniform_3","CID4495","uniform","Plasmablasts",62,500,0.124
+"CID4495__uniform_3","CID4495","uniform","PVL",14,500,0.028
+"CID4495__uniform_3","CID4495","uniform","T-cells",209,500,0.418
+"CID4495__uniform_4","CID4495","uniform","B-cells",46,500,0.092
+"CID4495__uniform_4","CID4495","uniform","CAFs",17,500,0.034
+"CID4495__uniform_4","CID4495","uniform","Cancer Epithelial",74,500,0.148
+"CID4495__uniform_4","CID4495","uniform","Endothelial",18,500,0.036
+"CID4495__uniform_4","CID4495","uniform","Myeloid",57,500,0.114
+"CID4495__uniform_4","CID4495","uniform","Normal Epithelial",0,500,0
+"CID4495__uniform_4","CID4495","uniform","Plasmablasts",67,500,0.134
+"CID4495__uniform_4","CID4495","uniform","PVL",21,500,0.042
+"CID4495__uniform_4","CID4495","uniform","T-cells",200,500,0.4
+"CID4495__uniform_5","CID4495","uniform","B-cells",51,500,0.102
+"CID4495__uniform_5","CID4495","uniform","CAFs",12,500,0.024
+"CID4495__uniform_5","CID4495","uniform","Cancer Epithelial",71,500,0.142
+"CID4495__uniform_5","CID4495","uniform","Endothelial",13,500,0.026
+"CID4495__uniform_5","CID4495","uniform","Myeloid",49,500,0.098
+"CID4495__uniform_5","CID4495","uniform","Normal Epithelial",0,500,0
+"CID4495__uniform_5","CID4495","uniform","Plasmablasts",65,500,0.13
+"CID4495__uniform_5","CID4495","uniform","PVL",9,500,0.018
+"CID4495__uniform_5","CID4495","uniform","T-cells",230,500,0.46
+"CID4495__uniform_6","CID4495","uniform","B-cells",40,500,0.08
+"CID4495__uniform_6","CID4495","uniform","CAFs",20,500,0.04
+"CID4495__uniform_6","CID4495","uniform","Cancer Epithelial",64,500,0.128
+"CID4495__uniform_6","CID4495","uniform","Endothelial",10,500,0.02
+"CID4495__uniform_6","CID4495","uniform","Myeloid",71,500,0.142
+"CID4495__uniform_6","CID4495","uniform","Normal Epithelial",0,500,0
+"CID4495__uniform_6","CID4495","uniform","Plasmablasts",60,500,0.12
+"CID4495__uniform_6","CID4495","uniform","PVL",7,500,0.014
+"CID4495__uniform_6","CID4495","uniform","T-cells",228,500,0.456
+"CID4495__uniform_7","CID4495","uniform","B-cells",42,500,0.084
+"CID4495__uniform_7","CID4495","uniform","CAFs",18,500,0.036
+"CID4495__uniform_7","CID4495","uniform","Cancer Epithelial",84,500,0.168
+"CID4495__uniform_7","CID4495","uniform","Endothelial",13,500,0.026
+"CID4495__uniform_7","CID4495","uniform","Myeloid",65,500,0.13
+"CID4495__uniform_7","CID4495","uniform","Normal Epithelial",0,500,0
+"CID4495__uniform_7","CID4495","uniform","Plasmablasts",71,500,0.142
+"CID4495__uniform_7","CID4495","uniform","PVL",7,500,0.014
+"CID4495__uniform_7","CID4495","uniform","T-cells",200,500,0.4
+"CID4495__uniform_8","CID4495","uniform","B-cells",29,500,0.058
+"CID4495__uniform_8","CID4495","uniform","CAFs",13,500,0.026
+"CID4495__uniform_8","CID4495","uniform","Cancer Epithelial",76,500,0.152
+"CID4495__uniform_8","CID4495","uniform","Endothelial",9,500,0.018
+"CID4495__uniform_8","CID4495","uniform","Myeloid",68,500,0.136
+"CID4495__uniform_8","CID4495","uniform","Normal Epithelial",0,500,0
+"CID4495__uniform_8","CID4495","uniform","Plasmablasts",69,500,0.138
+"CID4495__uniform_8","CID4495","uniform","PVL",21,500,0.042
+"CID4495__uniform_8","CID4495","uniform","T-cells",215,500,0.43
+"CID4495__uniform_9","CID4495","uniform","B-cells",41,500,0.082
+"CID4495__uniform_9","CID4495","uniform","CAFs",16,500,0.032
+"CID4495__uniform_9","CID4495","uniform","Cancer Epithelial",71,500,0.142
+"CID4495__uniform_9","CID4495","uniform","Endothelial",9,500,0.018
+"CID4495__uniform_9","CID4495","uniform","Myeloid",52,500,0.104
+"CID4495__uniform_9","CID4495","uniform","Normal Epithelial",0,500,0
+"CID4495__uniform_9","CID4495","uniform","Plasmablasts",82,500,0.164
+"CID4495__uniform_9","CID4495","uniform","PVL",13,500,0.026
+"CID4495__uniform_9","CID4495","uniform","T-cells",216,500,0.432
+"CID4495__uniform_10","CID4495","uniform","B-cells",61,500,0.122
+"CID4495__uniform_10","CID4495","uniform","CAFs",12,500,0.024
+"CID4495__uniform_10","CID4495","uniform","Cancer Epithelial",71,500,0.142
+"CID4495__uniform_10","CID4495","uniform","Endothelial",8,500,0.016
+"CID4495__uniform_10","CID4495","uniform","Myeloid",54,500,0.108
+"CID4495__uniform_10","CID4495","uniform","Normal Epithelial",0,500,0
+"CID4495__uniform_10","CID4495","uniform","Plasmablasts",65,500,0.13
+"CID4495__uniform_10","CID4495","uniform","PVL",11,500,0.022
+"CID4495__uniform_10","CID4495","uniform","T-cells",218,500,0.436
+"CID4495__balanced_1","CID4495","balanced","B-cells",55,500,0.11
+"CID4495__balanced_1","CID4495","balanced","CAFs",69,500,0.138
+"CID4495__balanced_1","CID4495","balanced","Cancer Epithelial",41,500,0.082
+"CID4495__balanced_1","CID4495","balanced","Endothelial",59,500,0.118
+"CID4495__balanced_1","CID4495","balanced","Myeloid",75,500,0.15
+"CID4495__balanced_1","CID4495","balanced","Normal Epithelial",0,500,0
+"CID4495__balanced_1","CID4495","balanced","Plasmablasts",68,500,0.136
+"CID4495__balanced_1","CID4495","balanced","PVL",63,500,0.126
+"CID4495__balanced_1","CID4495","balanced","T-cells",70,500,0.14
+"CID4495__balanced_2","CID4495","balanced","B-cells",64,500,0.128
+"CID4495__balanced_2","CID4495","balanced","CAFs",64,500,0.128
+"CID4495__balanced_2","CID4495","balanced","Cancer Epithelial",66,500,0.132
+"CID4495__balanced_2","CID4495","balanced","Endothelial",55,500,0.11
+"CID4495__balanced_2","CID4495","balanced","Myeloid",60,500,0.12
+"CID4495__balanced_2","CID4495","balanced","Normal Epithelial",0,500,0
+"CID4495__balanced_2","CID4495","balanced","Plasmablasts",70,500,0.14
+"CID4495__balanced_2","CID4495","balanced","PVL",68,500,0.136
+"CID4495__balanced_2","CID4495","balanced","T-cells",53,500,0.106
+"CID4495__balanced_3","CID4495","balanced","B-cells",74,500,0.148
+"CID4495__balanced_3","CID4495","balanced","CAFs",51,500,0.102
+"CID4495__balanced_3","CID4495","balanced","Cancer Epithelial",56,500,0.112
+"CID4495__balanced_3","CID4495","balanced","Endothelial",63,500,0.126
+"CID4495__balanced_3","CID4495","balanced","Myeloid",68,500,0.136
+"CID4495__balanced_3","CID4495","balanced","Normal Epithelial",0,500,0
+"CID4495__balanced_3","CID4495","balanced","Plasmablasts",54,500,0.108
+"CID4495__balanced_3","CID4495","balanced","PVL",51,500,0.102
+"CID4495__balanced_3","CID4495","balanced","T-cells",83,500,0.166
+"CID4495__balanced_4","CID4495","balanced","B-cells",72,500,0.144
+"CID4495__balanced_4","CID4495","balanced","CAFs",59,500,0.118
+"CID4495__balanced_4","CID4495","balanced","Cancer Epithelial",59,500,0.118
+"CID4495__balanced_4","CID4495","balanced","Endothelial",50,500,0.1
+"CID4495__balanced_4","CID4495","balanced","Myeloid",73,500,0.146
+"CID4495__balanced_4","CID4495","balanced","Normal Epithelial",0,500,0
+"CID4495__balanced_4","CID4495","balanced","Plasmablasts",58,500,0.116
+"CID4495__balanced_4","CID4495","balanced","PVL",57,500,0.114
+"CID4495__balanced_4","CID4495","balanced","T-cells",72,500,0.144
+"CID4495__balanced_5","CID4495","balanced","B-cells",73,500,0.146
+"CID4495__balanced_5","CID4495","balanced","CAFs",54,500,0.108
+"CID4495__balanced_5","CID4495","balanced","Cancer Epithelial",64,500,0.128
+"CID4495__balanced_5","CID4495","balanced","Endothelial",56,500,0.112
+"CID4495__balanced_5","CID4495","balanced","Myeloid",53,500,0.106
+"CID4495__balanced_5","CID4495","balanced","Normal Epithelial",0,500,0
+"CID4495__balanced_5","CID4495","balanced","Plasmablasts",76,500,0.152
+"CID4495__balanced_5","CID4495","balanced","PVL",61,500,0.122
+"CID4495__balanced_5","CID4495","balanced","T-cells",63,500,0.126
+"CID4495__balanced_6","CID4495","balanced","B-cells",69,500,0.138
+"CID4495__balanced_6","CID4495","balanced","CAFs",54,500,0.108
+"CID4495__balanced_6","CID4495","balanced","Cancer Epithelial",56,500,0.112
+"CID4495__balanced_6","CID4495","balanced","Endothelial",56,500,0.112
+"CID4495__balanced_6","CID4495","balanced","Myeloid",73,500,0.146
+"CID4495__balanced_6","CID4495","balanced","Normal Epithelial",0,500,0
+"CID4495__balanced_6","CID4495","balanced","Plasmablasts",58,500,0.116
+"CID4495__balanced_6","CID4495","balanced","PVL",61,500,0.122
+"CID4495__balanced_6","CID4495","balanced","T-cells",73,500,0.146
+"CID4495__balanced_7","CID4495","balanced","B-cells",59,500,0.118
+"CID4495__balanced_7","CID4495","balanced","CAFs",59,500,0.118
+"CID4495__balanced_7","CID4495","balanced","Cancer Epithelial",77,500,0.154
+"CID4495__balanced_7","CID4495","balanced","Endothelial",50,500,0.1
+"CID4495__balanced_7","CID4495","balanced","Myeloid",63,500,0.126
+"CID4495__balanced_7","CID4495","balanced","Normal Epithelial",0,500,0
+"CID4495__balanced_7","CID4495","balanced","Plasmablasts",58,500,0.116
+"CID4495__balanced_7","CID4495","balanced","PVL",64,500,0.128
+"CID4495__balanced_7","CID4495","balanced","T-cells",70,500,0.14
+"CID4495__balanced_8","CID4495","balanced","B-cells",75,500,0.15
+"CID4495__balanced_8","CID4495","balanced","CAFs",59,500,0.118
+"CID4495__balanced_8","CID4495","balanced","Cancer Epithelial",66,500,0.132
+"CID4495__balanced_8","CID4495","balanced","Endothelial",60,500,0.12
+"CID4495__balanced_8","CID4495","balanced","Myeloid",57,500,0.114
+"CID4495__balanced_8","CID4495","balanced","Normal Epithelial",0,500,0
+"CID4495__balanced_8","CID4495","balanced","Plasmablasts",51,500,0.102
+"CID4495__balanced_8","CID4495","balanced","PVL",60,500,0.12
+"CID4495__balanced_8","CID4495","balanced","T-cells",72,500,0.144
+"CID4495__balanced_9","CID4495","balanced","B-cells",72,500,0.144
+"CID4495__balanced_9","CID4495","balanced","CAFs",74,500,0.148
+"CID4495__balanced_9","CID4495","balanced","Cancer Epithelial",63,500,0.126
+"CID4495__balanced_9","CID4495","balanced","Endothelial",55,500,0.11
+"CID4495__balanced_9","CID4495","balanced","Myeloid",67,500,0.134
+"CID4495__balanced_9","CID4495","balanced","Normal Epithelial",0,500,0
+"CID4495__balanced_9","CID4495","balanced","Plasmablasts",56,500,0.112
+"CID4495__balanced_9","CID4495","balanced","PVL",45,500,0.09
+"CID4495__balanced_9","CID4495","balanced","T-cells",68,500,0.136
+"CID4495__balanced_10","CID4495","balanced","B-cells",63,500,0.126
+"CID4495__balanced_10","CID4495","balanced","CAFs",53,500,0.106
+"CID4495__balanced_10","CID4495","balanced","Cancer Epithelial",75,500,0.15
+"CID4495__balanced_10","CID4495","balanced","Endothelial",53,500,0.106
+"CID4495__balanced_10","CID4495","balanced","Myeloid",68,500,0.136
+"CID4495__balanced_10","CID4495","balanced","Normal Epithelial",0,500,0
+"CID4495__balanced_10","CID4495","balanced","Plasmablasts",58,500,0.116
+"CID4495__balanced_10","CID4495","balanced","PVL",59,500,0.118
+"CID4495__balanced_10","CID4495","balanced","T-cells",71,500,0.142
+"CID4495__variable_1","CID4495","variable","B-cells",82,500,0.164
+"CID4495__variable_1","CID4495","variable","CAFs",25,500,0.05
+"CID4495__variable_1","CID4495","variable","Cancer Epithelial",33,500,0.066
+"CID4495__variable_1","CID4495","variable","Endothelial",91,500,0.182
+"CID4495__variable_1","CID4495","variable","Myeloid",186,500,0.372
+"CID4495__variable_1","CID4495","variable","Normal Epithelial",0,500,0
+"CID4495__variable_1","CID4495","variable","Plasmablasts",13,500,0.026
+"CID4495__variable_1","CID4495","variable","PVL",24,500,0.048
+"CID4495__variable_1","CID4495","variable","T-cells",46,500,0.092
+"CID4495__variable_2","CID4495","variable","B-cells",47,500,0.094
+"CID4495__variable_2","CID4495","variable","CAFs",129,500,0.258
+"CID4495__variable_2","CID4495","variable","Cancer Epithelial",24,500,0.048
+"CID4495__variable_2","CID4495","variable","Endothelial",2,500,0.004
+"CID4495__variable_2","CID4495","variable","Myeloid",90,500,0.18
+"CID4495__variable_2","CID4495","variable","Normal Epithelial",0,500,0
+"CID4495__variable_2","CID4495","variable","Plasmablasts",19,500,0.038
+"CID4495__variable_2","CID4495","variable","PVL",80,500,0.16
+"CID4495__variable_2","CID4495","variable","T-cells",109,500,0.218
+"CID4495__variable_3","CID4495","variable","B-cells",40,500,0.08
+"CID4495__variable_3","CID4495","variable","CAFs",2,500,0.004
+"CID4495__variable_3","CID4495","variable","Cancer Epithelial",198,500,0.396
+"CID4495__variable_3","CID4495","variable","Endothelial",42,500,0.084
+"CID4495__variable_3","CID4495","variable","Myeloid",44,500,0.088
+"CID4495__variable_3","CID4495","variable","Normal Epithelial",0,500,0
+"CID4495__variable_3","CID4495","variable","Plasmablasts",76,500,0.152
+"CID4495__variable_3","CID4495","variable","PVL",59,500,0.118
+"CID4495__variable_3","CID4495","variable","T-cells",39,500,0.078
+"CID4495__variable_4","CID4495","variable","B-cells",83,500,0.166
+"CID4495__variable_4","CID4495","variable","CAFs",30,500,0.06
+"CID4495__variable_4","CID4495","variable","Cancer Epithelial",63,500,0.126
+"CID4495__variable_4","CID4495","variable","Endothelial",15,500,0.03
+"CID4495__variable_4","CID4495","variable","Myeloid",12,500,0.024
+"CID4495__variable_4","CID4495","variable","Normal Epithelial",0,500,0
+"CID4495__variable_4","CID4495","variable","Plasmablasts",81,500,0.162
+"CID4495__variable_4","CID4495","variable","PVL",49,500,0.098
+"CID4495__variable_4","CID4495","variable","T-cells",167,500,0.334
+"CID4495__variable_5","CID4495","variable","B-cells",47,500,0.094
+"CID4495__variable_5","CID4495","variable","CAFs",11,500,0.022
+"CID4495__variable_5","CID4495","variable","Cancer Epithelial",142,500,0.284
+"CID4495__variable_5","CID4495","variable","Endothelial",56,500,0.112
+"CID4495__variable_5","CID4495","variable","Myeloid",78,500,0.156
+"CID4495__variable_5","CID4495","variable","Normal Epithelial",0,500,0
+"CID4495__variable_5","CID4495","variable","Plasmablasts",39,500,0.078
+"CID4495__variable_5","CID4495","variable","PVL",67,500,0.134
+"CID4495__variable_5","CID4495","variable","T-cells",60,500,0.12
+"CID4495__variable_6","CID4495","variable","B-cells",15,500,0.03
+"CID4495__variable_6","CID4495","variable","CAFs",10,500,0.02
+"CID4495__variable_6","CID4495","variable","Cancer Epithelial",51,500,0.102
+"CID4495__variable_6","CID4495","variable","Endothelial",2,500,0.004
+"CID4495__variable_6","CID4495","variable","Myeloid",208,500,0.416
+"CID4495__variable_6","CID4495","variable","Normal Epithelial",0,500,0
+"CID4495__variable_6","CID4495","variable","Plasmablasts",125,500,0.25
+"CID4495__variable_6","CID4495","variable","PVL",60,500,0.12
+"CID4495__variable_6","CID4495","variable","T-cells",29,500,0.058
+"CID4495__variable_7","CID4495","variable","B-cells",42,500,0.084
+"CID4495__variable_7","CID4495","variable","CAFs",82,500,0.164
+"CID4495__variable_7","CID4495","variable","Cancer Epithelial",210,500,0.42
+"CID4495__variable_7","CID4495","variable","Endothelial",1,500,0.002
+"CID4495__variable_7","CID4495","variable","Myeloid",20,500,0.04
+"CID4495__variable_7","CID4495","variable","Normal Epithelial",0,500,0
+"CID4495__variable_7","CID4495","variable","Plasmablasts",21,500,0.042
+"CID4495__variable_7","CID4495","variable","PVL",102,500,0.204
+"CID4495__variable_7","CID4495","variable","T-cells",22,500,0.044
+"CID4495__variable_8","CID4495","variable","B-cells",112,500,0.224
+"CID4495__variable_8","CID4495","variable","CAFs",2,500,0.004
+"CID4495__variable_8","CID4495","variable","Cancer Epithelial",63,500,0.126
+"CID4495__variable_8","CID4495","variable","Endothelial",13,500,0.026
+"CID4495__variable_8","CID4495","variable","Myeloid",6,500,0.012
+"CID4495__variable_8","CID4495","variable","Normal Epithelial",0,500,0
+"CID4495__variable_8","CID4495","variable","Plasmablasts",138,500,0.276
+"CID4495__variable_8","CID4495","variable","PVL",60,500,0.12
+"CID4495__variable_8","CID4495","variable","T-cells",106,500,0.212
+"CID4495__variable_9","CID4495","variable","B-cells",135,500,0.27
+"CID4495__variable_9","CID4495","variable","CAFs",118,500,0.236
+"CID4495__variable_9","CID4495","variable","Cancer Epithelial",124,500,0.248
+"CID4495__variable_9","CID4495","variable","Endothelial",32,500,0.064
+"CID4495__variable_9","CID4495","variable","Myeloid",3,500,0.006
+"CID4495__variable_9","CID4495","variable","Normal Epithelial",0,500,0
+"CID4495__variable_9","CID4495","variable","Plasmablasts",12,500,0.024
+"CID4495__variable_9","CID4495","variable","PVL",30,500,0.06
+"CID4495__variable_9","CID4495","variable","T-cells",46,500,0.092
+"CID4495__variable_10","CID4495","variable","B-cells",48,500,0.096
+"CID4495__variable_10","CID4495","variable","CAFs",27,500,0.054
+"CID4495__variable_10","CID4495","variable","Cancer Epithelial",55,500,0.11
+"CID4495__variable_10","CID4495","variable","Endothelial",0,500,0
+"CID4495__variable_10","CID4495","variable","Myeloid",47,500,0.094
+"CID4495__variable_10","CID4495","variable","Normal Epithelial",0,500,0
+"CID4495__variable_10","CID4495","variable","Plasmablasts",196,500,0.392
+"CID4495__variable_10","CID4495","variable","PVL",68,500,0.136
+"CID4495__variable_10","CID4495","variable","T-cells",59,500,0.118
+"CID44971__natural","CID44971","natural","B-cells",369,7986,0.046205860255447
+"CID44971__natural","CID44971","natural","CAFs",582,7986,0.072877535687453
+"CID44971__natural","CID44971","natural","Cancer Epithelial",894,7986,0.111945905334335
+"CID44971__natural","CID44971","natural","Endothelial",217,7986,0.0271725519659404
+"CID44971__natural","CID44971","natural","Myeloid",684,7986,0.0856498873027799
+"CID44971__natural","CID44971","natural","Normal Epithelial",735,7986,0.0920360631104433
+"CID44971__natural","CID44971","natural","Plasmablasts",48,7986,0.00601051840721262
+"CID44971__natural","CID44971","natural","PVL",91,7986,0.0113949411470073
+"CID44971__natural","CID44971","natural","T-cells",4366,7986,0.546706736789381
+"CID44971__uniform_1","CID44971","uniform","B-cells",18,500,0.036
+"CID44971__uniform_1","CID44971","uniform","CAFs",42,500,0.084
+"CID44971__uniform_1","CID44971","uniform","Cancer Epithelial",54,500,0.108
+"CID44971__uniform_1","CID44971","uniform","Endothelial",9,500,0.018
+"CID44971__uniform_1","CID44971","uniform","Myeloid",41,500,0.082
+"CID44971__uniform_1","CID44971","uniform","Normal Epithelial",47,500,0.094
+"CID44971__uniform_1","CID44971","uniform","Plasmablasts",3,500,0.006
+"CID44971__uniform_1","CID44971","uniform","PVL",6,500,0.012
+"CID44971__uniform_1","CID44971","uniform","T-cells",280,500,0.56
+"CID44971__uniform_2","CID44971","uniform","B-cells",21,500,0.042
+"CID44971__uniform_2","CID44971","uniform","CAFs",44,500,0.088
+"CID44971__uniform_2","CID44971","uniform","Cancer Epithelial",66,500,0.132
+"CID44971__uniform_2","CID44971","uniform","Endothelial",13,500,0.026
+"CID44971__uniform_2","CID44971","uniform","Myeloid",37,500,0.074
+"CID44971__uniform_2","CID44971","uniform","Normal Epithelial",41,500,0.082
+"CID44971__uniform_2","CID44971","uniform","Plasmablasts",3,500,0.006
+"CID44971__uniform_2","CID44971","uniform","PVL",6,500,0.012
+"CID44971__uniform_2","CID44971","uniform","T-cells",269,500,0.538
+"CID44971__uniform_3","CID44971","uniform","B-cells",16,500,0.032
+"CID44971__uniform_3","CID44971","uniform","CAFs",47,500,0.094
+"CID44971__uniform_3","CID44971","uniform","Cancer Epithelial",44,500,0.088
+"CID44971__uniform_3","CID44971","uniform","Endothelial",13,500,0.026
+"CID44971__uniform_3","CID44971","uniform","Myeloid",48,500,0.096
+"CID44971__uniform_3","CID44971","uniform","Normal Epithelial",44,500,0.088
+"CID44971__uniform_3","CID44971","uniform","Plasmablasts",2,500,0.004
+"CID44971__uniform_3","CID44971","uniform","PVL",6,500,0.012
+"CID44971__uniform_3","CID44971","uniform","T-cells",280,500,0.56
+"CID44971__uniform_4","CID44971","uniform","B-cells",26,500,0.052
+"CID44971__uniform_4","CID44971","uniform","CAFs",41,500,0.082
+"CID44971__uniform_4","CID44971","uniform","Cancer Epithelial",50,500,0.1
+"CID44971__uniform_4","CID44971","uniform","Endothelial",18,500,0.036
+"CID44971__uniform_4","CID44971","uniform","Myeloid",44,500,0.088
+"CID44971__uniform_4","CID44971","uniform","Normal Epithelial",48,500,0.096
+"CID44971__uniform_4","CID44971","uniform","Plasmablasts",4,500,0.008
+"CID44971__uniform_4","CID44971","uniform","PVL",7,500,0.014
+"CID44971__uniform_4","CID44971","uniform","T-cells",262,500,0.524
+"CID44971__uniform_5","CID44971","uniform","B-cells",22,500,0.044
+"CID44971__uniform_5","CID44971","uniform","CAFs",42,500,0.084
+"CID44971__uniform_5","CID44971","uniform","Cancer Epithelial",45,500,0.09
+"CID44971__uniform_5","CID44971","uniform","Endothelial",13,500,0.026
+"CID44971__uniform_5","CID44971","uniform","Myeloid",42,500,0.084
+"CID44971__uniform_5","CID44971","uniform","Normal Epithelial",42,500,0.084
+"CID44971__uniform_5","CID44971","uniform","Plasmablasts",6,500,0.012
+"CID44971__uniform_5","CID44971","uniform","PVL",8,500,0.016
+"CID44971__uniform_5","CID44971","uniform","T-cells",280,500,0.56
+"CID44971__uniform_6","CID44971","uniform","B-cells",13,500,0.026
+"CID44971__uniform_6","CID44971","uniform","CAFs",43,500,0.086
+"CID44971__uniform_6","CID44971","uniform","Cancer Epithelial",44,500,0.088
+"CID44971__uniform_6","CID44971","uniform","Endothelial",14,500,0.028
+"CID44971__uniform_6","CID44971","uniform","Myeloid",45,500,0.09
+"CID44971__uniform_6","CID44971","uniform","Normal Epithelial",43,500,0.086
+"CID44971__uniform_6","CID44971","uniform","Plasmablasts",6,500,0.012
+"CID44971__uniform_6","CID44971","uniform","PVL",5,500,0.01
+"CID44971__uniform_6","CID44971","uniform","T-cells",287,500,0.574
+"CID44971__uniform_7","CID44971","uniform","B-cells",19,500,0.038
+"CID44971__uniform_7","CID44971","uniform","CAFs",31,500,0.062
+"CID44971__uniform_7","CID44971","uniform","Cancer Epithelial",48,500,0.096
+"CID44971__uniform_7","CID44971","uniform","Endothelial",13,500,0.026
+"CID44971__uniform_7","CID44971","uniform","Myeloid",49,500,0.098
+"CID44971__uniform_7","CID44971","uniform","Normal Epithelial",57,500,0.114
+"CID44971__uniform_7","CID44971","uniform","Plasmablasts",5,500,0.01
+"CID44971__uniform_7","CID44971","uniform","PVL",5,500,0.01
+"CID44971__uniform_7","CID44971","uniform","T-cells",273,500,0.546
+"CID44971__uniform_8","CID44971","uniform","B-cells",18,500,0.036
+"CID44971__uniform_8","CID44971","uniform","CAFs",37,500,0.074
+"CID44971__uniform_8","CID44971","uniform","Cancer Epithelial",60,500,0.12
+"CID44971__uniform_8","CID44971","uniform","Endothelial",12,500,0.024
+"CID44971__uniform_8","CID44971","uniform","Myeloid",42,500,0.084
+"CID44971__uniform_8","CID44971","uniform","Normal Epithelial",42,500,0.084
+"CID44971__uniform_8","CID44971","uniform","Plasmablasts",2,500,0.004
+"CID44971__uniform_8","CID44971","uniform","PVL",5,500,0.01
+"CID44971__uniform_8","CID44971","uniform","T-cells",282,500,0.564
+"CID44971__uniform_9","CID44971","uniform","B-cells",21,500,0.042
+"CID44971__uniform_9","CID44971","uniform","CAFs",43,500,0.086
+"CID44971__uniform_9","CID44971","uniform","Cancer Epithelial",52,500,0.104
+"CID44971__uniform_9","CID44971","uniform","Endothelial",8,500,0.016
+"CID44971__uniform_9","CID44971","uniform","Myeloid",42,500,0.084
+"CID44971__uniform_9","CID44971","uniform","Normal Epithelial",47,500,0.094
+"CID44971__uniform_9","CID44971","uniform","Plasmablasts",2,500,0.004
+"CID44971__uniform_9","CID44971","uniform","PVL",7,500,0.014
+"CID44971__uniform_9","CID44971","uniform","T-cells",278,500,0.556
+"CID44971__uniform_10","CID44971","uniform","B-cells",20,500,0.04
+"CID44971__uniform_10","CID44971","uniform","CAFs",40,500,0.08
+"CID44971__uniform_10","CID44971","uniform","Cancer Epithelial",57,500,0.114
+"CID44971__uniform_10","CID44971","uniform","Endothelial",17,500,0.034
+"CID44971__uniform_10","CID44971","uniform","Myeloid",39,500,0.078
+"CID44971__uniform_10","CID44971","uniform","Normal Epithelial",42,500,0.084
+"CID44971__uniform_10","CID44971","uniform","Plasmablasts",2,500,0.004
+"CID44971__uniform_10","CID44971","uniform","PVL",7,500,0.014
+"CID44971__uniform_10","CID44971","uniform","T-cells",276,500,0.552
+"CID44971__balanced_1","CID44971","balanced","B-cells",49,500,0.098
+"CID44971__balanced_1","CID44971","balanced","CAFs",61,500,0.122
+"CID44971__balanced_1","CID44971","balanced","Cancer Epithelial",53,500,0.106
+"CID44971__balanced_1","CID44971","balanced","Endothelial",57,500,0.114
+"CID44971__balanced_1","CID44971","balanced","Myeloid",53,500,0.106
+"CID44971__balanced_1","CID44971","balanced","Normal Epithelial",75,500,0.15
+"CID44971__balanced_1","CID44971","balanced","Plasmablasts",36,500,0.072
+"CID44971__balanced_1","CID44971","balanced","PVL",40,500,0.08
+"CID44971__balanced_1","CID44971","balanced","T-cells",76,500,0.152
+"CID44971__balanced_2","CID44971","balanced","B-cells",57,500,0.114
+"CID44971__balanced_2","CID44971","balanced","CAFs",59,500,0.118
+"CID44971__balanced_2","CID44971","balanced","Cancer Epithelial",60,500,0.12
+"CID44971__balanced_2","CID44971","balanced","Endothelial",52,500,0.104
+"CID44971__balanced_2","CID44971","balanced","Myeloid",68,500,0.136
+"CID44971__balanced_2","CID44971","balanced","Normal Epithelial",57,500,0.114
+"CID44971__balanced_2","CID44971","balanced","Plasmablasts",36,500,0.072
+"CID44971__balanced_2","CID44971","balanced","PVL",46,500,0.092
+"CID44971__balanced_2","CID44971","balanced","T-cells",65,500,0.13
+"CID44971__balanced_3","CID44971","balanced","B-cells",60,500,0.12
+"CID44971__balanced_3","CID44971","balanced","CAFs",60,500,0.12
+"CID44971__balanced_3","CID44971","balanced","Cancer Epithelial",58,500,0.116
+"CID44971__balanced_3","CID44971","balanced","Endothelial",58,500,0.116
+"CID44971__balanced_3","CID44971","balanced","Myeloid",53,500,0.106
+"CID44971__balanced_3","CID44971","balanced","Normal Epithelial",63,500,0.126
+"CID44971__balanced_3","CID44971","balanced","Plasmablasts",31,500,0.062
+"CID44971__balanced_3","CID44971","balanced","PVL",44,500,0.088
+"CID44971__balanced_3","CID44971","balanced","T-cells",73,500,0.146
+"CID44971__balanced_4","CID44971","balanced","B-cells",57,500,0.114
+"CID44971__balanced_4","CID44971","balanced","CAFs",58,500,0.116
+"CID44971__balanced_4","CID44971","balanced","Cancer Epithelial",67,500,0.134
+"CID44971__balanced_4","CID44971","balanced","Endothelial",47,500,0.094
+"CID44971__balanced_4","CID44971","balanced","Myeloid",60,500,0.12
+"CID44971__balanced_4","CID44971","balanced","Normal Epithelial",58,500,0.116
+"CID44971__balanced_4","CID44971","balanced","Plasmablasts",32,500,0.064
+"CID44971__balanced_4","CID44971","balanced","PVL",48,500,0.096
+"CID44971__balanced_4","CID44971","balanced","T-cells",73,500,0.146
+"CID44971__balanced_5","CID44971","balanced","B-cells",62,500,0.124
+"CID44971__balanced_5","CID44971","balanced","CAFs",56,500,0.112
+"CID44971__balanced_5","CID44971","balanced","Cancer Epithelial",72,500,0.144
+"CID44971__balanced_5","CID44971","balanced","Endothelial",40,500,0.08
+"CID44971__balanced_5","CID44971","balanced","Myeloid",61,500,0.122
+"CID44971__balanced_5","CID44971","balanced","Normal Epithelial",59,500,0.118
+"CID44971__balanced_5","CID44971","balanced","Plasmablasts",39,500,0.078
+"CID44971__balanced_5","CID44971","balanced","PVL",46,500,0.092
+"CID44971__balanced_5","CID44971","balanced","T-cells",65,500,0.13
+"CID44971__balanced_6","CID44971","balanced","B-cells",50,500,0.1
+"CID44971__balanced_6","CID44971","balanced","CAFs",70,500,0.14
+"CID44971__balanced_6","CID44971","balanced","Cancer Epithelial",58,500,0.116
+"CID44971__balanced_6","CID44971","balanced","Endothelial",60,500,0.12
+"CID44971__balanced_6","CID44971","balanced","Myeloid",66,500,0.132
+"CID44971__balanced_6","CID44971","balanced","Normal Epithelial",54,500,0.108
+"CID44971__balanced_6","CID44971","balanced","Plasmablasts",32,500,0.064
+"CID44971__balanced_6","CID44971","balanced","PVL",49,500,0.098
+"CID44971__balanced_6","CID44971","balanced","T-cells",61,500,0.122
+"CID44971__balanced_7","CID44971","balanced","B-cells",47,500,0.094
+"CID44971__balanced_7","CID44971","balanced","CAFs",58,500,0.116
+"CID44971__balanced_7","CID44971","balanced","Cancer Epithelial",72,500,0.144
+"CID44971__balanced_7","CID44971","balanced","Endothelial",63,500,0.126
+"CID44971__balanced_7","CID44971","balanced","Myeloid",48,500,0.096
+"CID44971__balanced_7","CID44971","balanced","Normal Epithelial",56,500,0.112
+"CID44971__balanced_7","CID44971","balanced","Plasmablasts",36,500,0.072
+"CID44971__balanced_7","CID44971","balanced","PVL",53,500,0.106
+"CID44971__balanced_7","CID44971","balanced","T-cells",67,500,0.134
+"CID44971__balanced_8","CID44971","balanced","B-cells",52,500,0.104
+"CID44971__balanced_8","CID44971","balanced","CAFs",54,500,0.108
+"CID44971__balanced_8","CID44971","balanced","Cancer Epithelial",57,500,0.114
+"CID44971__balanced_8","CID44971","balanced","Endothelial",64,500,0.128
+"CID44971__balanced_8","CID44971","balanced","Myeloid",64,500,0.128
+"CID44971__balanced_8","CID44971","balanced","Normal Epithelial",59,500,0.118
+"CID44971__balanced_8","CID44971","balanced","Plasmablasts",37,500,0.074
+"CID44971__balanced_8","CID44971","balanced","PVL",44,500,0.088
+"CID44971__balanced_8","CID44971","balanced","T-cells",69,500,0.138
+"CID44971__balanced_9","CID44971","balanced","B-cells",56,500,0.112
+"CID44971__balanced_9","CID44971","balanced","CAFs",52,500,0.104
+"CID44971__balanced_9","CID44971","balanced","Cancer Epithelial",69,500,0.138
+"CID44971__balanced_9","CID44971","balanced","Endothelial",58,500,0.116
+"CID44971__balanced_9","CID44971","balanced","Myeloid",75,500,0.15
+"CID44971__balanced_9","CID44971","balanced","Normal Epithelial",59,500,0.118
+"CID44971__balanced_9","CID44971","balanced","Plasmablasts",32,500,0.064
+"CID44971__balanced_9","CID44971","balanced","PVL",40,500,0.08
+"CID44971__balanced_9","CID44971","balanced","T-cells",59,500,0.118
+"CID44971__balanced_10","CID44971","balanced","B-cells",64,500,0.128
+"CID44971__balanced_10","CID44971","balanced","CAFs",72,500,0.144
+"CID44971__balanced_10","CID44971","balanced","Cancer Epithelial",70,500,0.14
+"CID44971__balanced_10","CID44971","balanced","Endothelial",64,500,0.128
+"CID44971__balanced_10","CID44971","balanced","Myeloid",55,500,0.11
+"CID44971__balanced_10","CID44971","balanced","Normal Epithelial",51,500,0.102
+"CID44971__balanced_10","CID44971","balanced","Plasmablasts",30,500,0.06
+"CID44971__balanced_10","CID44971","balanced","PVL",42,500,0.084
+"CID44971__balanced_10","CID44971","balanced","T-cells",52,500,0.104
+"CID44971__variable_1","CID44971","variable","B-cells",18,500,0.036
+"CID44971__variable_1","CID44971","variable","CAFs",7,500,0.014
+"CID44971__variable_1","CID44971","variable","Cancer Epithelial",21,500,0.042
+"CID44971__variable_1","CID44971","variable","Endothelial",68,500,0.136
+"CID44971__variable_1","CID44971","variable","Myeloid",19,500,0.038
+"CID44971__variable_1","CID44971","variable","Normal Epithelial",110,500,0.22
+"CID44971__variable_1","CID44971","variable","Plasmablasts",35,500,0.07
+"CID44971__variable_1","CID44971","variable","PVL",70,500,0.14
+"CID44971__variable_1","CID44971","variable","T-cells",152,500,0.304
+"CID44971__variable_2","CID44971","variable","B-cells",30,500,0.06
+"CID44971__variable_2","CID44971","variable","CAFs",88,500,0.176
+"CID44971__variable_2","CID44971","variable","Cancer Epithelial",58,500,0.116
+"CID44971__variable_2","CID44971","variable","Endothelial",53,500,0.106
+"CID44971__variable_2","CID44971","variable","Myeloid",88,500,0.176
+"CID44971__variable_2","CID44971","variable","Normal Epithelial",45,500,0.09
+"CID44971__variable_2","CID44971","variable","Plasmablasts",2,500,0.004
+"CID44971__variable_2","CID44971","variable","PVL",3,500,0.006
+"CID44971__variable_2","CID44971","variable","T-cells",133,500,0.266
+"CID44971__variable_3","CID44971","variable","B-cells",46,500,0.092
+"CID44971__variable_3","CID44971","variable","CAFs",79,500,0.158
+"CID44971__variable_3","CID44971","variable","Cancer Epithelial",188,500,0.376
+"CID44971__variable_3","CID44971","variable","Endothelial",20,500,0.04
+"CID44971__variable_3","CID44971","variable","Myeloid",26,500,0.052
+"CID44971__variable_3","CID44971","variable","Normal Epithelial",51,500,0.102
+"CID44971__variable_3","CID44971","variable","Plasmablasts",20,500,0.04
+"CID44971__variable_3","CID44971","variable","PVL",17,500,0.034
+"CID44971__variable_3","CID44971","variable","T-cells",53,500,0.106
+"CID44971__variable_4","CID44971","variable","B-cells",102,500,0.204
+"CID44971__variable_4","CID44971","variable","CAFs",109,500,0.218
+"CID44971__variable_4","CID44971","variable","Cancer Epithelial",53,500,0.106
+"CID44971__variable_4","CID44971","variable","Endothelial",58,500,0.116
+"CID44971__variable_4","CID44971","variable","Myeloid",5,500,0.01
+"CID44971__variable_4","CID44971","variable","Normal Epithelial",21,500,0.042
+"CID44971__variable_4","CID44971","variable","Plasmablasts",37,500,0.074
+"CID44971__variable_4","CID44971","variable","PVL",41,500,0.082
+"CID44971__variable_4","CID44971","variable","T-cells",74,500,0.148
+"CID44971__variable_5","CID44971","variable","B-cells",51,500,0.102
+"CID44971__variable_5","CID44971","variable","CAFs",102,500,0.204
+"CID44971__variable_5","CID44971","variable","Cancer Epithelial",4,500,0.008
+"CID44971__variable_5","CID44971","variable","Endothelial",21,500,0.042
+"CID44971__variable_5","CID44971","variable","Myeloid",78,500,0.156
+"CID44971__variable_5","CID44971","variable","Normal Epithelial",45,500,0.09
+"CID44971__variable_5","CID44971","variable","Plasmablasts",38,500,0.076
+"CID44971__variable_5","CID44971","variable","PVL",34,500,0.068
+"CID44971__variable_5","CID44971","variable","T-cells",127,500,0.254
+"CID44971__variable_6","CID44971","variable","B-cells",10,500,0.02
+"CID44971__variable_6","CID44971","variable","CAFs",155,500,0.31
+"CID44971__variable_6","CID44971","variable","Cancer Epithelial",78,500,0.156
+"CID44971__variable_6","CID44971","variable","Endothelial",93,500,0.186
+"CID44971__variable_6","CID44971","variable","Myeloid",56,500,0.112
+"CID44971__variable_6","CID44971","variable","Normal Epithelial",8,500,0.016
+"CID44971__variable_6","CID44971","variable","Plasmablasts",15,500,0.03
+"CID44971__variable_6","CID44971","variable","PVL",45,500,0.09
+"CID44971__variable_6","CID44971","variable","T-cells",40,500,0.08
+"CID44971__variable_7","CID44971","variable","B-cells",134,500,0.268
+"CID44971__variable_7","CID44971","variable","CAFs",135,500,0.27
+"CID44971__variable_7","CID44971","variable","Cancer Epithelial",44,500,0.088
+"CID44971__variable_7","CID44971","variable","Endothelial",4,500,0.008
+"CID44971__variable_7","CID44971","variable","Myeloid",2,500,0.004
+"CID44971__variable_7","CID44971","variable","Normal Epithelial",94,500,0.188
+"CID44971__variable_7","CID44971","variable","Plasmablasts",27,500,0.054
+"CID44971__variable_7","CID44971","variable","PVL",32,500,0.064
+"CID44971__variable_7","CID44971","variable","T-cells",28,500,0.056
+"CID44971__variable_8","CID44971","variable","B-cells",87,500,0.174
+"CID44971__variable_8","CID44971","variable","CAFs",125,500,0.25
+"CID44971__variable_8","CID44971","variable","Cancer Epithelial",18,500,0.036
+"CID44971__variable_8","CID44971","variable","Endothelial",8,500,0.016
+"CID44971__variable_8","CID44971","variable","Myeloid",72,500,0.144
+"CID44971__variable_8","CID44971","variable","Normal Epithelial",59,500,0.118
+"CID44971__variable_8","CID44971","variable","Plasmablasts",27,500,0.054
+"CID44971__variable_8","CID44971","variable","PVL",8,500,0.016
+"CID44971__variable_8","CID44971","variable","T-cells",96,500,0.192
+"CID44971__variable_9","CID44971","variable","B-cells",104,500,0.208
+"CID44971__variable_9","CID44971","variable","CAFs",16,500,0.032
+"CID44971__variable_9","CID44971","variable","Cancer Epithelial",107,500,0.214
+"CID44971__variable_9","CID44971","variable","Endothelial",125,500,0.25
+"CID44971__variable_9","CID44971","variable","Myeloid",35,500,0.07
+"CID44971__variable_9","CID44971","variable","Normal Epithelial",27,500,0.054
+"CID44971__variable_9","CID44971","variable","Plasmablasts",48,500,0.096
+"CID44971__variable_9","CID44971","variable","PVL",16,500,0.032
+"CID44971__variable_9","CID44971","variable","T-cells",22,500,0.044
+"CID44971__variable_10","CID44971","variable","B-cells",58,500,0.116
+"CID44971__variable_10","CID44971","variable","CAFs",24,500,0.048
+"CID44971__variable_10","CID44971","variable","Cancer Epithelial",40,500,0.08
+"CID44971__variable_10","CID44971","variable","Endothelial",27,500,0.054
+"CID44971__variable_10","CID44971","variable","Myeloid",159,500,0.318
+"CID44971__variable_10","CID44971","variable","Normal Epithelial",24,500,0.048
+"CID44971__variable_10","CID44971","variable","Plasmablasts",1,500,0.002
+"CID44971__variable_10","CID44971","variable","PVL",45,500,0.09
+"CID44971__variable_10","CID44971","variable","T-cells",122,500,0.244
+"CID4515__natural","CID4515","natural","B-cells",494,4149,0.119064834899976
+"CID4515__natural","CID4515","natural","CAFs",187,4149,0.0450711014702338
+"CID4515__natural","CID4515","natural","Cancer Epithelial",2169,4149,0.522776572668113
+"CID4515__natural","CID4515","natural","Endothelial",122,4149,0.0294046758255001
+"CID4515__natural","CID4515","natural","Myeloid",563,4149,0.135695348276693
+"CID4515__natural","CID4515","natural","Normal Epithelial",36,4149,0.00867678958785249
+"CID4515__natural","CID4515","natural","Plasmablasts",36,4149,0.00867678958785249
+"CID4515__natural","CID4515","natural","PVL",123,4149,0.029645697758496
+"CID4515__natural","CID4515","natural","T-cells",419,4149,0.100988189925283
+"CID4515__uniform_1","CID4515","uniform","B-cells",66,500,0.132
+"CID4515__uniform_1","CID4515","uniform","CAFs",18,500,0.036
+"CID4515__uniform_1","CID4515","uniform","Cancer Epithelial",274,500,0.548
+"CID4515__uniform_1","CID4515","uniform","Endothelial",11,500,0.022
+"CID4515__uniform_1","CID4515","uniform","Myeloid",53,500,0.106
+"CID4515__uniform_1","CID4515","uniform","Normal Epithelial",7,500,0.014
+"CID4515__uniform_1","CID4515","uniform","Plasmablasts",6,500,0.012
+"CID4515__uniform_1","CID4515","uniform","PVL",18,500,0.036
+"CID4515__uniform_1","CID4515","uniform","T-cells",47,500,0.094
+"CID4515__uniform_2","CID4515","uniform","B-cells",47,500,0.094
+"CID4515__uniform_2","CID4515","uniform","CAFs",20,500,0.04
+"CID4515__uniform_2","CID4515","uniform","Cancer Epithelial",269,500,0.538
+"CID4515__uniform_2","CID4515","uniform","Endothelial",14,500,0.028
+"CID4515__uniform_2","CID4515","uniform","Myeloid",73,500,0.146
+"CID4515__uniform_2","CID4515","uniform","Normal Epithelial",6,500,0.012
+"CID4515__uniform_2","CID4515","uniform","Plasmablasts",8,500,0.016
+"CID4515__uniform_2","CID4515","uniform","PVL",14,500,0.028
+"CID4515__uniform_2","CID4515","uniform","T-cells",49,500,0.098
+"CID4515__uniform_3","CID4515","uniform","B-cells",64,500,0.128
+"CID4515__uniform_3","CID4515","uniform","CAFs",22,500,0.044
+"CID4515__uniform_3","CID4515","uniform","Cancer Epithelial",272,500,0.544
+"CID4515__uniform_3","CID4515","uniform","Endothelial",11,500,0.022
+"CID4515__uniform_3","CID4515","uniform","Myeloid",60,500,0.12
+"CID4515__uniform_3","CID4515","uniform","Normal Epithelial",4,500,0.008
+"CID4515__uniform_3","CID4515","uniform","Plasmablasts",4,500,0.008
+"CID4515__uniform_3","CID4515","uniform","PVL",11,500,0.022
+"CID4515__uniform_3","CID4515","uniform","T-cells",52,500,0.104
+"CID4515__uniform_4","CID4515","uniform","B-cells",73,500,0.146
+"CID4515__uniform_4","CID4515","uniform","CAFs",28,500,0.056
+"CID4515__uniform_4","CID4515","uniform","Cancer Epithelial",258,500,0.516
+"CID4515__uniform_4","CID4515","uniform","Endothelial",12,500,0.024
+"CID4515__uniform_4","CID4515","uniform","Myeloid",62,500,0.124
+"CID4515__uniform_4","CID4515","uniform","Normal Epithelial",3,500,0.006
+"CID4515__uniform_4","CID4515","uniform","Plasmablasts",4,500,0.008
+"CID4515__uniform_4","CID4515","uniform","PVL",16,500,0.032
+"CID4515__uniform_4","CID4515","uniform","T-cells",44,500,0.088
+"CID4515__uniform_5","CID4515","uniform","B-cells",54,500,0.108
+"CID4515__uniform_5","CID4515","uniform","CAFs",19,500,0.038
+"CID4515__uniform_5","CID4515","uniform","Cancer Epithelial",263,500,0.526
+"CID4515__uniform_5","CID4515","uniform","Endothelial",10,500,0.02
+"CID4515__uniform_5","CID4515","uniform","Myeloid",66,500,0.132
+"CID4515__uniform_5","CID4515","uniform","Normal Epithelial",4,500,0.008
+"CID4515__uniform_5","CID4515","uniform","Plasmablasts",6,500,0.012
+"CID4515__uniform_5","CID4515","uniform","PVL",20,500,0.04
+"CID4515__uniform_5","CID4515","uniform","T-cells",58,500,0.116
+"CID4515__uniform_6","CID4515","uniform","B-cells",70,500,0.14
+"CID4515__uniform_6","CID4515","uniform","CAFs",26,500,0.052
+"CID4515__uniform_6","CID4515","uniform","Cancer Epithelial",254,500,0.508
+"CID4515__uniform_6","CID4515","uniform","Endothelial",13,500,0.026
+"CID4515__uniform_6","CID4515","uniform","Myeloid",66,500,0.132
+"CID4515__uniform_6","CID4515","uniform","Normal Epithelial",5,500,0.01
+"CID4515__uniform_6","CID4515","uniform","Plasmablasts",3,500,0.006
+"CID4515__uniform_6","CID4515","uniform","PVL",11,500,0.022
+"CID4515__uniform_6","CID4515","uniform","T-cells",52,500,0.104
+"CID4515__uniform_7","CID4515","uniform","B-cells",69,500,0.138
+"CID4515__uniform_7","CID4515","uniform","CAFs",21,500,0.042
+"CID4515__uniform_7","CID4515","uniform","Cancer Epithelial",272,500,0.544
+"CID4515__uniform_7","CID4515","uniform","Endothelial",13,500,0.026
+"CID4515__uniform_7","CID4515","uniform","Myeloid",64,500,0.128
+"CID4515__uniform_7","CID4515","uniform","Normal Epithelial",7,500,0.014
+"CID4515__uniform_7","CID4515","uniform","Plasmablasts",2,500,0.004
+"CID4515__uniform_7","CID4515","uniform","PVL",9,500,0.018
+"CID4515__uniform_7","CID4515","uniform","T-cells",43,500,0.086
+"CID4515__uniform_8","CID4515","uniform","B-cells",69,500,0.138
+"CID4515__uniform_8","CID4515","uniform","CAFs",21,500,0.042
+"CID4515__uniform_8","CID4515","uniform","Cancer Epithelial",252,500,0.504
+"CID4515__uniform_8","CID4515","uniform","Endothelial",14,500,0.028
+"CID4515__uniform_8","CID4515","uniform","Myeloid",68,500,0.136
+"CID4515__uniform_8","CID4515","uniform","Normal Epithelial",6,500,0.012
+"CID4515__uniform_8","CID4515","uniform","Plasmablasts",3,500,0.006
+"CID4515__uniform_8","CID4515","uniform","PVL",21,500,0.042
+"CID4515__uniform_8","CID4515","uniform","T-cells",46,500,0.092
+"CID4515__uniform_9","CID4515","uniform","B-cells",55,500,0.11
+"CID4515__uniform_9","CID4515","uniform","CAFs",21,500,0.042
+"CID4515__uniform_9","CID4515","uniform","Cancer Epithelial",262,500,0.524
+"CID4515__uniform_9","CID4515","uniform","Endothelial",14,500,0.028
+"CID4515__uniform_9","CID4515","uniform","Myeloid",69,500,0.138
+"CID4515__uniform_9","CID4515","uniform","Normal Epithelial",5,500,0.01
+"CID4515__uniform_9","CID4515","uniform","Plasmablasts",4,500,0.008
+"CID4515__uniform_9","CID4515","uniform","PVL",9,500,0.018
+"CID4515__uniform_9","CID4515","uniform","T-cells",61,500,0.122
+"CID4515__uniform_10","CID4515","uniform","B-cells",45,500,0.09
+"CID4515__uniform_10","CID4515","uniform","CAFs",16,500,0.032
+"CID4515__uniform_10","CID4515","uniform","Cancer Epithelial",286,500,0.572
+"CID4515__uniform_10","CID4515","uniform","Endothelial",11,500,0.022
+"CID4515__uniform_10","CID4515","uniform","Myeloid",62,500,0.124
+"CID4515__uniform_10","CID4515","uniform","Normal Epithelial",4,500,0.008
+"CID4515__uniform_10","CID4515","uniform","Plasmablasts",5,500,0.01
+"CID4515__uniform_10","CID4515","uniform","PVL",14,500,0.028
+"CID4515__uniform_10","CID4515","uniform","T-cells",57,500,0.114
+"CID4515__balanced_1","CID4515","balanced","B-cells",74,500,0.148
+"CID4515__balanced_1","CID4515","balanced","CAFs",55,500,0.11
+"CID4515__balanced_1","CID4515","balanced","Cancer Epithelial",66,500,0.132
+"CID4515__balanced_1","CID4515","balanced","Endothelial",58,500,0.116
+"CID4515__balanced_1","CID4515","balanced","Myeloid",68,500,0.136
+"CID4515__balanced_1","CID4515","balanced","Normal Epithelial",32,500,0.064
+"CID4515__balanced_1","CID4515","balanced","Plasmablasts",32,500,0.064
+"CID4515__balanced_1","CID4515","balanced","PVL",55,500,0.11
+"CID4515__balanced_1","CID4515","balanced","T-cells",60,500,0.12
+"CID4515__balanced_2","CID4515","balanced","B-cells",59,500,0.118
+"CID4515__balanced_2","CID4515","balanced","CAFs",63,500,0.126
+"CID4515__balanced_2","CID4515","balanced","Cancer Epithelial",79,500,0.158
+"CID4515__balanced_2","CID4515","balanced","Endothelial",56,500,0.112
+"CID4515__balanced_2","CID4515","balanced","Myeloid",62,500,0.124
+"CID4515__balanced_2","CID4515","balanced","Normal Epithelial",33,500,0.066
+"CID4515__balanced_2","CID4515","balanced","Plasmablasts",31,500,0.062
+"CID4515__balanced_2","CID4515","balanced","PVL",67,500,0.134
+"CID4515__balanced_2","CID4515","balanced","T-cells",50,500,0.1
+"CID4515__balanced_3","CID4515","balanced","B-cells",67,500,0.134
+"CID4515__balanced_3","CID4515","balanced","CAFs",51,500,0.102
+"CID4515__balanced_3","CID4515","balanced","Cancer Epithelial",70,500,0.14
+"CID4515__balanced_3","CID4515","balanced","Endothelial",43,500,0.086
+"CID4515__balanced_3","CID4515","balanced","Myeloid",65,500,0.13
+"CID4515__balanced_3","CID4515","balanced","Normal Epithelial",34,500,0.068
+"CID4515__balanced_3","CID4515","balanced","Plasmablasts",31,500,0.062
+"CID4515__balanced_3","CID4515","balanced","PVL",51,500,0.102
+"CID4515__balanced_3","CID4515","balanced","T-cells",88,500,0.176
+"CID4515__balanced_4","CID4515","balanced","B-cells",67,500,0.134
+"CID4515__balanced_4","CID4515","balanced","CAFs",65,500,0.13
+"CID4515__balanced_4","CID4515","balanced","Cancer Epithelial",71,500,0.142
+"CID4515__balanced_4","CID4515","balanced","Endothelial",43,500,0.086
+"CID4515__balanced_4","CID4515","balanced","Myeloid",72,500,0.144
+"CID4515__balanced_4","CID4515","balanced","Normal Epithelial",28,500,0.056
+"CID4515__balanced_4","CID4515","balanced","Plasmablasts",35,500,0.07
+"CID4515__balanced_4","CID4515","balanced","PVL",66,500,0.132
+"CID4515__balanced_4","CID4515","balanced","T-cells",53,500,0.106
+"CID4515__balanced_5","CID4515","balanced","B-cells",75,500,0.15
+"CID4515__balanced_5","CID4515","balanced","CAFs",63,500,0.126
+"CID4515__balanced_5","CID4515","balanced","Cancer Epithelial",73,500,0.146
+"CID4515__balanced_5","CID4515","balanced","Endothelial",60,500,0.12
+"CID4515__balanced_5","CID4515","balanced","Myeloid",66,500,0.132
+"CID4515__balanced_5","CID4515","balanced","Normal Epithelial",33,500,0.066
+"CID4515__balanced_5","CID4515","balanced","Plasmablasts",32,500,0.064
+"CID4515__balanced_5","CID4515","balanced","PVL",41,500,0.082
+"CID4515__balanced_5","CID4515","balanced","T-cells",57,500,0.114
+"CID4515__balanced_6","CID4515","balanced","B-cells",78,500,0.156
+"CID4515__balanced_6","CID4515","balanced","CAFs",78,500,0.156
+"CID4515__balanced_6","CID4515","balanced","Cancer Epithelial",58,500,0.116
+"CID4515__balanced_6","CID4515","balanced","Endothelial",56,500,0.112
+"CID4515__balanced_6","CID4515","balanced","Myeloid",53,500,0.106
+"CID4515__balanced_6","CID4515","balanced","Normal Epithelial",30,500,0.06
+"CID4515__balanced_6","CID4515","balanced","Plasmablasts",30,500,0.06
+"CID4515__balanced_6","CID4515","balanced","PVL",52,500,0.104
+"CID4515__balanced_6","CID4515","balanced","T-cells",65,500,0.13
+"CID4515__balanced_7","CID4515","balanced","B-cells",73,500,0.146
+"CID4515__balanced_7","CID4515","balanced","CAFs",57,500,0.114
+"CID4515__balanced_7","CID4515","balanced","Cancer Epithelial",67,500,0.134
+"CID4515__balanced_7","CID4515","balanced","Endothelial",59,500,0.118
+"CID4515__balanced_7","CID4515","balanced","Myeloid",72,500,0.144
+"CID4515__balanced_7","CID4515","balanced","Normal Epithelial",31,500,0.062
+"CID4515__balanced_7","CID4515","balanced","Plasmablasts",32,500,0.064
+"CID4515__balanced_7","CID4515","balanced","PVL",48,500,0.096
+"CID4515__balanced_7","CID4515","balanced","T-cells",61,500,0.122
+"CID4515__balanced_8","CID4515","balanced","B-cells",72,500,0.144
+"CID4515__balanced_8","CID4515","balanced","CAFs",61,500,0.122
+"CID4515__balanced_8","CID4515","balanced","Cancer Epithelial",64,500,0.128
+"CID4515__balanced_8","CID4515","balanced","Endothelial",50,500,0.1
+"CID4515__balanced_8","CID4515","balanced","Myeloid",66,500,0.132
+"CID4515__balanced_8","CID4515","balanced","Normal Epithelial",29,500,0.058
+"CID4515__balanced_8","CID4515","balanced","Plasmablasts",29,500,0.058
+"CID4515__balanced_8","CID4515","balanced","PVL",55,500,0.11
+"CID4515__balanced_8","CID4515","balanced","T-cells",74,500,0.148
+"CID4515__balanced_9","CID4515","balanced","B-cells",81,500,0.162
+"CID4515__balanced_9","CID4515","balanced","CAFs",63,500,0.126
+"CID4515__balanced_9","CID4515","balanced","Cancer Epithelial",55,500,0.11
+"CID4515__balanced_9","CID4515","balanced","Endothelial",47,500,0.094
+"CID4515__balanced_9","CID4515","balanced","Myeloid",67,500,0.134
+"CID4515__balanced_9","CID4515","balanced","Normal Epithelial",35,500,0.07
+"CID4515__balanced_9","CID4515","balanced","Plasmablasts",31,500,0.062
+"CID4515__balanced_9","CID4515","balanced","PVL",54,500,0.108
+"CID4515__balanced_9","CID4515","balanced","T-cells",67,500,0.134
+"CID4515__balanced_10","CID4515","balanced","B-cells",69,500,0.138
+"CID4515__balanced_10","CID4515","balanced","CAFs",67,500,0.134
+"CID4515__balanced_10","CID4515","balanced","Cancer Epithelial",65,500,0.13
+"CID4515__balanced_10","CID4515","balanced","Endothelial",60,500,0.12
+"CID4515__balanced_10","CID4515","balanced","Myeloid",61,500,0.122
+"CID4515__balanced_10","CID4515","balanced","Normal Epithelial",35,500,0.07
+"CID4515__balanced_10","CID4515","balanced","Plasmablasts",32,500,0.064
+"CID4515__balanced_10","CID4515","balanced","PVL",53,500,0.106
+"CID4515__balanced_10","CID4515","balanced","T-cells",58,500,0.116
+"CID4515__variable_1","CID4515","variable","B-cells",108,500,0.216
+"CID4515__variable_1","CID4515","variable","CAFs",53,500,0.106
+"CID4515__variable_1","CID4515","variable","Cancer Epithelial",36,500,0.072
+"CID4515__variable_1","CID4515","variable","Endothelial",66,500,0.132
+"CID4515__variable_1","CID4515","variable","Myeloid",91,500,0.182
+"CID4515__variable_1","CID4515","variable","Normal Epithelial",19,500,0.038
+"CID4515__variable_1","CID4515","variable","Plasmablasts",20,500,0.04
+"CID4515__variable_1","CID4515","variable","PVL",75,500,0.15
+"CID4515__variable_1","CID4515","variable","T-cells",32,500,0.064
+"CID4515__variable_2","CID4515","variable","B-cells",14,500,0.028
+"CID4515__variable_2","CID4515","variable","CAFs",50,500,0.1
+"CID4515__variable_2","CID4515","variable","Cancer Epithelial",116,500,0.232
+"CID4515__variable_2","CID4515","variable","Endothelial",24,500,0.048
+"CID4515__variable_2","CID4515","variable","Myeloid",51,500,0.102
+"CID4515__variable_2","CID4515","variable","Normal Epithelial",36,500,0.072
+"CID4515__variable_2","CID4515","variable","Plasmablasts",35,500,0.07
+"CID4515__variable_2","CID4515","variable","PVL",12,500,0.024
+"CID4515__variable_2","CID4515","variable","T-cells",162,500,0.324
+"CID4515__variable_3","CID4515","variable","B-cells",46,500,0.092
+"CID4515__variable_3","CID4515","variable","CAFs",52,500,0.104
+"CID4515__variable_3","CID4515","variable","Cancer Epithelial",15,500,0.03
+"CID4515__variable_3","CID4515","variable","Endothelial",34,500,0.068
+"CID4515__variable_3","CID4515","variable","Myeloid",155,500,0.31
+"CID4515__variable_3","CID4515","variable","Normal Epithelial",20,500,0.04
+"CID4515__variable_3","CID4515","variable","Plasmablasts",21,500,0.042
+"CID4515__variable_3","CID4515","variable","PVL",101,500,0.202
+"CID4515__variable_3","CID4515","variable","T-cells",56,500,0.112
+"CID4515__variable_4","CID4515","variable","B-cells",123,500,0.246
+"CID4515__variable_4","CID4515","variable","CAFs",57,500,0.114
+"CID4515__variable_4","CID4515","variable","Cancer Epithelial",14,500,0.028
+"CID4515__variable_4","CID4515","variable","Endothelial",3,500,0.006
+"CID4515__variable_4","CID4515","variable","Myeloid",3,500,0.006
+"CID4515__variable_4","CID4515","variable","Normal Epithelial",34,500,0.068
+"CID4515__variable_4","CID4515","variable","Plasmablasts",34,500,0.068
+"CID4515__variable_4","CID4515","variable","PVL",21,500,0.042
+"CID4515__variable_4","CID4515","variable","T-cells",211,500,0.422
+"CID4515__variable_5","CID4515","variable","B-cells",1,500,0.002
+"CID4515__variable_5","CID4515","variable","CAFs",3,500,0.006
+"CID4515__variable_5","CID4515","variable","Cancer Epithelial",32,500,0.064
+"CID4515__variable_5","CID4515","variable","Endothelial",78,500,0.156
+"CID4515__variable_5","CID4515","variable","Myeloid",120,500,0.24
+"CID4515__variable_5","CID4515","variable","Normal Epithelial",35,500,0.07
+"CID4515__variable_5","CID4515","variable","Plasmablasts",31,500,0.062
+"CID4515__variable_5","CID4515","variable","PVL",64,500,0.128
+"CID4515__variable_5","CID4515","variable","T-cells",136,500,0.272
+"CID4515__variable_6","CID4515","variable","B-cells",34,500,0.068
+"CID4515__variable_6","CID4515","variable","CAFs",50,500,0.1
+"CID4515__variable_6","CID4515","variable","Cancer Epithelial",219,500,0.438
+"CID4515__variable_6","CID4515","variable","Endothelial",18,500,0.036
+"CID4515__variable_6","CID4515","variable","Myeloid",12,500,0.024
+"CID4515__variable_6","CID4515","variable","Normal Epithelial",36,500,0.072
+"CID4515__variable_6","CID4515","variable","Plasmablasts",32,500,0.064
+"CID4515__variable_6","CID4515","variable","PVL",54,500,0.108
+"CID4515__variable_6","CID4515","variable","T-cells",45,500,0.09
+"CID4515__variable_7","CID4515","variable","B-cells",58,500,0.116
+"CID4515__variable_7","CID4515","variable","CAFs",23,500,0.046
+"CID4515__variable_7","CID4515","variable","Cancer Epithelial",16,500,0.032
+"CID4515__variable_7","CID4515","variable","Endothelial",108,500,0.216
+"CID4515__variable_7","CID4515","variable","Myeloid",38,500,0.076
+"CID4515__variable_7","CID4515","variable","Normal Epithelial",7,500,0.014
+"CID4515__variable_7","CID4515","variable","Plasmablasts",15,500,0.03
+"CID4515__variable_7","CID4515","variable","PVL",75,500,0.15
+"CID4515__variable_7","CID4515","variable","T-cells",160,500,0.32
+"CID4515__variable_8","CID4515","variable","B-cells",57,500,0.114
+"CID4515__variable_8","CID4515","variable","CAFs",5,500,0.01
+"CID4515__variable_8","CID4515","variable","Cancer Epithelial",190,500,0.38
+"CID4515__variable_8","CID4515","variable","Endothelial",53,500,0.106
+"CID4515__variable_8","CID4515","variable","Myeloid",40,500,0.08
+"CID4515__variable_8","CID4515","variable","Normal Epithelial",34,500,0.068
+"CID4515__variable_8","CID4515","variable","Plasmablasts",35,500,0.07
+"CID4515__variable_8","CID4515","variable","PVL",30,500,0.06
+"CID4515__variable_8","CID4515","variable","T-cells",56,500,0.112
+"CID4515__variable_9","CID4515","variable","B-cells",9,500,0.018
+"CID4515__variable_9","CID4515","variable","CAFs",20,500,0.04
+"CID4515__variable_9","CID4515","variable","Cancer Epithelial",255,500,0.51
+"CID4515__variable_9","CID4515","variable","Endothelial",28,500,0.056
+"CID4515__variable_9","CID4515","variable","Myeloid",104,500,0.208
+"CID4515__variable_9","CID4515","variable","Normal Epithelial",24,500,0.048
+"CID4515__variable_9","CID4515","variable","Plasmablasts",35,500,0.07
+"CID4515__variable_9","CID4515","variable","PVL",16,500,0.032
+"CID4515__variable_9","CID4515","variable","T-cells",9,500,0.018
+"CID4515__variable_10","CID4515","variable","B-cells",26,500,0.052
+"CID4515__variable_10","CID4515","variable","CAFs",48,500,0.096
+"CID4515__variable_10","CID4515","variable","Cancer Epithelial",34,500,0.068
+"CID4515__variable_10","CID4515","variable","Endothelial",89,500,0.178
+"CID4515__variable_10","CID4515","variable","Myeloid",55,500,0.11
+"CID4515__variable_10","CID4515","variable","Normal Epithelial",36,500,0.072
+"CID4515__variable_10","CID4515","variable","Plasmablasts",35,500,0.07
+"CID4515__variable_10","CID4515","variable","PVL",47,500,0.094
+"CID4515__variable_10","CID4515","variable","T-cells",130,500,0.26
+"CID4530N__natural","CID4530N","natural","B-cells",0,4409,0
+"CID4530N__natural","CID4530N","natural","CAFs",368,4409,0.0834656384667725
+"CID4530N__natural","CID4530N","natural","Cancer Epithelial",1715,4409,0.388977092311182
+"CID4530N__natural","CID4530N","natural","Endothelial",1016,4409,0.23043774098435
+"CID4530N__natural","CID4530N","natural","Myeloid",96,4409,0.0217736448174189
+"CID4530N__natural","CID4530N","natural","Normal Epithelial",398,4409,0.0902699024722159
+"CID4530N__natural","CID4530N","natural","Plasmablasts",55,4409,0.0124744840099796
+"CID4530N__natural","CID4530N","natural","PVL",469,4409,0.106373327285099
+"CID4530N__natural","CID4530N","natural","T-cells",292,4409,0.0662281696529825
+"CID4530N__uniform_1","CID4530N","uniform","B-cells",0,500,0
+"CID4530N__uniform_1","CID4530N","uniform","CAFs",31,500,0.062
+"CID4530N__uniform_1","CID4530N","uniform","Cancer Epithelial",219,500,0.438
+"CID4530N__uniform_1","CID4530N","uniform","Endothelial",120,500,0.24
+"CID4530N__uniform_1","CID4530N","uniform","Myeloid",7,500,0.014
+"CID4530N__uniform_1","CID4530N","uniform","Normal Epithelial",28,500,0.056
+"CID4530N__uniform_1","CID4530N","uniform","Plasmablasts",7,500,0.014
+"CID4530N__uniform_1","CID4530N","uniform","PVL",50,500,0.1
+"CID4530N__uniform_1","CID4530N","uniform","T-cells",38,500,0.076
+"CID4530N__uniform_2","CID4530N","uniform","B-cells",0,500,0
+"CID4530N__uniform_2","CID4530N","uniform","CAFs",38,500,0.076
+"CID4530N__uniform_2","CID4530N","uniform","Cancer Epithelial",195,500,0.39
+"CID4530N__uniform_2","CID4530N","uniform","Endothelial",103,500,0.206
+"CID4530N__uniform_2","CID4530N","uniform","Myeloid",11,500,0.022
+"CID4530N__uniform_2","CID4530N","uniform","Normal Epithelial",46,500,0.092
+"CID4530N__uniform_2","CID4530N","uniform","Plasmablasts",7,500,0.014
+"CID4530N__uniform_2","CID4530N","uniform","PVL",69,500,0.138
+"CID4530N__uniform_2","CID4530N","uniform","T-cells",31,500,0.062
+"CID4530N__uniform_3","CID4530N","uniform","B-cells",0,500,0
+"CID4530N__uniform_3","CID4530N","uniform","CAFs",56,500,0.112
+"CID4530N__uniform_3","CID4530N","uniform","Cancer Epithelial",181,500,0.362
+"CID4530N__uniform_3","CID4530N","uniform","Endothelial",125,500,0.25
+"CID4530N__uniform_3","CID4530N","uniform","Myeloid",5,500,0.01
+"CID4530N__uniform_3","CID4530N","uniform","Normal Epithelial",38,500,0.076
+"CID4530N__uniform_3","CID4530N","uniform","Plasmablasts",4,500,0.008
+"CID4530N__uniform_3","CID4530N","uniform","PVL",58,500,0.116
+"CID4530N__uniform_3","CID4530N","uniform","T-cells",33,500,0.066
+"CID4530N__uniform_4","CID4530N","uniform","B-cells",0,500,0
+"CID4530N__uniform_4","CID4530N","uniform","CAFs",32,500,0.064
+"CID4530N__uniform_4","CID4530N","uniform","Cancer Epithelial",213,500,0.426
+"CID4530N__uniform_4","CID4530N","uniform","Endothelial",114,500,0.228
+"CID4530N__uniform_4","CID4530N","uniform","Myeloid",10,500,0.02
+"CID4530N__uniform_4","CID4530N","uniform","Normal Epithelial",37,500,0.074
+"CID4530N__uniform_4","CID4530N","uniform","Plasmablasts",8,500,0.016
+"CID4530N__uniform_4","CID4530N","uniform","PVL",56,500,0.112
+"CID4530N__uniform_4","CID4530N","uniform","T-cells",30,500,0.06
+"CID4530N__uniform_5","CID4530N","uniform","B-cells",0,500,0
+"CID4530N__uniform_5","CID4530N","uniform","CAFs",44,500,0.088
+"CID4530N__uniform_5","CID4530N","uniform","Cancer Epithelial",190,500,0.38
+"CID4530N__uniform_5","CID4530N","uniform","Endothelial",114,500,0.228
+"CID4530N__uniform_5","CID4530N","uniform","Myeloid",10,500,0.02
+"CID4530N__uniform_5","CID4530N","uniform","Normal Epithelial",50,500,0.1
+"CID4530N__uniform_5","CID4530N","uniform","Plasmablasts",7,500,0.014
+"CID4530N__uniform_5","CID4530N","uniform","PVL",51,500,0.102
+"CID4530N__uniform_5","CID4530N","uniform","T-cells",34,500,0.068
+"CID4530N__uniform_6","CID4530N","uniform","B-cells",0,500,0
+"CID4530N__uniform_6","CID4530N","uniform","CAFs",48,500,0.096
+"CID4530N__uniform_6","CID4530N","uniform","Cancer Epithelial",183,500,0.366
+"CID4530N__uniform_6","CID4530N","uniform","Endothelial",120,500,0.24
+"CID4530N__uniform_6","CID4530N","uniform","Myeloid",14,500,0.028
+"CID4530N__uniform_6","CID4530N","uniform","Normal Epithelial",37,500,0.074
+"CID4530N__uniform_6","CID4530N","uniform","Plasmablasts",10,500,0.02
+"CID4530N__uniform_6","CID4530N","uniform","PVL",61,500,0.122
+"CID4530N__uniform_6","CID4530N","uniform","T-cells",27,500,0.054
+"CID4530N__uniform_7","CID4530N","uniform","B-cells",0,500,0
+"CID4530N__uniform_7","CID4530N","uniform","CAFs",40,500,0.08
+"CID4530N__uniform_7","CID4530N","uniform","Cancer Epithelial",201,500,0.402
+"CID4530N__uniform_7","CID4530N","uniform","Endothelial",113,500,0.226
+"CID4530N__uniform_7","CID4530N","uniform","Myeloid",11,500,0.022
+"CID4530N__uniform_7","CID4530N","uniform","Normal Epithelial",42,500,0.084
+"CID4530N__uniform_7","CID4530N","uniform","Plasmablasts",6,500,0.012
+"CID4530N__uniform_7","CID4530N","uniform","PVL",50,500,0.1
+"CID4530N__uniform_7","CID4530N","uniform","T-cells",37,500,0.074
+"CID4530N__uniform_8","CID4530N","uniform","B-cells",0,500,0
+"CID4530N__uniform_8","CID4530N","uniform","CAFs",42,500,0.084
+"CID4530N__uniform_8","CID4530N","uniform","Cancer Epithelial",195,500,0.39
+"CID4530N__uniform_8","CID4530N","uniform","Endothelial",107,500,0.214
+"CID4530N__uniform_8","CID4530N","uniform","Myeloid",9,500,0.018
+"CID4530N__uniform_8","CID4530N","uniform","Normal Epithelial",52,500,0.104
+"CID4530N__uniform_8","CID4530N","uniform","Plasmablasts",5,500,0.01
+"CID4530N__uniform_8","CID4530N","uniform","PVL",53,500,0.106
+"CID4530N__uniform_8","CID4530N","uniform","T-cells",37,500,0.074
+"CID4530N__uniform_9","CID4530N","uniform","B-cells",0,500,0
+"CID4530N__uniform_9","CID4530N","uniform","CAFs",49,500,0.098
+"CID4530N__uniform_9","CID4530N","uniform","Cancer Epithelial",181,500,0.362
+"CID4530N__uniform_9","CID4530N","uniform","Endothelial",109,500,0.218
+"CID4530N__uniform_9","CID4530N","uniform","Myeloid",11,500,0.022
+"CID4530N__uniform_9","CID4530N","uniform","Normal Epithelial",48,500,0.096
+"CID4530N__uniform_9","CID4530N","uniform","Plasmablasts",12,500,0.024
+"CID4530N__uniform_9","CID4530N","uniform","PVL",54,500,0.108
+"CID4530N__uniform_9","CID4530N","uniform","T-cells",36,500,0.072
+"CID4530N__uniform_10","CID4530N","uniform","B-cells",0,500,0
+"CID4530N__uniform_10","CID4530N","uniform","CAFs",36,500,0.072
+"CID4530N__uniform_10","CID4530N","uniform","Cancer Epithelial",176,500,0.352
+"CID4530N__uniform_10","CID4530N","uniform","Endothelial",136,500,0.272
+"CID4530N__uniform_10","CID4530N","uniform","Myeloid",8,500,0.016
+"CID4530N__uniform_10","CID4530N","uniform","Normal Epithelial",41,500,0.082
+"CID4530N__uniform_10","CID4530N","uniform","Plasmablasts",9,500,0.018
+"CID4530N__uniform_10","CID4530N","uniform","PVL",59,500,0.118
+"CID4530N__uniform_10","CID4530N","uniform","T-cells",35,500,0.07
+"CID4530N__balanced_1","CID4530N","balanced","B-cells",0,500,0
+"CID4530N__balanced_1","CID4530N","balanced","CAFs",74,500,0.148
+"CID4530N__balanced_1","CID4530N","balanced","Cancer Epithelial",70,500,0.14
+"CID4530N__balanced_1","CID4530N","balanced","Endothelial",64,500,0.128
+"CID4530N__balanced_1","CID4530N","balanced","Myeloid",56,500,0.112
+"CID4530N__balanced_1","CID4530N","balanced","Normal Epithelial",67,500,0.134
+"CID4530N__balanced_1","CID4530N","balanced","Plasmablasts",32,500,0.064
+"CID4530N__balanced_1","CID4530N","balanced","PVL",84,500,0.168
+"CID4530N__balanced_1","CID4530N","balanced","T-cells",53,500,0.106
+"CID4530N__balanced_2","CID4530N","balanced","B-cells",0,500,0
+"CID4530N__balanced_2","CID4530N","balanced","CAFs",65,500,0.13
+"CID4530N__balanced_2","CID4530N","balanced","Cancer Epithelial",74,500,0.148
+"CID4530N__balanced_2","CID4530N","balanced","Endothelial",77,500,0.154
+"CID4530N__balanced_2","CID4530N","balanced","Myeloid",53,500,0.106
+"CID4530N__balanced_2","CID4530N","balanced","Normal Epithelial",65,500,0.13
+"CID4530N__balanced_2","CID4530N","balanced","Plasmablasts",35,500,0.07
+"CID4530N__balanced_2","CID4530N","balanced","PVL",63,500,0.126
+"CID4530N__balanced_2","CID4530N","balanced","T-cells",68,500,0.136
+"CID4530N__balanced_3","CID4530N","balanced","B-cells",0,500,0
+"CID4530N__balanced_3","CID4530N","balanced","CAFs",72,500,0.144
+"CID4530N__balanced_3","CID4530N","balanced","Cancer Epithelial",69,500,0.138
+"CID4530N__balanced_3","CID4530N","balanced","Endothelial",66,500,0.132
+"CID4530N__balanced_3","CID4530N","balanced","Myeloid",56,500,0.112
+"CID4530N__balanced_3","CID4530N","balanced","Normal Epithelial",72,500,0.144
+"CID4530N__balanced_3","CID4530N","balanced","Plasmablasts",37,500,0.074
+"CID4530N__balanced_3","CID4530N","balanced","PVL",70,500,0.14
+"CID4530N__balanced_3","CID4530N","balanced","T-cells",58,500,0.116
+"CID4530N__balanced_4","CID4530N","balanced","B-cells",0,500,0
+"CID4530N__balanced_4","CID4530N","balanced","CAFs",67,500,0.134
+"CID4530N__balanced_4","CID4530N","balanced","Cancer Epithelial",79,500,0.158
+"CID4530N__balanced_4","CID4530N","balanced","Endothelial",60,500,0.12
+"CID4530N__balanced_4","CID4530N","balanced","Myeloid",53,500,0.106
+"CID4530N__balanced_4","CID4530N","balanced","Normal Epithelial",74,500,0.148
+"CID4530N__balanced_4","CID4530N","balanced","Plasmablasts",42,500,0.084
+"CID4530N__balanced_4","CID4530N","balanced","PVL",58,500,0.116
+"CID4530N__balanced_4","CID4530N","balanced","T-cells",67,500,0.134
+"CID4530N__balanced_5","CID4530N","balanced","B-cells",0,500,0
+"CID4530N__balanced_5","CID4530N","balanced","CAFs",64,500,0.128
+"CID4530N__balanced_5","CID4530N","balanced","Cancer Epithelial",68,500,0.136
+"CID4530N__balanced_5","CID4530N","balanced","Endothelial",81,500,0.162
+"CID4530N__balanced_5","CID4530N","balanced","Myeloid",48,500,0.096
+"CID4530N__balanced_5","CID4530N","balanced","Normal Epithelial",78,500,0.156
+"CID4530N__balanced_5","CID4530N","balanced","Plasmablasts",37,500,0.074
+"CID4530N__balanced_5","CID4530N","balanced","PVL",65,500,0.13
+"CID4530N__balanced_5","CID4530N","balanced","T-cells",59,500,0.118
+"CID4530N__balanced_6","CID4530N","balanced","B-cells",0,500,0
+"CID4530N__balanced_6","CID4530N","balanced","CAFs",63,500,0.126
+"CID4530N__balanced_6","CID4530N","balanced","Cancer Epithelial",64,500,0.128
+"CID4530N__balanced_6","CID4530N","balanced","Endothelial",55,500,0.11
+"CID4530N__balanced_6","CID4530N","balanced","Myeloid",56,500,0.112
+"CID4530N__balanced_6","CID4530N","balanced","Normal Epithelial",79,500,0.158
+"CID4530N__balanced_6","CID4530N","balanced","Plasmablasts",39,500,0.078
+"CID4530N__balanced_6","CID4530N","balanced","PVL",69,500,0.138
+"CID4530N__balanced_6","CID4530N","balanced","T-cells",75,500,0.15
+"CID4530N__balanced_7","CID4530N","balanced","B-cells",0,500,0
+"CID4530N__balanced_7","CID4530N","balanced","CAFs",71,500,0.142
+"CID4530N__balanced_7","CID4530N","balanced","Cancer Epithelial",57,500,0.114
+"CID4530N__balanced_7","CID4530N","balanced","Endothelial",69,500,0.138
+"CID4530N__balanced_7","CID4530N","balanced","Myeloid",61,500,0.122
+"CID4530N__balanced_7","CID4530N","balanced","Normal Epithelial",64,500,0.128
+"CID4530N__balanced_7","CID4530N","balanced","Plasmablasts",41,500,0.082
+"CID4530N__balanced_7","CID4530N","balanced","PVL",74,500,0.148
+"CID4530N__balanced_7","CID4530N","balanced","T-cells",63,500,0.126
+"CID4530N__balanced_8","CID4530N","balanced","B-cells",0,500,0
+"CID4530N__balanced_8","CID4530N","balanced","CAFs",62,500,0.124
+"CID4530N__balanced_8","CID4530N","balanced","Cancer Epithelial",92,500,0.184
+"CID4530N__balanced_8","CID4530N","balanced","Endothelial",62,500,0.124
+"CID4530N__balanced_8","CID4530N","balanced","Myeloid",46,500,0.092
+"CID4530N__balanced_8","CID4530N","balanced","Normal Epithelial",67,500,0.134
+"CID4530N__balanced_8","CID4530N","balanced","Plasmablasts",48,500,0.096
+"CID4530N__balanced_8","CID4530N","balanced","PVL",58,500,0.116
+"CID4530N__balanced_8","CID4530N","balanced","T-cells",65,500,0.13
+"CID4530N__balanced_9","CID4530N","balanced","B-cells",0,500,0
+"CID4530N__balanced_9","CID4530N","balanced","CAFs",62,500,0.124
+"CID4530N__balanced_9","CID4530N","balanced","Cancer Epithelial",75,500,0.15
+"CID4530N__balanced_9","CID4530N","balanced","Endothelial",70,500,0.14
+"CID4530N__balanced_9","CID4530N","balanced","Myeloid",56,500,0.112
+"CID4530N__balanced_9","CID4530N","balanced","Normal Epithelial",68,500,0.136
+"CID4530N__balanced_9","CID4530N","balanced","Plasmablasts",36,500,0.072
+"CID4530N__balanced_9","CID4530N","balanced","PVL",78,500,0.156
+"CID4530N__balanced_9","CID4530N","balanced","T-cells",55,500,0.11
+"CID4530N__balanced_10","CID4530N","balanced","B-cells",0,500,0
+"CID4530N__balanced_10","CID4530N","balanced","CAFs",57,500,0.114
+"CID4530N__balanced_10","CID4530N","balanced","Cancer Epithelial",74,500,0.148
+"CID4530N__balanced_10","CID4530N","balanced","Endothelial",71,500,0.142
+"CID4530N__balanced_10","CID4530N","balanced","Myeloid",52,500,0.104
+"CID4530N__balanced_10","CID4530N","balanced","Normal Epithelial",73,500,0.146
+"CID4530N__balanced_10","CID4530N","balanced","Plasmablasts",44,500,0.088
+"CID4530N__balanced_10","CID4530N","balanced","PVL",63,500,0.126
+"CID4530N__balanced_10","CID4530N","balanced","T-cells",66,500,0.132
+"CID4530N__variable_1","CID4530N","variable","B-cells",0,500,0
+"CID4530N__variable_1","CID4530N","variable","CAFs",20,500,0.04
+"CID4530N__variable_1","CID4530N","variable","Cancer Epithelial",268,500,0.536
+"CID4530N__variable_1","CID4530N","variable","Endothelial",69,500,0.138
+"CID4530N__variable_1","CID4530N","variable","Myeloid",2,500,0.004
+"CID4530N__variable_1","CID4530N","variable","Normal Epithelial",8,500,0.016
+"CID4530N__variable_1","CID4530N","variable","Plasmablasts",51,500,0.102
+"CID4530N__variable_1","CID4530N","variable","PVL",10,500,0.02
+"CID4530N__variable_1","CID4530N","variable","T-cells",72,500,0.144
+"CID4530N__variable_2","CID4530N","variable","B-cells",0,500,0
+"CID4530N__variable_2","CID4530N","variable","CAFs",172,500,0.344
+"CID4530N__variable_2","CID4530N","variable","Cancer Epithelial",36,500,0.072
+"CID4530N__variable_2","CID4530N","variable","Endothelial",15,500,0.03
+"CID4530N__variable_2","CID4530N","variable","Myeloid",64,500,0.128
+"CID4530N__variable_2","CID4530N","variable","Normal Epithelial",26,500,0.052
+"CID4530N__variable_2","CID4530N","variable","Plasmablasts",28,500,0.056
+"CID4530N__variable_2","CID4530N","variable","PVL",17,500,0.034
+"CID4530N__variable_2","CID4530N","variable","T-cells",142,500,0.284
+"CID4530N__variable_3","CID4530N","variable","B-cells",0,500,0
+"CID4530N__variable_3","CID4530N","variable","CAFs",14,500,0.028
+"CID4530N__variable_3","CID4530N","variable","Cancer Epithelial",193,500,0.386
+"CID4530N__variable_3","CID4530N","variable","Endothelial",12,500,0.024
+"CID4530N__variable_3","CID4530N","variable","Myeloid",92,500,0.184
+"CID4530N__variable_3","CID4530N","variable","Normal Epithelial",17,500,0.034
+"CID4530N__variable_3","CID4530N","variable","Plasmablasts",11,500,0.022
+"CID4530N__variable_3","CID4530N","variable","PVL",141,500,0.282
+"CID4530N__variable_3","CID4530N","variable","T-cells",20,500,0.04
+"CID4530N__variable_4","CID4530N","variable","B-cells",0,500,0
+"CID4530N__variable_4","CID4530N","variable","CAFs",36,500,0.072
+"CID4530N__variable_4","CID4530N","variable","Cancer Epithelial",86,500,0.172
+"CID4530N__variable_4","CID4530N","variable","Endothelial",97,500,0.194
+"CID4530N__variable_4","CID4530N","variable","Myeloid",53,500,0.106
+"CID4530N__variable_4","CID4530N","variable","Normal Epithelial",138,500,0.276
+"CID4530N__variable_4","CID4530N","variable","Plasmablasts",31,500,0.062
+"CID4530N__variable_4","CID4530N","variable","PVL",31,500,0.062
+"CID4530N__variable_4","CID4530N","variable","T-cells",28,500,0.056
+"CID4530N__variable_5","CID4530N","variable","B-cells",0,500,0
+"CID4530N__variable_5","CID4530N","variable","CAFs",41,500,0.082
+"CID4530N__variable_5","CID4530N","variable","Cancer Epithelial",77,500,0.154
+"CID4530N__variable_5","CID4530N","variable","Endothelial",75,500,0.15
+"CID4530N__variable_5","CID4530N","variable","Myeloid",82,500,0.164
+"CID4530N__variable_5","CID4530N","variable","Normal Epithelial",82,500,0.164
+"CID4530N__variable_5","CID4530N","variable","Plasmablasts",53,500,0.106
+"CID4530N__variable_5","CID4530N","variable","PVL",1,500,0.002
+"CID4530N__variable_5","CID4530N","variable","T-cells",89,500,0.178
+"CID4530N__variable_6","CID4530N","variable","B-cells",0,500,0
+"CID4530N__variable_6","CID4530N","variable","CAFs",123,500,0.246
+"CID4530N__variable_6","CID4530N","variable","Cancer Epithelial",27,500,0.054
+"CID4530N__variable_6","CID4530N","variable","Endothelial",2,500,0.004
+"CID4530N__variable_6","CID4530N","variable","Myeloid",66,500,0.132
+"CID4530N__variable_6","CID4530N","variable","Normal Epithelial",131,500,0.262
+"CID4530N__variable_6","CID4530N","variable","Plasmablasts",55,500,0.11
+"CID4530N__variable_6","CID4530N","variable","PVL",51,500,0.102
+"CID4530N__variable_6","CID4530N","variable","T-cells",45,500,0.09
+"CID4530N__variable_7","CID4530N","variable","B-cells",0,500,0
+"CID4530N__variable_7","CID4530N","variable","CAFs",57,500,0.114
+"CID4530N__variable_7","CID4530N","variable","Cancer Epithelial",12,500,0.024
+"CID4530N__variable_7","CID4530N","variable","Endothelial",18,500,0.036
+"CID4530N__variable_7","CID4530N","variable","Myeloid",88,500,0.176
+"CID4530N__variable_7","CID4530N","variable","Normal Epithelial",73,500,0.146
+"CID4530N__variable_7","CID4530N","variable","Plasmablasts",41,500,0.082
+"CID4530N__variable_7","CID4530N","variable","PVL",187,500,0.374
+"CID4530N__variable_7","CID4530N","variable","T-cells",24,500,0.048
+"CID4530N__variable_8","CID4530N","variable","B-cells",0,500,0
+"CID4530N__variable_8","CID4530N","variable","CAFs",3,500,0.006
+"CID4530N__variable_8","CID4530N","variable","Cancer Epithelial",292,500,0.584
+"CID4530N__variable_8","CID4530N","variable","Endothelial",42,500,0.084
+"CID4530N__variable_8","CID4530N","variable","Myeloid",10,500,0.02
+"CID4530N__variable_8","CID4530N","variable","Normal Epithelial",80,500,0.16
+"CID4530N__variable_8","CID4530N","variable","Plasmablasts",11,500,0.022
+"CID4530N__variable_8","CID4530N","variable","PVL",57,500,0.114
+"CID4530N__variable_8","CID4530N","variable","T-cells",5,500,0.01
+"CID4530N__variable_9","CID4530N","variable","B-cells",0,500,0
+"CID4530N__variable_9","CID4530N","variable","CAFs",43,500,0.086
+"CID4530N__variable_9","CID4530N","variable","Cancer Epithelial",157,500,0.314
+"CID4530N__variable_9","CID4530N","variable","Endothelial",133,500,0.266
+"CID4530N__variable_9","CID4530N","variable","Myeloid",22,500,0.044
+"CID4530N__variable_9","CID4530N","variable","Normal Epithelial",52,500,0.104
+"CID4530N__variable_9","CID4530N","variable","Plasmablasts",29,500,0.058
+"CID4530N__variable_9","CID4530N","variable","PVL",28,500,0.056
+"CID4530N__variable_9","CID4530N","variable","T-cells",36,500,0.072
+"CID4530N__variable_10","CID4530N","variable","B-cells",0,500,0
+"CID4530N__variable_10","CID4530N","variable","CAFs",96,500,0.192
+"CID4530N__variable_10","CID4530N","variable","Cancer Epithelial",57,500,0.114
+"CID4530N__variable_10","CID4530N","variable","Endothelial",40,500,0.08
+"CID4530N__variable_10","CID4530N","variable","Myeloid",75,500,0.15
+"CID4530N__variable_10","CID4530N","variable","Normal Epithelial",175,500,0.35
+"CID4530N__variable_10","CID4530N","variable","Plasmablasts",11,500,0.022
+"CID4530N__variable_10","CID4530N","variable","PVL",17,500,0.034
+"CID4530N__variable_10","CID4530N","variable","T-cells",29,500,0.058

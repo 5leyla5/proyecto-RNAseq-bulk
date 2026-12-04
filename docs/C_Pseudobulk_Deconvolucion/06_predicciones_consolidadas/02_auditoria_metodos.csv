@@ -1,0 +1,4 @@
+"config_id","n_donors","n_mixtures","n_celltypes","n_predictions","missing_predictions","min_proportion_sum","max_proportion_sum","truth_alignment_OK","predictions_unchanged"
+"BASE",8,248,9,2232,0,1,1,TRUE,TRUE
+"U50_S4_N50",8,248,9,2232,0,1,1,TRUE,TRUE
+"MuSiC",8,248,9,2232,0,1,1,TRUE,TRUE

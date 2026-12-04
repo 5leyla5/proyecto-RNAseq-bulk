@@ -1,0 +1,13 @@
+"config_id","scenario","Freq"
+"BASE","balanced",720
+"MuSiC","balanced",720
+"U50_S4_N50","balanced",720
+"BASE","natural",72
+"MuSiC","natural",72
+"U50_S4_N50","natural",72
+"BASE","uniform",720
+"MuSiC","uniform",720
+"U50_S4_N50","uniform",720
+"BASE","variable",720
+"MuSiC","variable",720
+"U50_S4_N50","variable",720

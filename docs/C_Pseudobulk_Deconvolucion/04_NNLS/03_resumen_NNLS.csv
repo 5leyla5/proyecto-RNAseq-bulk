@@ -1,0 +1,2 @@
+"method","config_id","n_reference_genes","n_celltypes","n_mixtures","n_predictions","n_successful","reference_rank","test_truth_used","reference_modified","nnls_version"
+"NNLS","U50_S4_N50",450,9,248,2232,248,9,FALSE,FALSE,"1.6"

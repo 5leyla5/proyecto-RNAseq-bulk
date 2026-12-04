@@ -1,0 +1,37 @@
+"celltype_major","scenario","n_mezclas_tipo_ausente"
+"B-cells","balanced",10
+"CAFs","balanced",0
+"Cancer Epithelial","balanced",20
+"Endothelial","balanced",0
+"Myeloid","balanced",0
+"Normal Epithelial","balanced",30
+"Plasmablasts","balanced",20
+"PVL","balanced",0
+"T-cells","balanced",0
+"B-cells","natural",1
+"CAFs","natural",0
+"Cancer Epithelial","natural",2
+"Endothelial","natural",0
+"Myeloid","natural",0
+"Normal Epithelial","natural",3
+"Plasmablasts","natural",2
+"PVL","natural",0
+"T-cells","natural",0
+"B-cells","uniform",10
+"CAFs","uniform",0
+"Cancer Epithelial","uniform",20
+"Endothelial","uniform",0
+"Myeloid","uniform",0
+"Normal Epithelial","uniform",31
+"Plasmablasts","uniform",20
+"PVL","uniform",2
+"T-cells","uniform",0
+"B-cells","variable",10
+"CAFs","variable",0
+"Cancer Epithelial","variable",20
+"Endothelial","variable",1
+"Myeloid","variable",1
+"Normal Epithelial","variable",30
+"Plasmablasts","variable",20
+"PVL","variable",0
+"T-cells","variable",0

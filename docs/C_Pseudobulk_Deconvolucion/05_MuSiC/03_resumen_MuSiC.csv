@@ -1,0 +1,2 @@
+"method","version","commit","n_train_donors","n_train_cells","n_genes_input","n_test_donors","n_mixtures","n_predictions","test_truth_used","reference_modified"
+"MuSiC","1.0.0","f21fe67f5670d5e9fca0ad7550abaae3423eb59c",18,56093,29733,8,248,2232,FALSE,FALSE

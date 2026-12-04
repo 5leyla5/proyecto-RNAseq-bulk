@@ -1,0 +1,73 @@
+"Patient","celltype_major","Freq"
+"CID3586","B-cells",321
+"CID3921","B-cells",162
+"CID4290A","B-cells",117
+"CID4398","B-cells",36
+"CID4495","B-cells",773
+"CID44971","B-cells",369
+"CID4515","B-cells",494
+"CID4530N","B-cells",0
+"CID3586","CAFs",185
+"CID3921","CAFs",106
+"CID4290A","CAFs",280
+"CID4398","CAFs",178
+"CID4495","CAFs",232
+"CID44971","CAFs",582
+"CID4515","CAFs",187
+"CID4530N","CAFs",368
+"CID3586","Cancer Epithelial",0
+"CID3921","Cancer Epithelial",441
+"CID4290A","Cancer Epithelial",4053
+"CID4398","Cancer Epithelial",0
+"CID4495","Cancer Epithelial",1184
+"CID44971","Cancer Epithelial",894
+"CID4515","Cancer Epithelial",2169
+"CID4530N","Cancer Epithelial",1715
+"CID3586","Endothelial",157
+"CID3921","Endothelial",210
+"CID4290A","Endothelial",298
+"CID4398","Endothelial",101
+"CID4495","Endothelial",184
+"CID44971","Endothelial",217
+"CID4515","Endothelial",122
+"CID4530N","Endothelial",1016
+"CID3586","Myeloid",200
+"CID3921","Myeloid",385
+"CID4290A","Myeloid",341
+"CID4398","Myeloid",225
+"CID4495","Myeloid",897
+"CID44971","Myeloid",684
+"CID4515","Myeloid",563
+"CID4530N","Myeloid",96
+"CID3586","Normal Epithelial",698
+"CID3921","Normal Epithelial",0
+"CID4290A","Normal Epithelial",18
+"CID4398","Normal Epithelial",0
+"CID4495","Normal Epithelial",0
+"CID44971","Normal Epithelial",735
+"CID4515","Normal Epithelial",36
+"CID4530N","Normal Epithelial",398
+"CID3586","Plasmablasts",0
+"CID3921","Plasmablasts",175
+"CID4290A","Plasmablasts",0
+"CID4398","Plasmablasts",91
+"CID4495","Plasmablasts",1020
+"CID44971","Plasmablasts",48
+"CID4515","Plasmablasts",36
+"CID4530N","Plasmablasts",55
+"CID3586","PVL",21
+"CID3921","PVL",72
+"CID4290A","PVL",140
+"CID4398","PVL",87
+"CID4495","PVL",191
+"CID44971","PVL",91
+"CID4515","PVL",123
+"CID4530N","PVL",469
+"CID3586","T-cells",4596
+"CID3921","T-cells",1473
+"CID4290A","T-cells",542
+"CID4398","T-cells",3733
+"CID4495","T-cells",3504
+"CID44971","T-cells",4366
+"CID4515","T-cells",419
+"CID4530N","T-cells",292

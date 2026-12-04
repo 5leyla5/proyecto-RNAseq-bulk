@@ -1,0 +1,5 @@
+"scenario","n_mezclas","n_donantes","total_celulas_sumadas","mediana_celulas","mediana_UMI","minimo_UMI","maximo_UMI"
+"natural",8,8,43971,5120,43382775.5,9649306,53842147
+"uniform",80,8,40000,500,3300665.5,1040956,6946890
+"balanced",80,8,40000,500,3754929.5,1425661,5324342
+"variable",80,8,40000,500,3405882,1132194,7445480

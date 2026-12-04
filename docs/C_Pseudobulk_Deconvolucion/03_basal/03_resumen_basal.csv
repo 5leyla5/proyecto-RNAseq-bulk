@@ -1,0 +1,2 @@
+"method","n_train_donors","n_test_donors","n_mixtures","n_celltypes","n_predictions","test_expression_used","test_truth_used","reference_modified"
+"BASE",18,8,248,9,2232,FALSE,FALSE,FALSE
