@@ -48,6 +48,7 @@ de las referencias.
 | B05f4 | Validacion interna completa MuSiC |
 | B05f5 | Comparacion de metodos |
 | B06 | Congelacion de referencias definitivas |
+| B06b | Exportacion y validacion de los 450 marcadores definitivos |
 
 ## 4. Cobertura de la referencia
 
@@ -187,16 +188,33 @@ Las matrices procesadas y objetos RDS permanecen
 fuera del repositorio mediante .gitignore.
 
 Los archivos de configuracion, sessionInfo,
-auditorias y manifiestos de integridad permiten
-reconstruir las referencias.
+auditorias y manifiestos de integridad documentan
+las referencias y su reconstruccion.
 
-## 11. Siguiente etapa
+B06 debe ejecutarse antes de B06b.
+B06b corrige la exportacion de la tabla de marcadores
+sin modificar las referencias congeladas.
 
-Objetivo C: construir mezclas pseudobulk utilizando
+La reconstruccion integral desde un clon limpio
+y la restauracion completa del entorno renv
+siguen pendientes de verificacion.
+
+## 11. Continuidad del proyecto
+
+Objetivo C: COMPLETADO.
+
+Se construyeron 248 mezclas pseudobulk utilizando
 exclusivamente los ocho donantes TEST reservados.
 
-Objetivo D: evaluar las proporciones estimadas
-frente a las conocidas sin reajustar la referencia.
+Se aplicaron las referencias congeladas sin reajustes
+y se consolidaron 6696 predicciones de los tres metodos.
+
+Consultar [Objetivo C](../C_Pseudobulk_Deconvolucion/README.md).
+
+Objetivo D: PENDIENTE.
+
+Evaluar las proporciones estimadas frente a las
+conocidas sin reajustar las referencias.
 
 ## 12. Referencias bibliograficas
 

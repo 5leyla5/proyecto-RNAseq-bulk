@@ -4,7 +4,7 @@
 
 **Entrega Parcial 1:** 19 de noviembre de 2026  
 **Corte de metadatos GDC:** 16 de noviembre de 2026  
-**Estado actualizado al 4 de diciembre de 2026:** A/01-A/08 completados. Resolucion final exploratoria 0.2, con 24 clusters. E/01-E/12 ejecutados para la cohorte TCGA-BRCA. **La particion definitiva por donantes, la referencia, el pseudobulk, NNLS/MuSiC y la validacion no se han ejecutado.**
+**Estado actualizado al 4 de diciembre de 2026:** Objetivos A, B y C completados y publicados. Referencia scRNA-seq de GSE176078 con 29.733 genes, 100.064 celulas y 26 donantes. Particion definitiva: 18 TRAIN y 8 TEST. Validacion interna LODO completada. Se construyeron 248 mezclas pseudobulk TEST y se consolidaron 6.696 predicciones de basal, NNLS y MuSiC. Objetivo D pendiente de evaluacion cuantitativa. E/01-E/12 completados para la preparacion y QC de TCGA-BRCA; armonizacion genica y deconvolucion bulk real pendientes.
 **Responsable:** Leyla Victoria Saavedra Quinteros · Estudiante del Magíster en Informática Médica, Universidad de Chile  
 **Repositorio:** https://github.com/5leyla5/proyecto-RNAseq-bulk
 
@@ -22,9 +22,9 @@
 
 1. Caracterizar y comprobar la factibilidad técnica de GSE176078 (scRNA-seq) y TCGA-BRCA (RNA-seq bulk).
 2. Construir una referencia celular con donantes de entrenamiento, sin utilizar información de los donantes reservados para seleccionar genes o ajustar el modelo.
-3. Generar pseudobulk con proporciones conocidas a partir de donantes reservados y comparar NNLS y MuSiC, si sus supuestos y dependencias resultan adecuados.
+3. Generar pseudobulk con proporciones conocidas a partir de donantes reservados y aplicar NNLS y MuSiC utilizando las referencias y configuraciones congeladas en B.
 4. Evaluar MAE, RMSE y errores por categoría celular frente al comparador basal.
-5. Tras la validación interna, aplicar el procedimiento de forma exploratoria a TCGA-BRCA y discutir sus limitaciones.
+5. Tras la evaluacion independiente TEST, aplicar el procedimiento de forma exploratoria a TCGA-BRCA y discutir sus limitaciones.
 
 ## 2. Fuentes, archivos originales y unidades de análisis
 
@@ -34,8 +34,8 @@
 - **Insumos descargados manualmente:** `data/raw/GSE176078/Allcells_raw_count_out.zip` y `data/raw/GSE176078/Whole_miniatlas_meta.csv`. Los nombres, tamaños y MD5 de los originales están registrados en [`docs/01_registro_datos.csv`](docs/01_registro_datos.csv).
 - El ZIP contiene archivos de la matriz 10X (`matrix.mtx.gz`, `features.tsv.gz`, `barcodes.tsv.gz`). `scripts/01_descargar_datos.R` **comprueba insumos existentes**, no descarga automáticamente desde GEO o Broad.
 - **Inventario inicial:** 26 donantes (11 ER+, 5 HER2+, 10 TNBC), **100.064 células**, **29.733 genes** y **9 categorías celulares principales**.
-- **Cobertura desigual por donante:** *Normal Epithelial* se observa en **13/26** donantes, *Plasmablasts* en **14/26** y *Cancer Epithelial* en **20/26**. Se calculó desde [`celulas_por_donante_y_tipo.csv`](docs/A_Analisis_SingleCell/04_filtrado_qc/celulas_por_donante_y_tipo.csv), contando donantes con `n_celulas_conservadas > 0`. Los ceros no prueban ausencia biológica; pueden reflejar captura y anotación. La futura partición B deberá revisar la cobertura del conjunto de entrenamiento.
-- **Unidad biológica de independencia:** el *donante*, no cada célula. Las células son observaciones anidadas dentro de sus donantes. La partición entrenamiento/prueba todavía no se ha ejecutado.
+- **Cobertura desigual por donante:** *Normal Epithelial* se observa en **13/26** donantes, *Plasmablasts* en **14/26** y *Cancer Epithelial* en **20/26**. Se calculó desde [`celulas_por_donante_y_tipo.csv`](docs/A_Analisis_SingleCell/04_filtrado_qc/celulas_por_donante_y_tipo.csv), contando donantes con `n_celulas_conservadas > 0`. Los ceros no prueban ausencia biológica; pueden reflejar captura y anotación. La particion B audito la cobertura y establecio 18 donantes TRAIN y 8 TEST.
+- **Unidad biológica de independencia:** el *donante*, no cada célula. Las células son observaciones anidadas dentro de sus donantes. La particion entrenamiento/prueba se completo en B02, sin solapamiento de donantes.
 - **Estado:** carga, comprobaciones iniciales y QC descriptivo realizados en objetivo A. No interpretar esto como validación final de normalización, anotaciones o modelo.
 
 ### 2.2 TCGA-BRCA / Genomic Data Commons — RNA-seq bulk
@@ -57,8 +57,8 @@
 | Categorías celulares conocidas | 9 principales | No observadas; **por estimar** |
 | Archivos de expresión | ZIP con conteos unicelulares | 1.111 STAR Counts catalogados |
 | Unidad principal para independencia | Donante | Paciente |
-| Datos utilizados hasta esta entrega | Referencia scRNA y QC inicial | Piloto de 50 muestras con QC; cohorte ampliada de 1.093 con MD5 validado |
-| Control inicial | Realizado (objetivo A) | 1.093/1.093 MD5 correctos; QC descriptivo E/05 solo en el piloto de 50 |
+| Datos utilizados hasta esta entrega | Referencia scRNA y QC inicial | Piloto de 50 muestras y cohorte ampliada de 1.093 con MD5 y QC descriptivo completados |
+| Control inicial | Realizado (objetivo A) | 1.093/1.093 MD5 correctos; QC del piloto E/05 y cohorte ampliada E/09-E/12 |
 
 ### 3.1 Cohorte bulk y disponibilidad clínica
 
@@ -141,7 +141,7 @@ Figuras: [distribución de conteos](figures/E_Analisis_Bulk/05_expresion/01_cont
 - E/11: 55 muestras con al menos una alerta exploratoria (3 x IQR).
 - E/12: 29/679 OCT y 26/414 Unknown con alertas.
 - No se excluyeron muestras. Las alertas no equivalen a fallas confirmadas.
-- La deconvolucion, validacion por pseudobulk y armonizacion genica siguen pendientes.
+- La armonizacion genica y deconvolucion de TCGA-BRCA siguen pendientes. La construccion pseudobulk y deconvolucion TEST se completaron en C; su evaluacion cuantitativa corresponde a D.
 
 Evidencias: `docs/E_Analisis_Bulk/09_integridad_hpc/` a
 `docs/E_Analisis_Bulk/12_auditoria_preservacion/`.
@@ -219,7 +219,7 @@ Los objetos RDS y matrices BPCells no se publican en Git.
 
 La estabilidad se evaluo con tres semillas y grafo fijo.
 La pureza es relativa a las anotaciones originales.
-La validacion predictiva mediante pseudobulk sigue pendiente.
+La validacion interna mediante pseudobulk se completo en B. Las predicciones TEST se generaron en C. La evaluacion independiente de precision corresponde a D.
 
 
 ## 5. Entorno de trabajo y reproducibilidad
@@ -231,6 +231,12 @@ La validacion predictiva mediante pseudobulk sigue pendiente.
 | Seurat | **5.6.0** |
 | SeuratObject | **5.4.0** |
 | BPCells | **0.3.1** |
+| Matrix | **1.7.4** |
+| ggplot2 | **4.0.3** |
+| MuSiC | **1.0.0** |
+| nnls | **1.6** |
+| SingleCellExperiment | **1.32.0** |
+| SummarizedExperiment | **1.40.0** |
 | renv | **1.3.1** |
 | Transferencia TCGA-BRCA | **GDC Data Transfer Tool 2.3** (PowerShell) |
 | Versionado | Git y GitHub, rama `main` |
@@ -393,6 +399,8 @@ Las referencias B06 permanecen intactas.
 - [Scripts reproducibles C](scripts/C_Pseudobulk_Deconvolucion/)
 - [Fundamentacion bibliografica](docs/C_Pseudobulk_Deconvolucion/02_mezclas_pseudobulk/09_fundamentacion_bibliografica.md)
 - [Predicciones consolidadas](docs/C_Pseudobulk_Deconvolucion/06_predicciones_consolidadas/01_predicciones_TEST_consolidadas.csv)
+- [Figuras descriptivas C](figures/C_Pseudobulk_Deconvolucion/06b_figuras_conclusiones/)
+- [Conclusiones del objetivo C](docs/C_Pseudobulk_Deconvolucion/06b_figuras_conclusiones/03_conclusiones_objetivo_C.md)
 
 La evaluacion de precision predictiva corresponde
 al objetivo D.
@@ -413,7 +421,7 @@ al objetivo D.
 | **E posterior. Aplicación** | Armonizar genes, aplicar referencia validada a TCGA-BRCA | **Pendiente** |
 | **F. Discusión** | Sesgos, validez, alcance y limitaciones | **Pendiente** |
 
-**Diseno de validacion:** particion ejecutada de 18 donantes TRAIN y 8 TEST, estratificada por subtipo molecular con semilla 20261204. La seleccion predictiva de genes y la construccion de referencias utilizaron exclusivamente TRAIN. Se evaluaron internamente 558 mezclas pseudobulk mediante LODO, con 17 donantes de ajuste por fold. Los ocho donantes TEST permanecen reservados para los objetivos C y D. La unidad biologica independiente es el donante.
+**Diseno de validacion:** particion ejecutada de 18 donantes TRAIN y 8 TEST, estratificada por subtipo molecular con semilla 20261204. La seleccion predictiva de genes y la construccion de referencias utilizaron exclusivamente TRAIN. Se evaluaron internamente 558 mezclas pseudobulk mediante LODO, con 17 donantes de ajuste por fold. Los ocho donantes TEST se utilizaron exclusivamente en C para generar 248 mezclas y sus predicciones. Sus proporciones conocidas se utilizaran en D para evaluar los metodos sin reajustarlos. La unidad biologica independiente es el donante.
 
 **Precauciones:** TCGA-BRCA no aporta proporciones celulares verdaderas para validar las predicciones. La asociación de composición celular estimada con estadio AJCC será observacional y **exploratoria**, incluso si posteriormente se amplía la cohorte; los 20 pacientes estadio IV de la cohorte completa y la categoría de preservación `Unknown` limitan la interpretación. No confundir asociación con causalidad.
 
@@ -450,8 +458,8 @@ El informe se regenera a partir de **resultados tabulados ya versionados**, sin 
 - **QC:** las distribuciones E/05 no bastan para declarar todas las muestras de calidad equivalente. Investigar la muestra con 78,21 % de conteos `protein_coding` (mediana 97,33 %), posibles lotes y predefinir criterios de filtrado antes de excluir casos.
 - **Entrenamiento y validación:** verificar cobertura desigual de categorías por donante (13/26 Normal Epithelial; 14/26 Plasmablasts), mantener a los donantes de evaluación fuera de selección de genes y ajuste, y resumir errores por donante, no por célula o mezcla.
 - **Entorno:** probar `renv::restore()` desde un clon limpio antes de declarar reproducibilidad integral; revisar dependencias de BPCells y rutas locales.
-- **Análisis clínico:** el piloto no está diseñado para comparaciones por estadio; realizar QC de la cohorte ampliada de 1.093 archivos y comprobar cuántos pacientes tienen simultáneamente expresión elegible, calidad aceptable y estadio conocido.
-- **Referencias metodologicas:** NNLS y MuSiC implementados y evaluados internamente. La evaluacion independiente TEST y las asociaciones clinicas en TCGA-BRCA siguen pendientes.
+- **Análisis clínico:** el piloto no está diseñado para comparaciones por estadio; utilizar el QC ampliado ya completado en E/09-E/12 y comprobar cuantos pacientes tienen simultáneamente expresión elegible, calidad aceptable y estadio conocido.
+- **Referencias metodologicas:** NNLS y MuSiC implementados, evaluados internamente y aplicados a TEST. La evaluacion cuantitativa independiente (D) y las asociaciones clinicas en TCGA-BRCA (E) siguen pendientes.
 
 ## 10. Referencias y documentación
 
@@ -462,6 +470,9 @@ El informe se regenera a partir de **resultados tabulados ya versionados**, sin 
 5. Luecken MD & Theis FJ (2019). *Current best practices in single-cell RNA-seq analysis: a tutorial*. **Molecular Systems Biology**. https://doi.org/10.15252/msb.20188746
 6. [MuSiC: documentación/tutorial oficial para R](https://xuranw.github.io/MuSiC/articles/MuSiC.html).
 7. [NCI GDC — Guías oficiales](https://docs.gdc.cancer.gov/), especialmente [STAR Counts/mRNA pipeline](https://docs.gdc.cancer.gov/Data/Bioinformatics_Pipelines/Expression_mRNA_Pipeline/) y [GDC Data Transfer Tool](https://docs.gdc.cancer.gov/Data_Transfer_Tool/Users_Guide/Data_Download_and_Upload/).
+
+
+8. CATD (2024). *A reproducible pipeline for selecting cell-type deconvolution methods across tissues*. **Bioinformatics Advances**, 4(1), vbae048. https://doi.org/10.1093/bioadv/vbae048
 
 ---
 
