@@ -493,3 +493,29 @@ y las figuras en figures/<objetivo>/. Los datos grandes no se suben a GitHub.
 ### Reproducción en Kutral
 
 Consultar [REPRODUCCION_KUTRAL.md](docs/Entrega_1/REPRODUCCION_KUTRAL.md) para conocer el entorno, los trabajos Slurm y sus limitaciones.
+
+
+## Entrega Parcial 2 - Analisis preliminar
+
+Fecha: 4 de diciembre de 2026.
+
+Resultados disponibles:
+
+- Objetivo A: QC y analisis scRNA-seq completados.
+- Objetivo B: referencia celular y validacion LODO.
+- Objetivo C: 248 mezclas TEST y 6696 predicciones.
+- Objetivo E: QC de 1093 muestras TCGA-BRCA.
+
+La evaluacion cuantitativa independiente
+del objetivo D permanece pendiente.
+
+### Documentos de la entrega
+
+- [Informe HTML](docs/Entrega_2/Informe_Entrega_2.html)
+- [Fuente R Markdown](docs/Entrega_2/Informe_Entrega_2.Rmd)
+- [Instrucciones de reproduccion](docs/Entrega_2/LEEME_informe.md)
+- [Script de renderizado](scripts/00_render_informe_entrega2.R)
+- [Registro del entorno](docs/Entrega_2/sessionInfo.txt)
+
+El informe se genera a partir de resultados
+previamente ejecutados y versionados.

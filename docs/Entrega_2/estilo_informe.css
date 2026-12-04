@@ -1,0 +1,311 @@
+/* Entrega 1, 3 secciones imprimibles en A4 desde HTML, sin Word. */
+body { font-family: "Segoe UI", Arial, sans-serif; color: #1b2635; font-size: 10.5pt; line-height: 1.36; background: #f4f6f9; }
+.main-container { max-width: 820px !important; margin: 25px auto; }
+#header { background: #fff; padding: 18px 24px 8px; border-radius: 8px; margin-bottom: 12px; border-top: 5px solid #384c81; }
+#header h1 { font-size: 21pt; line-height: 1.17; font-weight: 700; margin: 0 0 6px; }
+#header .author, #header .date { font-size: 9pt; color: #586273; margin: 1px 0; }
+.report-page { padding: 18px 24px 13px; margin-bottom: 15px; background: #fff; border: 1px solid #dbe0e8; border-radius: 8px; }
+.report-kicker { color: #344c8a; letter-spacing: .07em; font-weight: 700; font-size: 8pt; margin-bottom: 8px; }
+.report-page h2 { font-size: 15pt; margin-top: 0.32em; padding-bottom: 5px; margin-bottom: 10px; border-bottom: 2px solid #c7d0df; }
+.report-page h3 { font-size: 11.5pt; color: #31476c; margin-top: 12px; margin-bottom: 6px; }
+.report-page p { margin: 6px 0 9px; }
+.data-table { width: 100%; border-collapse: collapse; font-size: 8.7pt; margin: 9px auto 12px; }
+.data-table th { background: #e9edf5; color: #20314f; font-weight: 700; }
+.data-table td, .data-table th { border: 1px solid #cad3de; padding: 4px 6px; vertical-align: top; }
+.data-table tr:nth-child(2n) { background: #f8fafc; }
+.figure { text-align: center; margin: 6px 0 0; }
+.figure img { max-height: 410px; max-width: 100%; width: auto; }
+p.caption { text-align: center; font-size: 8pt; color: #5d6c80; margin-top: 1px; }
+.refs { margin-top: 11px; font-size: 8pt; border-top: 1px solid #cfd7e0; padding-top: 6px; }
+a { color: #31599a; }
+@media print {
+  @page { size: A4 portrait; margin: 11mm 13mm 10mm; }
+  html, body { margin: 0; padding: 0; background: #fff; font-size: 9.8pt; line-height: 1.27; }
+  .main-container { max-width: none !important; margin: 0 !important; padding: 0 !important; }
+  #header { border: none; border-top: 3px solid #344b7c; border-radius: 0; padding: 0 0 5px !important; margin-bottom: 4px; }
+  #header h1 { font-size: 16pt; margin: 0 0 3px; }
+  #header .author, #header .date { font-size: 8pt; }
+  .report-page { border: none; padding: 0; margin: 0; border-radius: 0; break-after: page; page-break-after: always; }
+  .report-page:last-of-type { break-after: auto; page-break-after: auto; }
+  .report-page h2 { font-size: 13pt; margin: 4px 0 6px; }
+  .report-page h3 { font-size: 10.5pt; margin: 8px 0 4px; }
+  .report-page p { margin: 4px 0 7px; }
+  .data-table { font-size: 7.8pt; margin: 5px 0 6px; }
+  .data-table td, .data-table th { padding: 3px 5px; }
+  .figure img { max-height: 335px; }
+  .refs { font-size: 7.7pt; }
+  a { color: #1b2635; }
+  h2,h3,.figure,.refs,table { break-inside: avoid; page-break-inside: avoid; }
+}
+
+/* Ajustes Entrega 2 */
+
+.pipeline {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  margin: 10px 0;
+}
+
+.step {
+  border: 1px solid #cad3de;
+  border-radius: 5px;
+  padding: 8px;
+  text-align: center;
+  font-size: 9pt;
+}
+
+.step b {
+  display: block;
+  font-size: 15pt;
+}
+
+.step span, .step small {
+  display: block;
+}
+
+.step.done {
+  background: #eaf5f0;
+  border-color: #83ae9a;
+}
+
+.step.partial {
+  background: #fff6e3;
+  border-color: #d8b16b;
+}
+
+.step.pending {
+  background: #f0f2f6;
+}
+
+.mini-caption {
+  font-size: 8pt;
+  color: #586273;
+}
+
+@media print {
+  body {
+    font-size: 9.4pt;
+    line-height: 1.25;
+  }
+
+  .step {
+    padding: 5px;
+    font-size: 8pt;
+  }
+
+  .step b {
+    font-size: 12pt;
+  }
+
+  .report-page {
+    break-after: page;
+    page-break-after: always;
+  }
+
+  .report-page:last-of-type {
+    break-after: auto;
+    page-break-after: auto;
+  }
+
+  .refs {
+    font-size: 7.5pt;
+    line-height: 1.2;
+  }
+
+  .report-page p {
+    margin: 4px 0 6px;
+  }
+}
+
+
+/* =========================================
+   TABLAS ACADEMICAS - ENTREGA 2
+   ========================================= */
+
+.report-page table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: auto;
+    margin: 10px 0 14px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 9.5pt;
+    line-height: 1.3;
+    border: 1px solid #cbd5e1;
+}
+
+.report-page table thead th {
+    background-color: #344b70 !important;
+    color: #ffffff !important;
+    font-weight: 600;
+    padding: 8px 10px;
+    border: 1px solid #344b70;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.report-page table tbody td {
+    padding: 7px 10px;
+    border: 1px solid #cbd5e1;
+    vertical-align: middle;
+    color: #26374b;
+    overflow-wrap: break-word;
+}
+
+.report-page table tbody tr:nth-child(odd) {
+    background-color: #f0f4f9;
+}
+
+.report-page table tbody tr:nth-child(even) {
+    background-color: #ffffff;
+}
+
+.report-page table tbody td:first-child {
+    font-weight: 500;
+    text-align: left;
+}
+
+.report-page table tbody td:not(:first-child) {
+    text-align: center;
+}
+
+.report-page table th:first-child {
+    text-align: left;
+}
+
+/* Tablas de dos columnas */
+
+.report-page table:has(th:nth-child(2))
+                  :not(th:nth-child(3)) {
+    vertical-align: middle;
+}
+
+/* Tabla especifica del plan final */
+
+.tabla-plan table {
+    table-layout: fixed;
+}
+
+.tabla-plan table th:first-child,
+.tabla-plan table td:first-child {
+    width: 16%;
+    text-align: center;
+    font-weight: 700;
+}
+
+.tabla-plan table td:first-child {
+    font-size: 13pt;
+    color: #344b70;
+}
+
+.tabla-plan table th:nth-child(2),
+.tabla-plan table td:nth-child(2) {
+    width: 84%;
+    text-align: left;
+}
+
+/* Tabla especifica de fuentes */
+
+.tabla-fuentes table th:first-child,
+.tabla-fuentes table td:first-child {
+    width: 42%;
+}
+
+.tabla-fuentes table th:nth-child(2),
+.tabla-fuentes table th:nth-child(3) {
+    width: 29%;
+}
+
+/* Tabla especifica de QC */
+
+.tabla-qc table th:first-child,
+.tabla-qc table td:first-child {
+    width: 75%;
+}
+
+.tabla-qc table th:nth-child(2),
+.tabla-qc table td:nth-child(2) {
+    width: 25%;
+}
+
+/* Mantener formato en impresion A4 */
+
+@media print {
+
+    .report-page table {
+        font-size: 8.3pt;
+        margin: 6px 0 9px;
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .report-page table thead th {
+        padding: 5px 7px;
+    }
+
+    .report-page table tbody td {
+        padding: 4px 7px;
+    }
+
+    .report-page table,
+    .report-page table * {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .tabla-plan table td:first-child {
+        font-size: 11pt;
+    }
+}
+
+
+/* Texto justificado - Entrega 2 */
+
+.report-page p,
+.report-page li {
+    text-align: justify;
+    text-justify: inter-word;
+    hyphens: auto;
+}
+
+/* Mantener alineacion de titulos */
+
+.report-page h1,
+.report-page h2,
+.report-page h3,
+.report-page h4 {
+    text-align: left;
+}
+
+/* Mantener alineacion de figuras */
+
+.report-page p.caption,
+.report-page .figure p {
+    text-align: center;
+}
+
+/* Conservar alineacion de las tablas */
+
+.report-page table p,
+.report-page table li {
+    text-align: inherit;
+}
+
+/* Texto justificado tambien al imprimir */
+
+@media print {
+    .report-page p,
+    .report-page li {
+        text-align: justify;
+    }
+
+    .report-page p.caption,
+    .report-page .figure p {
+        text-align: center;
+    }
+
+    .report-page table p,
+    .report-page table li {
+        text-align: inherit;
+    }
+}

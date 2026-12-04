@@ -1,0 +1,454 @@
+---
+title: "Deconvolución celular de RNA-seq bulk en cáncer de mama"
+author: "Leyla Victoria Saavedra Quinteros · Magíster en Informática Médica, Universidad de Chile"
+date: "Entrega parcial 2 · 4 de diciembre de 2026"
+lang: es
+output: html_fragment
+---
+
+```{r configuracion, include=FALSE}
+knitr::opts_chunk$set(
+  echo = FALSE,
+  message = FALSE,
+  warning = FALSE,
+  error = FALSE
+)
+
+options(stringsAsFactors = FALSE, scipen = 999)
+
+stopifnot(file.exists("README.md"))
+
+a <- paste0(
+  "docs/A_Analisis_SingleCell/",
+  "08_comparacion_resoluciones/",
+  "windows_20261204_112143_2880/"
+)
+
+b <- "docs/B_Referencia_Celular/"
+c <- "docs/C_Pseudobulk_Deconvolucion/"
+
+archivos <- c(
+  A = paste0(a, "09_seleccion_final/07_configuracion_final_A.csv"),
+  QC = "docs/A_Analisis_SingleCell/04_filtrado_qc/resumen_conservacion.csv",
+  resoluciones = paste0(a, "08b_resumen.csv"),
+  particion = paste0(b, "02_particion/01_asignacion_26_donantes.csv"),
+  LODO = paste0(b, "06_referencias_definitivas/04_metricas_internas.csv"),
+  NNLS = paste0(b, "06_referencias_definitivas/02_matriz_NNLS.csv"),
+  escenarios = paste0(c, "02_mezclas_pseudobulk/03_resumen_escenarios.csv"),
+  auditoria = paste0(c, "06_predicciones_consolidadas/02_auditoria_metodos.csv"),
+  predicciones = paste0(c, "06_predicciones_consolidadas/01_predicciones_TEST_consolidadas.csv"),
+  descriptivo = paste0(c, "06b_figuras_conclusiones/02_resumen_descriptivo.csv"),
+  bulk = "docs/E_Analisis_Bulk/05_expresion/01_resumen_E05.csv",
+  cohorte = "docs/E_Analisis_Bulk/06_cohorte_completa/resumen_cohorte_completa.csv",
+  integridad = "docs/E_Analisis_Bulk/06_cohorte_completa/integridad_1093.csv"
+)
+
+if (!all(file.exists(archivos))) {
+  stop(
+    "Archivos faltantes: ",
+    paste(archivos[!file.exists(archivos)], collapse = "; ")
+  )
+}
+
+T <- lapply(
+  archivos,
+  function(p) read.csv(
+    p,
+    check.names = FALSE,
+    fileEncoding = "UTF-8-BOM"
+  )
+)
+
+A <- T$A
+Q <- T$QC
+P <- T$particion
+L <- T$LODO
+C <- T$escenarios
+AU <- T$auditoria
+D <- T$descriptivo
+PR <- T$predicciones
+
+fmt <- function(x, d = 0) {
+  formatC(
+    x,
+    digits = d,
+    format = "f",
+    big.mark = ".",
+    decimal.mark = ","
+  )
+}
+
+indicador <- function(tabla, nombre) {
+  z <- tabla$valor[tabla$indicador == nombre]
+  stopifnot(length(z) == 1L)
+  as.numeric(z)
+}
+
+train <- P[P$conjunto == "train", ]
+test <- P[P$conjunto == "test", ]
+
+stopifnot(
+  nrow(A) == 1L,
+  A$n_cells == 100064,
+  A$n_genes == 29733,
+  A$n_donors == 26,
+  A$n_clusters == 24,
+  A$resolution == 0.2,
+  all(Q$eliminados_adicionales == 0),
+  nrow(train) == 18L,
+  nrow(test) == 8L,
+  !anyDuplicated(P$Patient),
+  !any(train$Patient %in% test$Patient),
+  sum(train$n_cells) == 56093,
+  sum(test$n_cells) == 43971,
+  sum(P$n_cells) == A$n_cells,
+  nrow(T$NNLS) == 450L,
+  sum(C$n_mezclas) == 248,
+  nrow(AU) == 3L,
+  all(AU$n_predictions == 2232),
+  all(AU$missing_predictions == 0),
+  all(AU$truth_alignment_OK),
+  all(AU$predictions_unchanged),
+  nrow(PR) == 6696L,
+  setequal(PR$Patient, test$Patient),
+  nrow(T$integridad) == 1093L,
+  all(T$integridad$estado == "MD5_OK")
+)
+
+tabla <- function(x) {
+  knitr::kable(
+    x,
+    format = "html",
+    row.names = FALSE,
+    escape = TRUE,
+    table.attr = 'class="data-table"'
+  )
+}
+
+# Tabla de particion
+
+part <- table(
+  factor(P$subtype, levels = c("ER+", "HER2+", "TNBC")),
+  factor(P$conjunto, levels = c("train", "test"))
+)
+
+part <- data.frame(
+  Subtipo = rownames(part),
+  TRAIN = as.integer(part[, 1]),
+  TEST = as.integer(part[, 2])
+)
+
+part <- rbind(
+  part,
+  data.frame(
+    Subtipo = "Total",
+    TRAIN = sum(part$TRAIN),
+    TEST = sum(part$TEST)
+  )
+)
+
+# Metricas internas: no calcular errores TEST en este informe.
+
+metodos <- c("BASE", "U50_S4_N50", "MuSiC")
+nombres <- c("Basal", "NNLS", "MuSiC")
+
+lsim <- L[L$evaluation == "simulated", ]
+lnat <- L[L$evaluation == "natural", ]
+
+lsim <- lsim[match(metodos, lsim$config_id), ]
+lnat <- lnat[match(metodos, lnat$config_id), ]
+
+stopifnot(
+  !anyNA(lsim$MAE),
+  !anyNA(lnat$MAE)
+)
+
+tabla_lodo <- data.frame(
+  Metodo = nombres,
+  `MAE simulado` = fmt(lsim$MAE * 100, 2),
+  `RMSE simulado` = fmt(lsim$RMSE * 100, 2),
+  `MAE natural` = fmt(lnat$MAE * 100, 2),
+  `RMSE natural` = fmt(lnat$RMSE * 100, 2),
+  check.names = FALSE
+)
+
+mejora_basal <- 100 * (
+  lsim$MAE[1] - lsim$MAE[3]
+) / lsim$MAE[1]
+
+mejora_nnls <- 100 * (
+  lsim$MAE[2] - lsim$MAE[3]
+) / lsim$MAE[2]
+
+sim <- C[C$scenario != "natural", ]
+
+min_umi <- min(sim$minimo_UMI) / 1e6
+max_umi <- max(sim$maximo_UMI) / 1e6
+
+tabla_escenarios <- data.frame(
+  Escenario = c("Natural", "Uniforme", "Equilibrado", "Variable"),
+  Mezclas = C$n_mezclas[match(
+    c("natural", "uniform", "balanced", "variable"),
+    C$scenario
+  )],
+  `Celulas por mezcla` = c("Todas", "500", "500", "500"),
+  check.names = FALSE
+)
+
+# Indicadores TCGA respaldados en tablas publicadas.
+
+n_bulk <- nrow(T$integridad)
+n_genes_bulk <- indicador(
+  T$bulk,
+  "Genes anotados en matrices bulk"
+)
+
+n_comunes <- indicador(
+  T$bulk,
+  "Simbolos compartidos no ambiguos"
+)
+```
+
+::: {.report-page}
+
+<div class="report-kicker">BIOINFORMÁTICA II · PROYECTO 2 · ANÁLISIS PRELIMINAR</div>
+
+## 1. Planteamiento científico y metodología
+
+**Pregunta de investigación.** ¿Con qué precisión puede una referencia celular construida a partir de scRNA-seq estimar proporciones conocidas de tipos celulares en mezclas pseudobulk de donantes independientes, y es técnicamente factible aplicar ese procedimiento a tumores primarios de TCGA-BRCA?
+
+**Hipótesis.** Un método de deconvolución construido a partir de donantes de entrenamiento obtendrá menor error absoluto medio (MAE) en pseudobulk de donantes reservados que un comparador basal que prediga la composición promedio del entrenamiento.
+
+**Objetivo general.** Desarrollar y evaluar un procedimiento reproducible de estimación de composición celular en RNA-seq bulk de cáncer de mama utilizando scRNA-seq como referencia.
+
+### Fuentes de información
+
+::: {.tabla-fuentes}
+
+| Característica | GSE176078 | TCGA-BRCA |
+|---|---:|---:|
+| Tecnología | scRNA-seq | RNA-seq bulk |
+| Donantes/pacientes analizados | `r A$n_donors` | `r fmt(n_bulk)` |
+| Células individuales | `r fmt(A$n_cells)` | No observadas |
+| Genes originales | `r fmt(A$n_genes)` | `r fmt(n_genes_bulk)` |
+| Tipos celulares | `r A$n_celltypes` | Por estimar |
+| Unidad independiente | Donante | Paciente |
+
+:::
+
+### Flujo metodológico y estado actual
+
+<div class="pipeline">
+<div class="step done"><b>A</b><span>QC y análisis scRNA-seq</span><small>Completado</small></div>
+<div class="step done"><b>B</b><span>Referencia TRAIN y LODO</span><small>Completado</small></div>
+<div class="step done"><b>C</b><span>Pseudobulk TEST y predicciones</span><small>Completado</small></div>
+<div class="step pending"><b>D</b><span>Evaluación independiente</span><small>Pendiente</small></div>
+<div class="step partial"><b>E</b><span>Aplicación TCGA-BRCA</span><small>QC completado</small></div>
+<div class="step pending"><b>F</b><span>Discusión crítica</span><small>Pendiente</small></div>
+</div>
+
+### Separación de donantes
+
+La partición se realizó por donante, estratificada por subtipo molecular y con semilla 20261204, antes de seleccionar los genes predictivos. Se excluyó completamente a TEST de la construcción y selección de las referencias.
+
+```{r particion, results='asis'}
+tabla(part)
+```
+
+**TRAIN:** `r fmt(sum(train$n_cells))` células para construcción y validación interna.
+
+**TEST:** `r fmt(sum(test$n_cells))` células reservadas para la evaluación independiente.
+
+La unidad biológica independiente es el donante, no cada célula ni cada mezcla pseudobulk.
+
+:::
+
+::: {.report-page}
+
+## 2. Control de calidad y análisis scRNA-seq
+
+El atlas GSE176078, publicado por Wu et al. [1], contiene nueve categorías celulares principales. Se verificó la integridad de los conteos crudos y se evaluaron genes detectados, UMI y porcentaje mitocondrial.
+
+### Control de calidad y exclusiones
+
+```{r conservacion, results='asis'}
+tabla(Q)
+```
+
+Se conservaron todas las células y genes disponibles después de revisar las distribuciones y el procesamiento previo del atlas. No aplicar filtros adicionales no implica ausencia demostrada de dobletes, contaminación ambiental o efectos de lote.
+
+### Normalización y reducción de dimensionalidad
+
+Se realizó normalización, selección de `r fmt(A$n_hvg)` genes altamente variables (HVG), escalamiento, PCA, construcción del grafo de vecinos, clustering y UMAP.
+
+Se calcularon `r A$pcs_calculados` componentes principales y se utilizaron `r A$pcs_utilizados` para el análisis final.
+
+<div class="figure">
+<!-- FIGURA_UMAP -->
+<p class="caption">Figura 1. UMAP final del objetivo A, obtenido en Windows con resolución 0,2.</p>
+</div>
+
+### Selección de resolución
+
+```{r resoluciones, results='asis'}
+rr <- T$resoluciones
+tabla(data.frame(
+  Resolucion = rr$resolution,
+  Clusters = rr$n_clusters,
+  `Pureza ponderada (%)` = fmt(
+    rr$weighted_purity * 100, 3
+  ),
+  check.names = FALSE
+))
+```
+
+Se seleccionó la resolución `r fmt(A$resolution, 1)`, con **`r A$n_clusters` clústeres**, pureza ponderada de **`r fmt(A$weighted_purity * 100, 3)` %** y ARI medio entre semillas de **`r fmt(A$ARI_mean, 4)`**.
+
+La decisión consideró estabilidad y parsimonia. Los clústeres se utilizaron para caracterización exploratoria, no como nuevas clases predictivas. La referencia posterior conserva las anotaciones originales `celltype_major`.
+
+**Precaución:** la pureza frente a anotaciones originales no es una medida de precisión de deconvolución.
+
+:::
+
+::: {.report-page}
+
+## 3. Construcción de la referencia celular
+
+Las referencias se construyeron exclusivamente a partir de los 18 donantes TRAIN. Se identificaron 133 perfiles donante-tipo observados, de los cuales 103 contienen al menos 50 células. Los perfiles ausentes no fueron imputados artificialmente.
+
+### Métodos evaluados
+
+| Método | Implementación |
+|---|---|
+| Basal | Promedio de proporciones de los donantes TRAIN, con igual peso por donante. |
+| NNLS | Firma U50_S4_N50 de 450 genes, seleccionada mediante validación interna. |
+| MuSiC | Conteos crudos de 56.093 células TRAIN, con información del donante y tipo celular [2]. |
+
+Se construyeron 51 configuraciones candidatas NNLS. La selección de marcadores se realizó dentro de cada fold de entrenamiento, evitando utilizar el donante retenido para elegir genes.
+
+### Validación interna Leave-One-Donor-Out
+
+Se realizaron 18 folds, ajustando la referencia con 17 donantes y evaluando el restante. Se generaron 558 mezclas pseudobulk: 18 naturales y 540 simuladas.
+
+```{r lodo, results='asis'}
+tabla(tabla_lodo)
+```
+
+<div class="mini-caption">MAE y RMSE expresados en puntos porcentuales. Resultados exclusivamente de validación interna TRAIN.</div>
+
+<div class="figure">
+<!-- FIGURA_LODO -->
+<p class="caption">Figura 2. Comparación descriptiva del MAE y RMSE en mezclas simuladas de validación interna.</p>
+</div>
+
+### Resultados preliminares
+
+MuSiC obtuvo el menor MAE simulado (`r fmt(lsim$MAE[3] * 100, 2)` puntos porcentuales), con una reducción relativa de `r fmt(mejora_basal, 2)` % frente al basal y de `r fmt(mejora_nnls, 2)` % frente a NNLS.
+
+En contraste, NNLS no superó al comparador basal en MAE simulado. Se identificaron dificultades relacionadas con la separación de poblaciones epiteliales y la variabilidad entre donantes.
+
+MuSiC se congeló como método principal y NNLS como método alternativo. Ambas referencias quedaron definidas en B06 antes de aplicar los métodos a TEST.
+
+**Estos resultados no contrastan todavía la hipótesis en donantes independientes TEST.**
+
+:::
+
+::: {.report-page}
+
+## 4. Construcción de mezclas pseudobulk y deconvolución
+
+Se utilizaron exclusivamente conteos crudos de los ocho donantes TEST. Cada mezcla tiene una composición conocida, calculada a partir del número de células de cada tipo dividido por el número total de células.
+
+```{r escenarios, results='asis'}
+tabla(tabla_escenarios)
+```
+
+Los escenarios permiten conservar la composición original, muestrear uniformemente, aumentar la representación de poblaciones minoritarias y generar composiciones variables.
+
+El diseño se inspira en antecedentes publicados [2–4], pero las cuatro estrategias concretas, los pesos de muestreo y el número de repeticiones son decisiones experimentales propias.
+
+<div class="figure">
+<!-- FIGURA_COMPOSICION -->
+<p class="caption">Figura 3. Composición celular natural de los ocho donantes TEST.</p>
+</div>
+
+### Factibilidad técnica
+
+- Se construyeron **`r sum(C$n_mezclas)` mezclas** a partir de `r fmt(sum(test$n_cells))` células disponibles.
+- Las mezclas simuladas de 500 células presentan bibliotecas entre `r fmt(min_umi, 2)` y `r fmt(max_umi, 2)` millones de UMI.
+- La firma NNLS presentó una cobertura mediana de **`r fmt(indicador(D, "NNLS_mediana_cobertura_genes_pct"), 2)` %**, equivalente a 431 de 450 genes.
+- Se consolidaron **`r fmt(sum(AU$n_predictions))` predicciones**, sin registros faltantes.
+
+<div class="figure">
+<!-- FIGURA_COBERTURA -->
+<p class="caption">Figura 4. Cobertura de los marcadores NNLS en las mezclas TEST.</p>
+</div>
+
+NNLS y MuSiC procesaron todas las mezclas sin modificar las referencias congeladas. La cobertura génica y el éxito numérico demuestran aplicabilidad técnica, no precisión predictiva.
+
+Las mezclas de un mismo donante pueden compartir células y no constituyen réplicas biológicas independientes.
+
+:::
+
+::: {.report-page}
+
+## 5. RNA-seq bulk, conclusiones y plan final
+
+### Control de calidad TCGA-BRCA
+
+Se seleccionó un archivo tumoral primario por paciente, excluyendo FFPE y priorizando OCT sobre preservación desconocida. Se analizaron inicialmente 50 muestras piloto y posteriormente la cohorte ampliada de 1.093 pacientes.
+
+::: {.tabla-qc}
+
+| Control | Resultado |
+|---|---:|
+| Archivos con MD5 correcto | `r fmt(n_bulk)` / `r fmt(n_bulk)` |
+| Genes anotados por matriz | `r fmt(n_genes_bulk)` |
+| Símbolos compartidos no ambiguos, piloto | `r fmt(n_comunes)` |
+| Muestras con alertas exploratorias 3 × IQR | 55 |
+| Exclusiones adicionales por QC | 0 |
+
+:::
+
+Las alertas corresponden a observaciones exploratorias, no a fallas técnicas confirmadas. La coincidencia preliminar por símbolo génico no constituye todavía una armonización entre plataformas.
+
+### Conclusiones preliminares
+
+Los objetivos A, B y C fueron completados. La referencia scRNA-seq conserva nueve tipos celulares y permitió construir mezclas pseudobulk de donantes independientes, con proporciones conocidas.
+
+MuSiC presentó el menor MAE durante la validación interna. NNLS y MuSiC fueron aplicados exitosamente a TEST, sin registros faltantes. La comparación cuantitativa independiente aún no se ha realizado.
+
+Se completó la preparación y QC de TCGA-BRCA. La deconvolución sobre muestras bulk reales requiere armonización génica y evaluación de las referencias.
+
+### Plan de análisis final
+
+::: {.tabla-plan}
+
+| Objetivo | Trabajo pendiente |
+|---|---|
+| D | Comparar MAE, RMSE y sesgo por método, tipo celular, donante y escenario; evaluar poblaciones ausentes. |
+| E | Armonizar genes, aplicar deconvolución a bulk real y explorar asociaciones clínicas, considerando datos faltantes y confusores. |
+| F | Discutir representatividad, sesgos, diferencias de plataforma, generalización y reproducibilidad. |
+
+:::
+
+### Limitaciones y reproducibilidad
+
+La evaluación independiente contiene ocho donantes. Las mezclas están correlacionadas dentro de donante. Las anotaciones celulares y conteos UMI no equivalen a una verdad biológica absoluta. TCGA-BRCA no dispone de proporciones celulares verdaderas para comprobar las estimaciones.
+
+Se dispone de scripts R, tablas, figuras, registros de versiones y manifiestos de integridad publicados. La reconstrucción completa desde un clon limpio y la restauración integral de `renv` siguen pendientes de prueba.
+
+**Repositorio:** [proyecto-RNAseq-bulk](https://github.com/5leyla5/proyecto-RNAseq-bulk).
+
+<div class="refs">
+
+### Referencias
+
+1. Wu et al. A single-cell and spatially resolved atlas of human breast cancers. *Nature Genetics*, 2021. doi:10.1038/s41588-021-00911-1.
+2. Wang et al. Bulk tissue cell type deconvolution with multi-subject single-cell expression reference. *Nature Communications*, 2019. doi:10.1038/s41467-018-08023-x.
+3. Avila Cobos et al. Benchmarking of cell type deconvolution pipelines for transcriptomics data. *Nature Communications*, 2020. doi:10.1038/s41467-020-19015-1.
+4. Tran et al. Performance of tumour microenvironment deconvolution methods in breast cancer using single-cell simulated bulk mixtures. *Nature Communications*, 2023. doi:10.1038/s41467-023-41385-5.
+
+</div>
+
+:::
