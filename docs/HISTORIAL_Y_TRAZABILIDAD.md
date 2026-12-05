@@ -2,10 +2,10 @@
 
 **Diseño y factibilidad de un flujo reproducible para estimar composición celular de tumores de mama mediante RNA-seq bulk, usando una referencia scRNA-seq.**
 
-**Entrega Parcial 1:** 19 de noviembre de 2026  
-**Corte de metadatos GDC:** 16 de noviembre de 2026  
+**Entrega Parcial 1:** 19 de noviembre de 2026\
+**Corte de metadatos GDC:** 16 de noviembre de 2026\
 **Estado actualizado al 4 de diciembre de 2026:** Objetivos A, B y C completados y publicados. Referencia scRNA-seq de GSE176078 con 29.733 genes, 100.064 celulas y 26 donantes. Particion definitiva: 18 TRAIN y 8 TEST. Validacion interna LODO completada. Se construyeron 248 mezclas pseudobulk TEST y se consolidaron 6.696 predicciones de basal, NNLS y MuSiC. Objetivo D pendiente de evaluacion cuantitativa. E/01-E/12 completados para la preparacion y QC de TCGA-BRCA; armonizacion genica y deconvolucion bulk real pendientes.
-**Responsable:** Leyla Victoria Saavedra Quinteros · Estudiante del Magíster en Informática Médica, Universidad de Chile  
+**Responsable:** Leyla Victoria Saavedra Quinteros · Estudiante del Magíster en Informática Médica, Universidad de Chile\
 **Repositorio:** https://github.com/5leyla5/proyecto-RNAseq-bulk
 
 > **Alcance de la Entrega 1.** Se documentan selección y acceso a datos, definición de cohortes, unidades de análisis, tabla preliminar de muestras, entorno computacional y factibilidad de lectura de expresión. La separación de donantes para validación, la construcción de la referencia, el pseudobulk, MuSiC/NNLS y sus resultados corresponden a etapas posteriores.

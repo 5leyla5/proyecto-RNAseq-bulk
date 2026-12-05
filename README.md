@@ -2,8 +2,8 @@
 
 **Deconvolución celular de RNA-seq bulk en cáncer de mama mediante una referencia scRNA-seq.**
 
-**Responsable:** Leyla Victoria Saavedra Quinteros  
-**Programa:** Magíster en Informática Médica, Universidad de Chile  
+**Responsable:** Leyla Victoria Saavedra Quinteros\
+**Programa:** Magíster en Informática Médica, Universidad de Chile\
 **Actualización:** 4 de diciembre de 2026
 
 ## 1. Documentos principales
@@ -232,6 +232,19 @@ Desde la raíz del repositorio, con R y Pandoc disponibles:
 El informe se genera a partir de tablas y figuras versionadas, sin repetir la deconvolución.
 
 [Instrucciones del informe](docs/Entrega_2/LEEME_informe.md).
+
+### Reproduccion verificada del informe
+
+R07 demostro la regeneracion exacta del HTML desde un clon independiente, sin matrices originales ni objetos Seurat procesados.
+
+- Codigo de salida: 0.
+- Cuatro figuras incrustadas.
+- Identidad SHA256 confirmada.
+- R 4.5.3 y Pandoc 3.6.3.
+
+La prueba utiliza el entorno Windows previamente instalado. No equivale a restaurar todas las dependencias ni reconstruir el pipeline cientifico desde datos crudos.
+
+[Evidencia de reproduccion R07](docs/00_Reproducibilidad/07_prueba_clon/).
 
 ## 8. Plan de análisis final
 

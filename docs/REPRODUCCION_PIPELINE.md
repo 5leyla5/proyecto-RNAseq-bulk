@@ -1,7 +1,7 @@
 # Reproducción del pipeline RNA-seq bulk
 
-**Proyecto:** Bioinformática II, Magíster en Informática Médica.  
-**Fecha de actualización:** 4 de diciembre de 2026.  
+**Proyecto:** Bioinformática II, Magíster en Informática Médica.\
+**Fecha de actualización:** 4 de diciembre de 2026.\
 **Etapa:** Entrega Parcial 2.
 
 ## 1. Alcance
