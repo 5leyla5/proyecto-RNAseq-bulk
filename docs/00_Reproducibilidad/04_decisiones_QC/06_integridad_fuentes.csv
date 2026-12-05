@@ -1,0 +1,8 @@
+"fuente","archivo","md5"
+"cohorte","docs/E_Analisis_Bulk/06_cohorte_completa/cohorte_1093_seleccionada.csv","7b38cf6ecad5fe21959d684ad6821d72"
+"integridad","docs/E_Analisis_Bulk/06_cohorte_completa/integridad_1093.csv","56069d1e3dfc81b367cfb0e8ebadae6f"
+"qc","docs/E_Analisis_Bulk/10_qc_completo/01_resumen_QC_1093.csv","f1a9dbc5a41c8c2702bc94e065cd14d5"
+"umbrales","docs/E_Analisis_Bulk/11_auditoria_atipicos/01_umbrales_exploratorios.csv","c2551ddba632f56e1f8f781f239cb482"
+"alertas","docs/E_Analisis_Bulk/11_auditoria_atipicos/02_resumen_auditoria.csv","db0262b246ce6ff3165fbee5edd80fc4"
+"preservacion","docs/E_Analisis_Bulk/12_auditoria_preservacion/01_flags_por_preservacion.csv","7d6605eb4e3ac4b79d9ae7d2218dbdcd"
+"intersecciones","docs/E_Analisis_Bulk/12_auditoria_preservacion/03_intersecciones_flags.csv","0d6786aa92eef22c25c85743228fba31"

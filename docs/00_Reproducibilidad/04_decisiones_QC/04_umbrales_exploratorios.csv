@@ -1,0 +1,5 @@
+"metrica","escala","q1","mediana","q3","limite_inferior_exploratorio","limite_superior_exploratorio","n_bajo","n_alto","n_total_atipicos"
+"total_conteos_genicos","log10(x+1)",7.68167883091946,7.76321486741839,7.83591203690156,7.21897921297315,8.29861165484787,0,0,0
+"genes_con_conteos_positivos","original",31196,32569,33791,23411,41576,0,7,7
+"genes_con_10_o_mas_conteos","original",19833,20617,21446,14994,26285,0,5,5
+"porcentaje_conteos_protein_coding","original",96.5288665590072,97.3582237964443,97.8242211412196,92.64280281237,101.710284887857,53,0,53

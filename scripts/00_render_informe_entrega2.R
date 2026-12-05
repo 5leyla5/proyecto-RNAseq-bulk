@@ -192,12 +192,12 @@ imagenes <- c(
       "01_composicion_natural.png"
     )
   ),
-  FIGURA_COBERTURA = file.path(
+  FIGURA_QC_BULK = file.path(
     raiz,
     paste0(
-      "figures/C_Pseudobulk_Deconvolucion/",
-      "06b_figuras_conclusiones/",
-      "05_cobertura_marcadores_NNLS.png"
+      "figures/E_Analisis_Bulk/",
+      "11_auditoria_atipicos/",
+      "01_genes_vs_protein_coding.png"
     )
   )
 )
@@ -205,6 +205,61 @@ imagenes <- c(
 stopifnot(
   all(file.exists(imagenes)),
   all(file.exists(c(entrada, css)))
+)
+
+# Deteccion de Pandoc
+
+if (!rmarkdown::pandoc_available(version = "2.8")) {
+
+  candidatos <- c(
+    Sys.getenv("RSTUDIO_PANDOC"),
+    file.path(
+      Sys.getenv("ProgramFiles"),
+      "Positron/resources/app/quarto/bin/tools"
+    ),
+    file.path(
+      Sys.getenv("LOCALAPPDATA"),
+      "Programs/Positron/resources/app/quarto/bin/tools"
+    ),
+    file.path(
+      Sys.getenv("ProgramFiles"),
+      "Quarto/bin/tools"
+    )
+  )
+
+  candidatos <- unique(
+    candidatos[nzchar(candidatos)]
+  )
+
+  for (p in candidatos) {
+
+    ejecutable <- if (.Platform$OS.type == "windows") {
+      "pandoc.exe"
+    } else {
+      "pandoc"
+    }
+
+    if (file.exists(file.path(p, ejecutable))) {
+
+      Sys.setenv(RSTUDIO_PANDOC = p)
+
+      rmarkdown::find_pandoc(cache = FALSE)
+
+      if (rmarkdown::pandoc_available(version = "2.8")) {
+        break
+      }
+    }
+  }
+}
+
+if (!rmarkdown::pandoc_available(version = "2.8")) {
+  stop("Se requiere Pandoc >= 2.8.")
+}
+
+cat(
+  "Pandoc:",
+  as.character(rmarkdown::pandoc_version()),
+  "\n"
 )
 
 # 3. Renderizar fragmento
@@ -242,7 +297,7 @@ alturas <- c(
   FIGURA_UMAP = "8.2cm",
   FIGURA_LODO = "7.2cm",
   FIGURA_COMPOSICION = "5.7cm",
-  FIGURA_COBERTURA = "5.0cm"
+  FIGURA_QC_BULK = "6.2cm"
 )
 
 for (id in names(imagenes)) {

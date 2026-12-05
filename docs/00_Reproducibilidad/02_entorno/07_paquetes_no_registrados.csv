@@ -1,0 +1,7 @@
+"paquete","pertenece_R_base"
+"base",TRUE
+"grDevices",TRUE
+"grid",TRUE
+"stats",TRUE
+"tools",TRUE
+"utils",TRUE

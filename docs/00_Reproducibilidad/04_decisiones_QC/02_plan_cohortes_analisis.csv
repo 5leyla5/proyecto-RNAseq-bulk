@@ -1,0 +1,3 @@
+"analisis","n_muestras_previstas","muestras_con_alertas","regla","estado"
+"Principal",1093,55,"Conservar muestras elegibles con QC valido","Planificado; deconvolucion pendiente"
+"Sensibilidad sin alertas",1038,0,"Restringir a muestras sin alertas exploratorias","Planificado; deconvolucion pendiente"

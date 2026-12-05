@@ -1,3 +1,7 @@
+<!-- ACTUALIZACION_R05 -->
+
+> **Actualización al 4 de diciembre de 2026:** este documento conserva el estado histórico de la Entrega Parcial 1. Los 1093 archivos TCGA-BRCA fueron posteriormente transferidos a Kutral y los objetivos E09-E12 se ejecutaron. A08, B y C se completaron en Windows. Consultar la [documentación actualizada del pipeline](../REPRODUCCION_PIPELINE.md) para conocer los entornos, resultados y limitaciones vigentes.
+
 # Reproducción de la Entrega 1 en Kutral
 
 ## 1. Entorno de ejecución

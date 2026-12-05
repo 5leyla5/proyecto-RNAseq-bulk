@@ -207,11 +207,95 @@ n_comunes <- indicador(
   T$bulk,
   "Simbolos compartidos no ambiguos"
 )
+
+# Indicadores de auditorias R01 R02 R04
+
+diccionario <- read.csv(
+  "docs/DICCIONARIO_VARIABLES.csv",
+  check.names = FALSE,
+  fileEncoding = "UTF-8-BOM"
+)
+
+entorno <- read.csv(
+  paste0(
+    "docs/00_Reproducibilidad/02_entorno/",
+    "04_resumen_entorno.csv"
+  ),
+  fileEncoding = "UTF-8-BOM"
+)
+
+qc_cierre <- read.csv(
+  paste0(
+    "docs/00_Reproducibilidad/04_decisiones_QC/",
+    "03_resumen_QC.csv"
+  ),
+  fileEncoding = "UTF-8-BOM"
+)
+
+umbrales_bulk <- read.csv(
+  paste0(
+    "docs/00_Reproducibilidad/04_decisiones_QC/",
+    "04_umbrales_exploratorios.csv"
+  ),
+  fileEncoding = "UTF-8-BOM"
+)
+
+n_diccionario <- nrow(diccionario)
+
+n_paquetes <- indicador(
+  entorno,
+  "Paquetes_lockfile_nuevo"
+)
+
+bioc_version <- entorno$valor[
+  entorno$indicador == "Bioconductor"
+]
+
+n_alertas_bulk <- indicador(
+  qc_cierre,
+  "Alertas_exploratorias"
+)
+
+n_sin_alertas_bulk <- indicador(
+  qc_cierre,
+  "Sin_alertas"
+)
+
+n_exclusiones_bulk <- indicador(
+  qc_cierre,
+  "Exclusiones_adicionales_QC"
+)
+
+protein <- umbrales_bulk[
+  umbrales_bulk$metrica ==
+    "porcentaje_conteos_protein_coding",
+  ,
+  drop = FALSE
+]
+
+stopifnot(
+  nrow(protein) == 1L,
+  n_diccionario == 95L,
+  n_paquetes == 196L,
+  length(bioc_version) == 1L,
+  n_alertas_bulk == 55L,
+  n_sin_alertas_bulk == 1038L,
+  n_exclusiones_bulk == 0L,
+  n_alertas_bulk + n_sin_alertas_bulk == n_bulk,
+  protein$n_bajo == 53L
+)
 ```
 
 ::: {.report-page}
 
 <div class="report-kicker">BIOINFORMÁTICA II · PROYECTO 2 · ANÁLISIS PRELIMINAR</div>
+
+<div class="identificacion-proyecto" style="margin:10px 0 14px;">
+<h1 style="font-size:19pt;line-height:1.15;margin:0 0 6px;color:#253B59;">Deconvolución celular de RNA-seq bulk en cáncer de mama</h1>
+<p style="font-size:10pt;margin:0;"><strong>Leyla Victoria Saavedra Quinteros</strong></p>
+<p style="font-size:9pt;margin:2px 0;">Magíster en Informática Médica · Universidad de Chile</p>
+<p style="font-size:9pt;margin:2px 0;">Entrega Parcial 2 · 4 de diciembre de 2026</p>
+</div>
 
 ## 1. Planteamiento científico y metodología
 
@@ -345,7 +429,7 @@ tabla(tabla_lodo)
 
 MuSiC obtuvo el menor MAE simulado (`r fmt(lsim$MAE[3] * 100, 2)` puntos porcentuales), con una reducción relativa de `r fmt(mejora_basal, 2)` % frente al basal y de `r fmt(mejora_nnls, 2)` % frente a NNLS.
 
-En contraste, NNLS no superó al comparador basal en MAE simulado. Se identificaron dificultades relacionadas con la separación de poblaciones epiteliales y la variabilidad entre donantes.
+En contraste, NNLS no superó al comparador basal en MAE simulado. Las dificultades descriptivas en poblaciones epiteliales y entre donantes orientan la interpretación, sin establecer una causa del error.
 
 MuSiC se congeló como método principal y NNLS como método alternativo. Ambas referencias quedaron definidas en B06 antes de aplicar los métodos a TEST.
 
@@ -355,7 +439,7 @@ MuSiC se congeló como método principal y NNLS como método alternativo. Ambas 
 
 ::: {.report-page}
 
-## 4. Construcción de mezclas pseudobulk y deconvolución
+## 4. Pseudobulk TEST y factibilidad técnica bulk
 
 Se utilizaron exclusivamente conteos crudos de los ocho donantes TEST. Cada mezcla tiene una composición conocida, calculada a partir del número de células de cada tipo dividido por el número total de células.
 
@@ -379,9 +463,11 @@ El diseño se inspira en antecedentes publicados [2–4], pero las cuatro estrat
 - La firma NNLS presentó una cobertura mediana de **`r fmt(indicador(D, "NNLS_mediana_cobertura_genes_pct"), 2)` %**, equivalente a 431 de 450 genes.
 - Se consolidaron **`r fmt(sum(AU$n_predictions))` predicciones**, sin registros faltantes.
 
+### QC exploratorio TCGA-BRCA
+
 <div class="figure">
-<!-- FIGURA_COBERTURA -->
-<p class="caption">Figura 4. Cobertura de los marcadores NNLS en las mezclas TEST.</p>
+<!-- FIGURA_QC_BULK -->
+<p class="caption">Figura 4. Genes detectados y proporción de conteos protein-coding en 1.093 muestras TCGA-BRCA. Las alertas son exploratorias (E11).</p>
 </div>
 
 NNLS y MuSiC procesaron todas las mezclas sin modificar las referencias congeladas. La cobertura génica y el éxito numérico demuestran aplicabilidad técnica, no precisión predictiva.
@@ -405,12 +491,12 @@ Se seleccionó un archivo tumoral primario por paciente, excluyendo FFPE y prior
 | Archivos con MD5 correcto | `r fmt(n_bulk)` / `r fmt(n_bulk)` |
 | Genes anotados por matriz | `r fmt(n_genes_bulk)` |
 | Símbolos compartidos no ambiguos, piloto | `r fmt(n_comunes)` |
-| Muestras con alertas exploratorias 3 × IQR | 55 |
-| Exclusiones adicionales por QC | 0 |
+| Muestras con alertas exploratorias 3 × IQR | `r n_alertas_bulk` |
+| Exclusiones adicionales por QC | `r n_exclusiones_bulk` |
 
 :::
 
-Las alertas corresponden a observaciones exploratorias, no a fallas técnicas confirmadas. La coincidencia preliminar por símbolo génico no constituye todavía una armonización entre plataformas.
+De las `r n_alertas_bulk` muestras con alertas, `r protein$n_bajo` presentan una proporción protein-coding inferior al límite exploratorio de `r fmt(protein$limite_inferior_exploratorio, 2)` %. Se conservan provisionalmente las `r fmt(n_bulk)` muestras para el análisis principal y se planifica una sensibilidad con las `r fmt(n_sin_alertas_bulk)` sin alertas. El solapamiento de símbolos aún no constituye armonización génica.
 
 ### Conclusiones preliminares
 
@@ -427,7 +513,7 @@ Se completó la preparación y QC de TCGA-BRCA. La deconvolución sobre muestras
 | Objetivo | Trabajo pendiente |
 |---|---|
 | D | Comparar MAE, RMSE y sesgo por método, tipo celular, donante y escenario; evaluar poblaciones ausentes. |
-| E | Armonizar genes, aplicar deconvolución a bulk real y explorar asociaciones clínicas, considerando datos faltantes y confusores. |
+| E | Armonizar genes y escalas de expresión; aplicar deconvolución bulk, explorar asociaciones clínicas y realizar sensibilidad según QC. |
 | F | Discutir representatividad, sesgos, diferencias de plataforma, generalización y reproducibilidad. |
 
 :::
@@ -436,7 +522,7 @@ Se completó la preparación y QC de TCGA-BRCA. La deconvolución sobre muestras
 
 La evaluación independiente contiene ocho donantes. Las mezclas están correlacionadas dentro de donante. Las anotaciones celulares y conteos UMI no equivalen a una verdad biológica absoluta. TCGA-BRCA no dispone de proporciones celulares verdaderas para comprobar las estimaciones.
 
-Se dispone de scripts R, tablas, figuras, registros de versiones y manifiestos de integridad publicados. La reconstrucción completa desde un clon limpio y la restauración integral de `renv` siguen pendientes de prueba.
+Se publican scripts, figuras, manifiestos, un diccionario de `r n_diccionario` registros y un lockfile Windows de `r n_paquetes` paquetes (Bioconductor `r bioc_version`). A inicial y E09–E12 se ejecutaron en Kutral; A08, B y C en Windows. La restauración integral y la portabilidad completa siguen pendientes de prueba.
 
 **Repositorio:** [proyecto-RNAseq-bulk](https://github.com/5leyla5/proyecto-RNAseq-bulk).
 
@@ -444,10 +530,10 @@ Se dispone de scripts R, tablas, figuras, registros de versiones y manifiestos d
 
 ### Referencias
 
-1. Wu et al. A single-cell and spatially resolved atlas of human breast cancers. *Nature Genetics*, 2021. doi:10.1038/s41588-021-00911-1.
-2. Wang et al. Bulk tissue cell type deconvolution with multi-subject single-cell expression reference. *Nature Communications*, 2019. doi:10.1038/s41467-018-08023-x.
-3. Avila Cobos et al. Benchmarking of cell type deconvolution pipelines for transcriptomics data. *Nature Communications*, 2020. doi:10.1038/s41467-020-19015-1.
-4. Tran et al. Performance of tumour microenvironment deconvolution methods in breast cancer using single-cell simulated bulk mixtures. *Nature Communications*, 2023. doi:10.1038/s41467-023-41385-5.
+1. Wu et al. A single-cell and spatially resolved atlas of human breast cancers. *Nature Genetics*, 2021;53:1334–1347. doi:10.1038/s41588-021-00911-1.
+2. Wang et al. Bulk tissue cell type deconvolution with multi-subject single-cell expression reference. *Nature Communications*, 2019;10:380. doi:10.1038/s41467-018-08023-x.
+3. Avila Cobos et al. Benchmarking of cell type deconvolution pipelines for transcriptomics data. *Nature Communications*, 2020;11:5650. doi:10.1038/s41467-020-19015-1.
+4. Tran et al. Performance of tumour microenvironment deconvolution methods in breast cancer using single-cell simulated bulk mixtures. *Nature Communications*, 2023;14:5758. doi:10.1038/s41467-023-41385-5.
 
 </div>
 

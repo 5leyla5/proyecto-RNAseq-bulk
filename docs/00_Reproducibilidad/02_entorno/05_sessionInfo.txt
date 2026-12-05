@@ -1,0 +1,94 @@
+R version 4.5.3 (2026-03-11 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26100)
+
+Matrix products: default
+  LAPACK version 3.12.1
+
+locale:
+[1] LC_COLLATE=Spanish_Chile.utf8  LC_CTYPE=Spanish_Chile.utf8
+[3] LC_MONETARY=Spanish_Chile.utf8 LC_NUMERIC=C
+[5] LC_TIME=Spanish_Chile.utf8
+
+time zone: America/Santiago
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base
+
+loaded via a namespace (and not attached):
+  [1] RColorBrewer_1.1-3          jsonlite_2.0.0
+  [3] magrittr_2.0.5              spatstat.utils_3.2-5
+  [5] rmarkdown_2.32              farver_2.1.2
+  [7] MCMCpack_1.7-2              vctrs_0.7.3
+  [9] locfdr_1.1-8                ROCR_1.0-12
+ [11] spatstat.explore_3.8-3      base64enc_0.1-6
+ [13] htmltools_0.5.9             S4Arrays_1.10.1
+ [15] EpiDISH_2.26.0              SparseArray_1.10.10
+ [17] sctransform_0.4.3           parallelly_1.48.0
+ [19] KernSmooth_2.23-26          htmlwidgets_1.6.4
+ [21] ica_1.0-3                   plyr_1.8.9
+ [23] plotly_4.12.1               zoo_1.9-1
+ [25] igraph_2.3.4                iterators_1.0.14
+ [27] mime_0.13                   lifecycle_1.0.5
+ [29] pkgconfig_2.0.3             Matrix_1.7-4
+ [31] R6_2.6.1                    fastmap_1.2.0
+ [33] MatrixGenerics_1.22.0       fitdistrplus_1.2-6
+ [35] future_1.80.0               shiny_1.14.0
+ [37] digest_0.6.39               GGally_2.4.0
+ [39] patchwork_1.3.2             S4Vectors_0.48.1
+ [41] Seurat_5.6.0                tensor_1.5.1
+ [43] RSpectra_0.16-2             irlba_2.4.1
+ [45] GenomicRanges_1.62.1        progressr_1.1.0
+ [47] nnls_1.6                    spatstat.sparse_3.2-0
+ [49] httr_1.4.9                  polyclip_1.10-7
+ [51] abind_1.4-8                 compiler_4.5.3
+ [53] remotes_2.5.0               proxy_0.4-29
+ [55] doParallel_1.0.17           S7_0.2.2
+ [57] ggstats_0.14.0              fastDummies_1.7.6
+ [59] quantreg_6.1                MASS_7.3-65
+ [61] DelayedArray_0.36.1         corpcor_1.6.10
+ [63] tools_4.5.3                 lmtest_0.9-40
+ [65] otel_0.2.0                  httpuv_1.6.17
+ [67] future.apply_1.21.0         goftest_1.2-3
+ [69] quadprog_1.5-8              glue_1.8.1
+ [71] nlme_3.1-168                promises_1.5.0
+ [73] grid_4.5.3                  Rtsne_0.17
+ [75] cluster_2.1.8.2             reshape2_1.4.5
+ [77] generics_0.1.4              gtable_0.3.6
+ [79] spatstat.data_3.1-9         class_7.3-23
+ [81] tidyr_1.3.2                 data.table_1.18.6.1
+ [83] sp_2.2-4                    XVector_0.50.0
+ [85] BiocGenerics_0.56.0         BPCells_0.3.1
+ [87] spatstat.geom_3.8-3         RcppAnnoy_0.0.23
+ [89] foreach_1.5.2               ggrepel_0.9.8
+ [91] RANN_2.6.3                  pillar_1.11.1
+ [93] stringr_1.6.0               limma_3.66.0
+ [95] spam_2.11-4                 RcppHNSW_0.7.0
+ [97] later_1.4.8                 splines_4.5.3
+ [99] dplyr_1.2.1                 lattice_0.22-9
+[101] renv_1.3.1                  survival_3.8-6
+[103] deldir_2.0-4                SparseM_1.84-2
+[105] tidyselect_1.2.1            SingleCellExperiment_1.32.0
+[107] miniUI_0.1.2                pbapply_1.7-5
+[109] knitr_1.52                  gridExtra_2.3.1
+[111] IRanges_2.44.0              Seqinfo_1.0.0
+[113] SummarizedExperiment_1.40.0 mcmc_0.9-8
+[115] MuSiC_1.0.0                 scattermore_1.2
+[117] xfun_0.61                   stats4_4.5.3
+[119] Biobase_2.70.0              statmod_1.5.2
+[121] matrixStats_1.5.0           stringi_1.8.9
+[123] evaluate_1.0.5              codetools_0.2-20
+[125] TOAST_1.24.0                tibble_3.3.1
+[127] BiocManager_1.30.27         cli_3.6.6
+[129] uwot_0.2.5                  xtable_1.8-8
+[131] reticulate_1.47.0           Rcpp_1.1.2
+[133] globals_0.20.0              spatstat.random_3.5-2
+[135] coda_0.19-4.1               png_0.1-9
+[137] spatstat.univar_3.2-0       parallel_4.5.3
+[139] MatrixModels_0.5-4          ggplot2_4.0.3
+[141] dotCall64_1.2               listenv_1.1.0
+[143] viridisLite_0.4.3           scales_1.4.0
+[145] ggridges_0.5.7              e1071_1.7-17
+[147] SeuratObject_5.4.0          purrr_1.2.2
+[149] rlang_1.3.0                 cowplot_1.2.0
