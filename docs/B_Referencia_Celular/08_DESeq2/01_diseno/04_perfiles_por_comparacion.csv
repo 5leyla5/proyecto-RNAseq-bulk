@@ -1,0 +1,501 @@
+"comparison_id","profile_id","Patient","celltype_major","subtype","n_cells"
+"P01","CID4040__B-cells","CID4040","B-cells","ER+",105
+"P01","CID4067__B-cells","CID4067","B-cells","ER+",53
+"P01","CID44041__B-cells","CID44041","B-cells","TNBC",176
+"P01","CID4471__B-cells","CID4471","B-cells","ER+",99
+"P01","CID44991__B-cells","CID44991","B-cells","TNBC",88
+"P01","CID4535__B-cells","CID4535","B-cells","ER+",56
+"P01","CID4040__CAFs","CID4040","CAFs","ER+",129
+"P01","CID4067__CAFs","CID4067","CAFs","ER+",135
+"P01","CID44041__CAFs","CID44041","CAFs","TNBC",681
+"P01","CID4471__CAFs","CID4471","CAFs","ER+",1292
+"P01","CID44991__CAFs","CID44991","CAFs","TNBC",245
+"P01","CID4535__CAFs","CID4535","CAFs","ER+",102
+"P02","CID3941__B-cells","CID3941","B-cells","ER+",55
+"P02","CID3948__B-cells","CID3948","B-cells","ER+",85
+"P02","CID4067__B-cells","CID4067","B-cells","ER+",53
+"P02","CID4471__B-cells","CID4471","B-cells","ER+",99
+"P02","CID44991__B-cells","CID44991","B-cells","TNBC",88
+"P02","CID45171__B-cells","CID45171","B-cells","HER2+",56
+"P02","CID4535__B-cells","CID4535","B-cells","ER+",56
+"P02","CID3941__Cancer Epithelial","CID3941","Cancer Epithelial","ER+",196
+"P02","CID3948__Cancer Epithelial","CID3948","Cancer Epithelial","ER+",261
+"P02","CID4067__Cancer Epithelial","CID4067","Cancer Epithelial","ER+",2352
+"P02","CID4471__Cancer Epithelial","CID4471","Cancer Epithelial","ER+",212
+"P02","CID44991__Cancer Epithelial","CID44991","Cancer Epithelial","TNBC",4018
+"P02","CID45171__Cancer Epithelial","CID45171","Cancer Epithelial","HER2+",813
+"P02","CID4535__Cancer Epithelial","CID4535","Cancer Epithelial","ER+",2223
+"P03","CID3948__B-cells","CID3948","B-cells","ER+",85
+"P03","CID4040__B-cells","CID4040","B-cells","ER+",105
+"P03","CID4067__B-cells","CID4067","B-cells","ER+",53
+"P03","CID44041__B-cells","CID44041","B-cells","TNBC",176
+"P03","CID4471__B-cells","CID4471","B-cells","ER+",99
+"P03","CID4535__B-cells","CID4535","B-cells","ER+",56
+"P03","CID3948__Endothelial","CID3948","Endothelial","ER+",85
+"P03","CID4040__Endothelial","CID4040","Endothelial","ER+",218
+"P03","CID4067__Endothelial","CID4067","Endothelial","ER+",186
+"P03","CID44041__Endothelial","CID44041","Endothelial","TNBC",148
+"P03","CID4471__Endothelial","CID4471","Endothelial","ER+",2778
+"P03","CID4535__Endothelial","CID4535","Endothelial","ER+",219
+"P04","CID3948__B-cells","CID3948","B-cells","ER+",85
+"P04","CID4040__B-cells","CID4040","B-cells","ER+",105
+"P04","CID4067__B-cells","CID4067","B-cells","ER+",53
+"P04","CID44041__B-cells","CID44041","B-cells","TNBC",176
+"P04","CID4471__B-cells","CID4471","B-cells","ER+",99
+"P04","CID44991__B-cells","CID44991","B-cells","TNBC",88
+"P04","CID45171__B-cells","CID45171","B-cells","HER2+",56
+"P04","CID4535__B-cells","CID4535","B-cells","ER+",56
+"P04","CID3948__Myeloid","CID3948","Myeloid","ER+",122
+"P04","CID4040__Myeloid","CID4040","Myeloid","ER+",50
+"P04","CID4067__Myeloid","CID4067","Myeloid","ER+",266
+"P04","CID44041__Myeloid","CID44041","Myeloid","TNBC",105
+"P04","CID4471__Myeloid","CID4471","Myeloid","ER+",285
+"P04","CID44991__Myeloid","CID44991","Myeloid","TNBC",206
+"P04","CID45171__Myeloid","CID45171","Myeloid","HER2+",172
+"P04","CID4535__Myeloid","CID4535","Myeloid","ER+",255
+"P06","CID3948__B-cells","CID3948","B-cells","ER+",85
+"P06","CID4040__B-cells","CID4040","B-cells","ER+",105
+"P06","CID4471__B-cells","CID4471","B-cells","ER+",99
+"P06","CID44991__B-cells","CID44991","B-cells","TNBC",88
+"P06","CID4535__B-cells","CID4535","B-cells","ER+",56
+"P06","CID3948__Plasmablasts","CID3948","Plasmablasts","ER+",232
+"P06","CID4040__Plasmablasts","CID4040","Plasmablasts","ER+",74
+"P06","CID4471__Plasmablasts","CID4471","Plasmablasts","ER+",51
+"P06","CID44991__Plasmablasts","CID44991","Plasmablasts","TNBC",1453
+"P06","CID4535__Plasmablasts","CID4535","Plasmablasts","ER+",96
+"P07","CID3948__B-cells","CID3948","B-cells","ER+",85
+"P07","CID4040__B-cells","CID4040","B-cells","ER+",105
+"P07","CID4067__B-cells","CID4067","B-cells","ER+",53
+"P07","CID44041__B-cells","CID44041","B-cells","TNBC",176
+"P07","CID4471__B-cells","CID4471","B-cells","ER+",99
+"P07","CID4535__B-cells","CID4535","B-cells","ER+",56
+"P07","CID3948__PVL","CID3948","PVL","ER+",62
+"P07","CID4040__PVL","CID4040","PVL","ER+",443
+"P07","CID4067__PVL","CID4067","PVL","ER+",83
+"P07","CID44041__PVL","CID44041","PVL","TNBC",128
+"P07","CID4471__PVL","CID4471","PVL","ER+",1285
+"P07","CID4535__PVL","CID4535","PVL","ER+",592
+"P08","CID3941__B-cells","CID3941","B-cells","ER+",55
+"P08","CID3948__B-cells","CID3948","B-cells","ER+",85
+"P08","CID4040__B-cells","CID4040","B-cells","ER+",105
+"P08","CID4067__B-cells","CID4067","B-cells","ER+",53
+"P08","CID44041__B-cells","CID44041","B-cells","TNBC",176
+"P08","CID4471__B-cells","CID4471","B-cells","ER+",99
+"P08","CID44991__B-cells","CID44991","B-cells","TNBC",88
+"P08","CID45171__B-cells","CID45171","B-cells","HER2+",56
+"P08","CID4535__B-cells","CID4535","B-cells","ER+",56
+"P08","CID3941__T-cells","CID3941","T-cells","ER+",266
+"P08","CID3948__T-cells","CID3948","T-cells","ER+",1465
+"P08","CID4040__T-cells","CID4040","T-cells","ER+",1512
+"P08","CID4067__T-cells","CID4067","T-cells","ER+",689
+"P08","CID44041__T-cells","CID44041","T-cells","TNBC",742
+"P08","CID4471__T-cells","CID4471","T-cells","ER+",641
+"P08","CID44991__T-cells","CID44991","T-cells","TNBC",902
+"P08","CID45171__T-cells","CID45171","T-cells","HER2+",1346
+"P08","CID4535__T-cells","CID4535","T-cells","ER+",396
+"P09","CID4066__CAFs","CID4066","CAFs","HER2+",923
+"P09","CID4067__CAFs","CID4067","CAFs","ER+",135
+"P09","CID4465__CAFs","CID4465","CAFs","TNBC",379
+"P09","CID4471__CAFs","CID4471","CAFs","ER+",1292
+"P09","CID44991__CAFs","CID44991","CAFs","TNBC",245
+"P09","CID4535__CAFs","CID4535","CAFs","ER+",102
+"P09","CID4066__Cancer Epithelial","CID4066","Cancer Epithelial","HER2+",521
+"P09","CID4067__Cancer Epithelial","CID4067","Cancer Epithelial","ER+",2352
+"P09","CID4465__Cancer Epithelial","CID4465","Cancer Epithelial","TNBC",124
+"P09","CID4471__Cancer Epithelial","CID4471","Cancer Epithelial","ER+",212
+"P09","CID44991__Cancer Epithelial","CID44991","Cancer Epithelial","TNBC",4018
+"P09","CID4535__Cancer Epithelial","CID4535","Cancer Epithelial","ER+",2223
+"P10","CID3838__CAFs","CID3838","CAFs","HER2+",203
+"P10","CID3946__CAFs","CID3946","CAFs","TNBC",167
+"P10","CID4040__CAFs","CID4040","CAFs","ER+",129
+"P10","CID4066__CAFs","CID4066","CAFs","HER2+",923
+"P10","CID4067__CAFs","CID4067","CAFs","ER+",135
+"P10","CID44041__CAFs","CID44041","CAFs","TNBC",681
+"P10","CID4465__CAFs","CID4465","CAFs","TNBC",379
+"P10","CID4471__CAFs","CID4471","CAFs","ER+",1292
+"P10","CID4535__CAFs","CID4535","CAFs","ER+",102
+"P10","CID3838__Endothelial","CID3838","Endothelial","HER2+",99
+"P10","CID3946__Endothelial","CID3946","Endothelial","TNBC",110
+"P10","CID4040__Endothelial","CID4040","Endothelial","ER+",218
+"P10","CID4066__Endothelial","CID4066","Endothelial","HER2+",535
+"P10","CID4067__Endothelial","CID4067","Endothelial","ER+",186
+"P10","CID44041__Endothelial","CID44041","Endothelial","TNBC",148
+"P10","CID4465__Endothelial","CID4465","Endothelial","TNBC",294
+"P10","CID4471__Endothelial","CID4471","Endothelial","ER+",2778
+"P10","CID4535__Endothelial","CID4535","Endothelial","ER+",219
+"P11","CID3838__CAFs","CID3838","CAFs","HER2+",203
+"P11","CID3946__CAFs","CID3946","CAFs","TNBC",167
+"P11","CID4040__CAFs","CID4040","CAFs","ER+",129
+"P11","CID4066__CAFs","CID4066","CAFs","HER2+",923
+"P11","CID4067__CAFs","CID4067","CAFs","ER+",135
+"P11","CID44041__CAFs","CID44041","CAFs","TNBC",681
+"P11","CID4465__CAFs","CID4465","CAFs","TNBC",379
+"P11","CID4471__CAFs","CID4471","CAFs","ER+",1292
+"P11","CID44991__CAFs","CID44991","CAFs","TNBC",245
+"P11","CID4535__CAFs","CID4535","CAFs","ER+",102
+"P11","CID3838__Myeloid","CID3838","Myeloid","HER2+",444
+"P11","CID3946__Myeloid","CID3946","Myeloid","TNBC",157
+"P11","CID4040__Myeloid","CID4040","Myeloid","ER+",50
+"P11","CID4066__Myeloid","CID4066","Myeloid","HER2+",221
+"P11","CID4067__Myeloid","CID4067","Myeloid","ER+",266
+"P11","CID44041__Myeloid","CID44041","Myeloid","TNBC",105
+"P11","CID4465__Myeloid","CID4465","Myeloid","TNBC",181
+"P11","CID4471__Myeloid","CID4471","Myeloid","ER+",285
+"P11","CID44991__Myeloid","CID44991","Myeloid","TNBC",206
+"P11","CID4535__Myeloid","CID4535","Myeloid","ER+",255
+"P13","CID3838__CAFs","CID3838","CAFs","HER2+",203
+"P13","CID4040__CAFs","CID4040","CAFs","ER+",129
+"P13","CID4465__CAFs","CID4465","CAFs","TNBC",379
+"P13","CID4471__CAFs","CID4471","CAFs","ER+",1292
+"P13","CID44991__CAFs","CID44991","CAFs","TNBC",245
+"P13","CID4535__CAFs","CID4535","CAFs","ER+",102
+"P13","CID3838__Plasmablasts","CID3838","Plasmablasts","HER2+",51
+"P13","CID4040__Plasmablasts","CID4040","Plasmablasts","ER+",74
+"P13","CID4465__Plasmablasts","CID4465","Plasmablasts","TNBC",110
+"P13","CID4471__Plasmablasts","CID4471","Plasmablasts","ER+",51
+"P13","CID44991__Plasmablasts","CID44991","Plasmablasts","TNBC",1453
+"P13","CID4535__Plasmablasts","CID4535","Plasmablasts","ER+",96
+"P14","CID3838__CAFs","CID3838","CAFs","HER2+",203
+"P14","CID3946__CAFs","CID3946","CAFs","TNBC",167
+"P14","CID4040__CAFs","CID4040","CAFs","ER+",129
+"P14","CID4066__CAFs","CID4066","CAFs","HER2+",923
+"P14","CID4067__CAFs","CID4067","CAFs","ER+",135
+"P14","CID44041__CAFs","CID44041","CAFs","TNBC",681
+"P14","CID4465__CAFs","CID4465","CAFs","TNBC",379
+"P14","CID4471__CAFs","CID4471","CAFs","ER+",1292
+"P14","CID4535__CAFs","CID4535","CAFs","ER+",102
+"P14","CID3838__PVL","CID3838","PVL","HER2+",158
+"P14","CID3946__PVL","CID3946","PVL","TNBC",248
+"P14","CID4040__PVL","CID4040","PVL","ER+",443
+"P14","CID4066__PVL","CID4066","PVL","HER2+",630
+"P14","CID4067__PVL","CID4067","PVL","ER+",83
+"P14","CID44041__PVL","CID44041","PVL","TNBC",128
+"P14","CID4465__PVL","CID4465","PVL","TNBC",317
+"P14","CID4471__PVL","CID4471","PVL","ER+",1285
+"P14","CID4535__PVL","CID4535","PVL","ER+",592
+"P15","CID3838__CAFs","CID3838","CAFs","HER2+",203
+"P15","CID3946__CAFs","CID3946","CAFs","TNBC",167
+"P15","CID4040__CAFs","CID4040","CAFs","ER+",129
+"P15","CID4066__CAFs","CID4066","CAFs","HER2+",923
+"P15","CID4067__CAFs","CID4067","CAFs","ER+",135
+"P15","CID44041__CAFs","CID44041","CAFs","TNBC",681
+"P15","CID4465__CAFs","CID4465","CAFs","TNBC",379
+"P15","CID4471__CAFs","CID4471","CAFs","ER+",1292
+"P15","CID44991__CAFs","CID44991","CAFs","TNBC",245
+"P15","CID4535__CAFs","CID4535","CAFs","ER+",102
+"P15","CID3838__T-cells","CID3838","T-cells","HER2+",1351
+"P15","CID3946__T-cells","CID3946","T-cells","TNBC",92
+"P15","CID4040__T-cells","CID4040","T-cells","ER+",1512
+"P15","CID4066__T-cells","CID4066","T-cells","HER2+",2171
+"P15","CID4067__T-cells","CID4067","T-cells","ER+",689
+"P15","CID44041__T-cells","CID44041","T-cells","TNBC",742
+"P15","CID4465__T-cells","CID4465","T-cells","TNBC",116
+"P15","CID4471__T-cells","CID4471","T-cells","ER+",641
+"P15","CID44991__T-cells","CID44991","T-cells","TNBC",902
+"P15","CID4535__T-cells","CID4535","T-cells","ER+",396
+"P16","CID3948__Cancer Epithelial","CID3948","Cancer Epithelial","ER+",261
+"P16","CID3963__Cancer Epithelial","CID3963","Cancer Epithelial","TNBC",222
+"P16","CID4066__Cancer Epithelial","CID4066","Cancer Epithelial","HER2+",521
+"P16","CID4067__Cancer Epithelial","CID4067","Cancer Epithelial","ER+",2352
+"P16","CID4461__Cancer Epithelial","CID4461","Cancer Epithelial","ER+",207
+"P16","CID4463__Cancer Epithelial","CID4463","Cancer Epithelial","ER+",659
+"P16","CID4465__Cancer Epithelial","CID4465","Cancer Epithelial","TNBC",124
+"P16","CID4471__Cancer Epithelial","CID4471","Cancer Epithelial","ER+",212
+"P16","CID4513__Cancer Epithelial","CID4513","Cancer Epithelial","TNBC",1058
+"P16","CID4535__Cancer Epithelial","CID4535","Cancer Epithelial","ER+",2223
+"P16","CID3948__Endothelial","CID3948","Endothelial","ER+",85
+"P16","CID3963__Endothelial","CID3963","Endothelial","TNBC",102
+"P16","CID4066__Endothelial","CID4066","Endothelial","HER2+",535
+"P16","CID4067__Endothelial","CID4067","Endothelial","ER+",186
+"P16","CID4461__Endothelial","CID4461","Endothelial","ER+",182
+"P16","CID4463__Endothelial","CID4463","Endothelial","ER+",79
+"P16","CID4465__Endothelial","CID4465","Endothelial","TNBC",294
+"P16","CID4471__Endothelial","CID4471","Endothelial","ER+",2778
+"P16","CID4513__Endothelial","CID4513","Endothelial","TNBC",162
+"P16","CID4535__Endothelial","CID4535","Endothelial","ER+",219
+"P17","CID3948__Cancer Epithelial","CID3948","Cancer Epithelial","ER+",261
+"P17","CID3963__Cancer Epithelial","CID3963","Cancer Epithelial","TNBC",222
+"P17","CID4066__Cancer Epithelial","CID4066","Cancer Epithelial","HER2+",521
+"P17","CID4067__Cancer Epithelial","CID4067","Cancer Epithelial","ER+",2352
+"P17","CID4461__Cancer Epithelial","CID4461","Cancer Epithelial","ER+",207
+"P17","CID4463__Cancer Epithelial","CID4463","Cancer Epithelial","ER+",659
+"P17","CID4465__Cancer Epithelial","CID4465","Cancer Epithelial","TNBC",124
+"P17","CID4471__Cancer Epithelial","CID4471","Cancer Epithelial","ER+",212
+"P17","CID44991__Cancer Epithelial","CID44991","Cancer Epithelial","TNBC",4018
+"P17","CID4513__Cancer Epithelial","CID4513","Cancer Epithelial","TNBC",1058
+"P17","CID45171__Cancer Epithelial","CID45171","Cancer Epithelial","HER2+",813
+"P17","CID4523__Cancer Epithelial","CID4523","Cancer Epithelial","TNBC",1167
+"P17","CID4535__Cancer Epithelial","CID4535","Cancer Epithelial","ER+",2223
+"P17","CID3948__Myeloid","CID3948","Myeloid","ER+",122
+"P17","CID3963__Myeloid","CID3963","Myeloid","TNBC",479
+"P17","CID4066__Myeloid","CID4066","Myeloid","HER2+",221
+"P17","CID4067__Myeloid","CID4067","Myeloid","ER+",266
+"P17","CID4461__Myeloid","CID4461","Myeloid","ER+",53
+"P17","CID4463__Myeloid","CID4463","Myeloid","ER+",101
+"P17","CID4465__Myeloid","CID4465","Myeloid","TNBC",181
+"P17","CID4471__Myeloid","CID4471","Myeloid","ER+",285
+"P17","CID44991__Myeloid","CID44991","Myeloid","TNBC",206
+"P17","CID4513__Myeloid","CID4513","Myeloid","TNBC",2795
+"P17","CID45171__Myeloid","CID45171","Myeloid","HER2+",172
+"P17","CID4523__Myeloid","CID4523","Myeloid","TNBC",355
+"P17","CID4535__Myeloid","CID4535","Myeloid","ER+",255
+"P19","CID3948__Cancer Epithelial","CID3948","Cancer Epithelial","ER+",261
+"P19","CID4465__Cancer Epithelial","CID4465","Cancer Epithelial","TNBC",124
+"P19","CID4471__Cancer Epithelial","CID4471","Cancer Epithelial","ER+",212
+"P19","CID44991__Cancer Epithelial","CID44991","Cancer Epithelial","TNBC",4018
+"P19","CID4535__Cancer Epithelial","CID4535","Cancer Epithelial","ER+",2223
+"P19","CID3948__Plasmablasts","CID3948","Plasmablasts","ER+",232
+"P19","CID4465__Plasmablasts","CID4465","Plasmablasts","TNBC",110
+"P19","CID4471__Plasmablasts","CID4471","Plasmablasts","ER+",51
+"P19","CID44991__Plasmablasts","CID44991","Plasmablasts","TNBC",1453
+"P19","CID4535__Plasmablasts","CID4535","Plasmablasts","ER+",96
+"P20","CID3948__Cancer Epithelial","CID3948","Cancer Epithelial","ER+",261
+"P20","CID4066__Cancer Epithelial","CID4066","Cancer Epithelial","HER2+",521
+"P20","CID4067__Cancer Epithelial","CID4067","Cancer Epithelial","ER+",2352
+"P20","CID4465__Cancer Epithelial","CID4465","Cancer Epithelial","TNBC",124
+"P20","CID4471__Cancer Epithelial","CID4471","Cancer Epithelial","ER+",212
+"P20","CID4513__Cancer Epithelial","CID4513","Cancer Epithelial","TNBC",1058
+"P20","CID4535__Cancer Epithelial","CID4535","Cancer Epithelial","ER+",2223
+"P20","CID3948__PVL","CID3948","PVL","ER+",62
+"P20","CID4066__PVL","CID4066","PVL","HER2+",630
+"P20","CID4067__PVL","CID4067","PVL","ER+",83
+"P20","CID4465__PVL","CID4465","PVL","TNBC",317
+"P20","CID4471__PVL","CID4471","PVL","ER+",1285
+"P20","CID4513__PVL","CID4513","PVL","TNBC",82
+"P20","CID4535__PVL","CID4535","PVL","ER+",592
+"P21","CID3941__Cancer Epithelial","CID3941","Cancer Epithelial","ER+",196
+"P21","CID3948__Cancer Epithelial","CID3948","Cancer Epithelial","ER+",261
+"P21","CID3963__Cancer Epithelial","CID3963","Cancer Epithelial","TNBC",222
+"P21","CID4066__Cancer Epithelial","CID4066","Cancer Epithelial","HER2+",521
+"P21","CID4067__Cancer Epithelial","CID4067","Cancer Epithelial","ER+",2352
+"P21","CID4461__Cancer Epithelial","CID4461","Cancer Epithelial","ER+",207
+"P21","CID4463__Cancer Epithelial","CID4463","Cancer Epithelial","ER+",659
+"P21","CID4465__Cancer Epithelial","CID4465","Cancer Epithelial","TNBC",124
+"P21","CID4471__Cancer Epithelial","CID4471","Cancer Epithelial","ER+",212
+"P21","CID44991__Cancer Epithelial","CID44991","Cancer Epithelial","TNBC",4018
+"P21","CID4513__Cancer Epithelial","CID4513","Cancer Epithelial","TNBC",1058
+"P21","CID45171__Cancer Epithelial","CID45171","Cancer Epithelial","HER2+",813
+"P21","CID4523__Cancer Epithelial","CID4523","Cancer Epithelial","TNBC",1167
+"P21","CID4535__Cancer Epithelial","CID4535","Cancer Epithelial","ER+",2223
+"P21","CID3941__T-cells","CID3941","T-cells","ER+",266
+"P21","CID3948__T-cells","CID3948","T-cells","ER+",1465
+"P21","CID3963__T-cells","CID3963","T-cells","TNBC",2672
+"P21","CID4066__T-cells","CID4066","T-cells","HER2+",2171
+"P21","CID4067__T-cells","CID4067","T-cells","ER+",689
+"P21","CID4461__T-cells","CID4461","T-cells","ER+",68
+"P21","CID4463__T-cells","CID4463","T-cells","ER+",217
+"P21","CID4465__T-cells","CID4465","T-cells","TNBC",116
+"P21","CID4471__T-cells","CID4471","T-cells","ER+",641
+"P21","CID44991__T-cells","CID44991","T-cells","TNBC",902
+"P21","CID4513__T-cells","CID4513","T-cells","TNBC",1466
+"P21","CID45171__T-cells","CID45171","T-cells","HER2+",1346
+"P21","CID4523__T-cells","CID4523","T-cells","TNBC",177
+"P21","CID4535__T-cells","CID4535","T-cells","ER+",396
+"P22","CID3838__Endothelial","CID3838","Endothelial","HER2+",99
+"P22","CID3946__Endothelial","CID3946","Endothelial","TNBC",110
+"P22","CID3948__Endothelial","CID3948","Endothelial","ER+",85
+"P22","CID3963__Endothelial","CID3963","Endothelial","TNBC",102
+"P22","CID4040__Endothelial","CID4040","Endothelial","ER+",218
+"P22","CID4066__Endothelial","CID4066","Endothelial","HER2+",535
+"P22","CID4067__Endothelial","CID4067","Endothelial","ER+",186
+"P22","CID44041__Endothelial","CID44041","Endothelial","TNBC",148
+"P22","CID4461__Endothelial","CID4461","Endothelial","ER+",182
+"P22","CID4463__Endothelial","CID4463","Endothelial","ER+",79
+"P22","CID4465__Endothelial","CID4465","Endothelial","TNBC",294
+"P22","CID4471__Endothelial","CID4471","Endothelial","ER+",2778
+"P22","CID4513__Endothelial","CID4513","Endothelial","TNBC",162
+"P22","CID4535__Endothelial","CID4535","Endothelial","ER+",219
+"P22","CID3838__Myeloid","CID3838","Myeloid","HER2+",444
+"P22","CID3946__Myeloid","CID3946","Myeloid","TNBC",157
+"P22","CID3948__Myeloid","CID3948","Myeloid","ER+",122
+"P22","CID3963__Myeloid","CID3963","Myeloid","TNBC",479
+"P22","CID4040__Myeloid","CID4040","Myeloid","ER+",50
+"P22","CID4066__Myeloid","CID4066","Myeloid","HER2+",221
+"P22","CID4067__Myeloid","CID4067","Myeloid","ER+",266
+"P22","CID44041__Myeloid","CID44041","Myeloid","TNBC",105
+"P22","CID4461__Myeloid","CID4461","Myeloid","ER+",53
+"P22","CID4463__Myeloid","CID4463","Myeloid","ER+",101
+"P22","CID4465__Myeloid","CID4465","Myeloid","TNBC",181
+"P22","CID4471__Myeloid","CID4471","Myeloid","ER+",285
+"P22","CID4513__Myeloid","CID4513","Myeloid","TNBC",2795
+"P22","CID4535__Myeloid","CID4535","Myeloid","ER+",255
+"P24","CID3838__Endothelial","CID3838","Endothelial","HER2+",99
+"P24","CID3948__Endothelial","CID3948","Endothelial","ER+",85
+"P24","CID4040__Endothelial","CID4040","Endothelial","ER+",218
+"P24","CID4465__Endothelial","CID4465","Endothelial","TNBC",294
+"P24","CID4471__Endothelial","CID4471","Endothelial","ER+",2778
+"P24","CID4535__Endothelial","CID4535","Endothelial","ER+",219
+"P24","CID3838__Plasmablasts","CID3838","Plasmablasts","HER2+",51
+"P24","CID3948__Plasmablasts","CID3948","Plasmablasts","ER+",232
+"P24","CID4040__Plasmablasts","CID4040","Plasmablasts","ER+",74
+"P24","CID4465__Plasmablasts","CID4465","Plasmablasts","TNBC",110
+"P24","CID4471__Plasmablasts","CID4471","Plasmablasts","ER+",51
+"P24","CID4535__Plasmablasts","CID4535","Plasmablasts","ER+",96
+"P25","CID3838__Endothelial","CID3838","Endothelial","HER2+",99
+"P25","CID3946__Endothelial","CID3946","Endothelial","TNBC",110
+"P25","CID3948__Endothelial","CID3948","Endothelial","ER+",85
+"P25","CID4040__Endothelial","CID4040","Endothelial","ER+",218
+"P25","CID4066__Endothelial","CID4066","Endothelial","HER2+",535
+"P25","CID4067__Endothelial","CID4067","Endothelial","ER+",186
+"P25","CID44041__Endothelial","CID44041","Endothelial","TNBC",148
+"P25","CID4465__Endothelial","CID4465","Endothelial","TNBC",294
+"P25","CID4471__Endothelial","CID4471","Endothelial","ER+",2778
+"P25","CID4513__Endothelial","CID4513","Endothelial","TNBC",162
+"P25","CID4535__Endothelial","CID4535","Endothelial","ER+",219
+"P25","CID3838__PVL","CID3838","PVL","HER2+",158
+"P25","CID3946__PVL","CID3946","PVL","TNBC",248
+"P25","CID3948__PVL","CID3948","PVL","ER+",62
+"P25","CID4040__PVL","CID4040","PVL","ER+",443
+"P25","CID4066__PVL","CID4066","PVL","HER2+",630
+"P25","CID4067__PVL","CID4067","PVL","ER+",83
+"P25","CID44041__PVL","CID44041","PVL","TNBC",128
+"P25","CID4465__PVL","CID4465","PVL","TNBC",317
+"P25","CID4471__PVL","CID4471","PVL","ER+",1285
+"P25","CID4513__PVL","CID4513","PVL","TNBC",82
+"P25","CID4535__PVL","CID4535","PVL","ER+",592
+"P26","CID3838__Endothelial","CID3838","Endothelial","HER2+",99
+"P26","CID3946__Endothelial","CID3946","Endothelial","TNBC",110
+"P26","CID3948__Endothelial","CID3948","Endothelial","ER+",85
+"P26","CID3963__Endothelial","CID3963","Endothelial","TNBC",102
+"P26","CID4040__Endothelial","CID4040","Endothelial","ER+",218
+"P26","CID4066__Endothelial","CID4066","Endothelial","HER2+",535
+"P26","CID4067__Endothelial","CID4067","Endothelial","ER+",186
+"P26","CID44041__Endothelial","CID44041","Endothelial","TNBC",148
+"P26","CID4461__Endothelial","CID4461","Endothelial","ER+",182
+"P26","CID4463__Endothelial","CID4463","Endothelial","ER+",79
+"P26","CID4465__Endothelial","CID4465","Endothelial","TNBC",294
+"P26","CID4471__Endothelial","CID4471","Endothelial","ER+",2778
+"P26","CID4513__Endothelial","CID4513","Endothelial","TNBC",162
+"P26","CID4535__Endothelial","CID4535","Endothelial","ER+",219
+"P26","CID3838__T-cells","CID3838","T-cells","HER2+",1351
+"P26","CID3946__T-cells","CID3946","T-cells","TNBC",92
+"P26","CID3948__T-cells","CID3948","T-cells","ER+",1465
+"P26","CID3963__T-cells","CID3963","T-cells","TNBC",2672
+"P26","CID4040__T-cells","CID4040","T-cells","ER+",1512
+"P26","CID4066__T-cells","CID4066","T-cells","HER2+",2171
+"P26","CID4067__T-cells","CID4067","T-cells","ER+",689
+"P26","CID44041__T-cells","CID44041","T-cells","TNBC",742
+"P26","CID4461__T-cells","CID4461","T-cells","ER+",68
+"P26","CID4463__T-cells","CID4463","T-cells","ER+",217
+"P26","CID4465__T-cells","CID4465","T-cells","TNBC",116
+"P26","CID4471__T-cells","CID4471","T-cells","ER+",641
+"P26","CID4513__T-cells","CID4513","T-cells","TNBC",1466
+"P26","CID4535__T-cells","CID4535","T-cells","ER+",396
+"P28","CID3838__Myeloid","CID3838","Myeloid","HER2+",444
+"P28","CID3948__Myeloid","CID3948","Myeloid","ER+",122
+"P28","CID4040__Myeloid","CID4040","Myeloid","ER+",50
+"P28","CID4465__Myeloid","CID4465","Myeloid","TNBC",181
+"P28","CID4471__Myeloid","CID4471","Myeloid","ER+",285
+"P28","CID44991__Myeloid","CID44991","Myeloid","TNBC",206
+"P28","CID4535__Myeloid","CID4535","Myeloid","ER+",255
+"P28","CID3838__Plasmablasts","CID3838","Plasmablasts","HER2+",51
+"P28","CID3948__Plasmablasts","CID3948","Plasmablasts","ER+",232
+"P28","CID4040__Plasmablasts","CID4040","Plasmablasts","ER+",74
+"P28","CID4465__Plasmablasts","CID4465","Plasmablasts","TNBC",110
+"P28","CID4471__Plasmablasts","CID4471","Plasmablasts","ER+",51
+"P28","CID44991__Plasmablasts","CID44991","Plasmablasts","TNBC",1453
+"P28","CID4535__Plasmablasts","CID4535","Plasmablasts","ER+",96
+"P29","CID3838__Myeloid","CID3838","Myeloid","HER2+",444
+"P29","CID3946__Myeloid","CID3946","Myeloid","TNBC",157
+"P29","CID3948__Myeloid","CID3948","Myeloid","ER+",122
+"P29","CID4040__Myeloid","CID4040","Myeloid","ER+",50
+"P29","CID4066__Myeloid","CID4066","Myeloid","HER2+",221
+"P29","CID4067__Myeloid","CID4067","Myeloid","ER+",266
+"P29","CID44041__Myeloid","CID44041","Myeloid","TNBC",105
+"P29","CID4465__Myeloid","CID4465","Myeloid","TNBC",181
+"P29","CID4471__Myeloid","CID4471","Myeloid","ER+",285
+"P29","CID4513__Myeloid","CID4513","Myeloid","TNBC",2795
+"P29","CID4535__Myeloid","CID4535","Myeloid","ER+",255
+"P29","CID3838__PVL","CID3838","PVL","HER2+",158
+"P29","CID3946__PVL","CID3946","PVL","TNBC",248
+"P29","CID3948__PVL","CID3948","PVL","ER+",62
+"P29","CID4040__PVL","CID4040","PVL","ER+",443
+"P29","CID4066__PVL","CID4066","PVL","HER2+",630
+"P29","CID4067__PVL","CID4067","PVL","ER+",83
+"P29","CID44041__PVL","CID44041","PVL","TNBC",128
+"P29","CID4465__PVL","CID4465","PVL","TNBC",317
+"P29","CID4471__PVL","CID4471","PVL","ER+",1285
+"P29","CID4513__PVL","CID4513","PVL","TNBC",82
+"P29","CID4535__PVL","CID4535","PVL","ER+",592
+"P30","CID3838__Myeloid","CID3838","Myeloid","HER2+",444
+"P30","CID3946__Myeloid","CID3946","Myeloid","TNBC",157
+"P30","CID3948__Myeloid","CID3948","Myeloid","ER+",122
+"P30","CID3963__Myeloid","CID3963","Myeloid","TNBC",479
+"P30","CID4040__Myeloid","CID4040","Myeloid","ER+",50
+"P30","CID4066__Myeloid","CID4066","Myeloid","HER2+",221
+"P30","CID4067__Myeloid","CID4067","Myeloid","ER+",266
+"P30","CID44041__Myeloid","CID44041","Myeloid","TNBC",105
+"P30","CID4461__Myeloid","CID4461","Myeloid","ER+",53
+"P30","CID4463__Myeloid","CID4463","Myeloid","ER+",101
+"P30","CID4465__Myeloid","CID4465","Myeloid","TNBC",181
+"P30","CID4471__Myeloid","CID4471","Myeloid","ER+",285
+"P30","CID44991__Myeloid","CID44991","Myeloid","TNBC",206
+"P30","CID4513__Myeloid","CID4513","Myeloid","TNBC",2795
+"P30","CID45171__Myeloid","CID45171","Myeloid","HER2+",172
+"P30","CID4523__Myeloid","CID4523","Myeloid","TNBC",355
+"P30","CID4535__Myeloid","CID4535","Myeloid","ER+",255
+"P30","CID3838__T-cells","CID3838","T-cells","HER2+",1351
+"P30","CID3946__T-cells","CID3946","T-cells","TNBC",92
+"P30","CID3948__T-cells","CID3948","T-cells","ER+",1465
+"P30","CID3963__T-cells","CID3963","T-cells","TNBC",2672
+"P30","CID4040__T-cells","CID4040","T-cells","ER+",1512
+"P30","CID4066__T-cells","CID4066","T-cells","HER2+",2171
+"P30","CID4067__T-cells","CID4067","T-cells","ER+",689
+"P30","CID44041__T-cells","CID44041","T-cells","TNBC",742
+"P30","CID4461__T-cells","CID4461","T-cells","ER+",68
+"P30","CID4463__T-cells","CID4463","T-cells","ER+",217
+"P30","CID4465__T-cells","CID4465","T-cells","TNBC",116
+"P30","CID4471__T-cells","CID4471","T-cells","ER+",641
+"P30","CID44991__T-cells","CID44991","T-cells","TNBC",902
+"P30","CID4513__T-cells","CID4513","T-cells","TNBC",1466
+"P30","CID45171__T-cells","CID45171","T-cells","HER2+",1346
+"P30","CID4523__T-cells","CID4523","T-cells","TNBC",177
+"P30","CID4535__T-cells","CID4535","T-cells","ER+",396
+"P34","CID3838__Plasmablasts","CID3838","Plasmablasts","HER2+",51
+"P34","CID3948__Plasmablasts","CID3948","Plasmablasts","ER+",232
+"P34","CID4040__Plasmablasts","CID4040","Plasmablasts","ER+",74
+"P34","CID4465__Plasmablasts","CID4465","Plasmablasts","TNBC",110
+"P34","CID4471__Plasmablasts","CID4471","Plasmablasts","ER+",51
+"P34","CID4535__Plasmablasts","CID4535","Plasmablasts","ER+",96
+"P34","CID3838__PVL","CID3838","PVL","HER2+",158
+"P34","CID3948__PVL","CID3948","PVL","ER+",62
+"P34","CID4040__PVL","CID4040","PVL","ER+",443
+"P34","CID4465__PVL","CID4465","PVL","TNBC",317
+"P34","CID4471__PVL","CID4471","PVL","ER+",1285
+"P34","CID4535__PVL","CID4535","PVL","ER+",592
+"P35","CID3838__Plasmablasts","CID3838","Plasmablasts","HER2+",51
+"P35","CID3948__Plasmablasts","CID3948","Plasmablasts","ER+",232
+"P35","CID4040__Plasmablasts","CID4040","Plasmablasts","ER+",74
+"P35","CID4465__Plasmablasts","CID4465","Plasmablasts","TNBC",110
+"P35","CID4471__Plasmablasts","CID4471","Plasmablasts","ER+",51
+"P35","CID44991__Plasmablasts","CID44991","Plasmablasts","TNBC",1453
+"P35","CID4535__Plasmablasts","CID4535","Plasmablasts","ER+",96
+"P35","CID3838__T-cells","CID3838","T-cells","HER2+",1351
+"P35","CID3948__T-cells","CID3948","T-cells","ER+",1465
+"P35","CID4040__T-cells","CID4040","T-cells","ER+",1512
+"P35","CID4465__T-cells","CID4465","T-cells","TNBC",116
+"P35","CID4471__T-cells","CID4471","T-cells","ER+",641
+"P35","CID44991__T-cells","CID44991","T-cells","TNBC",902
+"P35","CID4535__T-cells","CID4535","T-cells","ER+",396
+"P36","CID3838__PVL","CID3838","PVL","HER2+",158
+"P36","CID3946__PVL","CID3946","PVL","TNBC",248
+"P36","CID3948__PVL","CID3948","PVL","ER+",62
+"P36","CID4040__PVL","CID4040","PVL","ER+",443
+"P36","CID4066__PVL","CID4066","PVL","HER2+",630
+"P36","CID4067__PVL","CID4067","PVL","ER+",83
+"P36","CID44041__PVL","CID44041","PVL","TNBC",128
+"P36","CID4465__PVL","CID4465","PVL","TNBC",317
+"P36","CID4471__PVL","CID4471","PVL","ER+",1285
+"P36","CID4513__PVL","CID4513","PVL","TNBC",82
+"P36","CID4535__PVL","CID4535","PVL","ER+",592
+"P36","CID3838__T-cells","CID3838","T-cells","HER2+",1351
+"P36","CID3946__T-cells","CID3946","T-cells","TNBC",92
+"P36","CID3948__T-cells","CID3948","T-cells","ER+",1465
+"P36","CID4040__T-cells","CID4040","T-cells","ER+",1512
+"P36","CID4066__T-cells","CID4066","T-cells","HER2+",2171
+"P36","CID4067__T-cells","CID4067","T-cells","ER+",689
+"P36","CID44041__T-cells","CID44041","T-cells","TNBC",742
+"P36","CID4465__T-cells","CID4465","T-cells","TNBC",116
+"P36","CID4471__T-cells","CID4471","T-cells","ER+",641
+"P36","CID4513__T-cells","CID4513","T-cells","TNBC",1466
+"P36","CID4535__T-cells","CID4535","T-cells","ER+",396

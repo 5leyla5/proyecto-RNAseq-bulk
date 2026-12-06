@@ -1,0 +1,2 @@
+"comparison_id","tipo_A","tipo_B","n_donantes","genes_originales","genes_prefiltrados","genes_con_padj","genes_sin_padj","genes_FDR_lt005","genes_mayor_A","genes_mayor_B","genes_no_convergentes","fit_type_real","estado"
+"P15","CAFs","T-cells",10,29733,13789,13789,0,8555,3219,2513,0,"parametric","OK"

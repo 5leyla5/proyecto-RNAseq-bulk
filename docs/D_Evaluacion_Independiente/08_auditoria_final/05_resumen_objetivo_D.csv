@@ -1,0 +1,17 @@
+"indicador","valor"
+"Donantes_TRAIN",18
+"Donantes_TEST",8
+"Mezclas_totales",248
+"Mezclas_simuladas",240
+"Mezclas_naturales",8
+"Predicciones_evaluadas",6696
+"MAE_MuSiC_pp",7.81095862664386
+"MAE_Basal_pp",8.44866424778143
+"MAE_NNLS_pp",9.84029696741085
+"Delta_MAE_pp",-0.63770562113757
+"IC95_inferior_pp",-1.91411517125864
+"IC95_superior_pp",0.982143918718936
+"Donantes_favorables_MuSiC",6
+"Remuestreos_bootstrap",10000
+"Figuras_PNG",13
+"Figuras_PDF",13

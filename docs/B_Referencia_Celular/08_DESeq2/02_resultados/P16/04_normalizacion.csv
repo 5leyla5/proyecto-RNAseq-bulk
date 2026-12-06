@@ -1,0 +1,21 @@
+"profile_id","Patient","celltype_major","n_cells","total_UMI","size_factor"
+"CID3948__Cancer Epithelial","CID3948","Cancer Epithelial",261,2339114,1.09750902589661
+"CID3963__Cancer Epithelial","CID3963","Cancer Epithelial",222,2853046,1.15790242829424
+"CID4066__Cancer Epithelial","CID4066","Cancer Epithelial",521,9781665,4.76855475769667
+"CID4067__Cancer Epithelial","CID4067","Cancer Epithelial",2352,11260042,6.4961093179635
+"CID4461__Cancer Epithelial","CID4461","Cancer Epithelial",207,491668,0.318679057633371
+"CID4463__Cancer Epithelial","CID4463","Cancer Epithelial",659,7556646,4.15506610072259
+"CID4465__Cancer Epithelial","CID4465","Cancer Epithelial",124,343481,0.227124015488424
+"CID4471__Cancer Epithelial","CID4471","Cancer Epithelial",212,2680361,1.33820506349464
+"CID4513__Cancer Epithelial","CID4513","Cancer Epithelial",1058,19077740,9.75403569594083
+"CID4535__Cancer Epithelial","CID4535","Cancer Epithelial",2223,44760176,17.331580014776
+"CID3948__Endothelial","CID3948","Endothelial",85,160120,0.122325882816066
+"CID3963__Endothelial","CID3963","Endothelial",102,372396,0.249125436032211
+"CID4066__Endothelial","CID4066","Endothelial",535,2223245,1.2529095441221
+"CID4067__Endothelial","CID4067","Endothelial",186,422456,0.255709535311749
+"CID4461__Endothelial","CID4461","Endothelial",182,115109,0.101624859813757
+"CID4463__Endothelial","CID4463","Endothelial",79,332367,0.191904143740916
+"CID4465__Endothelial","CID4465","Endothelial",294,356223,0.242061653473717
+"CID4471__Endothelial","CID4471","Endothelial",2778,21267739,10.6149554211176
+"CID4513__Endothelial","CID4513","Endothelial",162,1981954,1.15670206980088
+"CID4535__Endothelial","CID4535","Endothelial",219,1227612,0.65976167626102

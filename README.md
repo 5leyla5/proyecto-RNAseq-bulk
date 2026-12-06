@@ -4,7 +4,7 @@
 
 **Responsable:** Leyla Victoria Saavedra Quinteros\
 **Programa:** Magíster en Informática Médica, Universidad de Chile\
-**Actualización:** 4 de diciembre de 2026
+**Actualización:** 5 de diciembre de 2026
 
 ## 1. Documentos principales
 
@@ -26,7 +26,7 @@
 
 Un método de deconvolución construido a partir de donantes de entrenamiento obtendrá menor error absoluto medio (MAE) en pseudobulk de donantes reservados que un comparador basal que prediga la composición promedio del entrenamiento.
 
-La hipótesis permanece pendiente de contrastación en el conjunto TEST (objetivo D).
+La hipótesis recibió apoyo descriptivo en TEST, aunque el contraste bootstrap por donante resultó inconcluso respecto de la superioridad de MuSiC.
 
 ## 3. Fuentes de datos
 
@@ -52,7 +52,7 @@ La hipótesis permanece pendiente de contrastación en el conjunto TEST (objetiv
 | A | QC, normalización, PCA, UMAP y caracterización celular | Completado |
 | B | Partición por donante, referencia y validación interna | Completado |
 | C | Pseudobulk TEST y aplicación de métodos congelados | Completado |
-| D | Evaluación cuantitativa independiente | Pendiente |
+| D | Evaluación cuantitativa independiente | Completado |
 | E | Aplicación exploratoria a TCGA-BRCA | Preparación y QC completados |
 | F | Discusión crítica y limitaciones | Pendiente |
 
@@ -127,11 +127,69 @@ Estos resultados corresponden exclusivamente a validación interna. No demuestra
 - 6.696 predicciones consolidadas de proporciones celulares.
 - Sin ajuste de los métodos utilizando resultados TEST.
 
-Las predicciones están disponibles; su evaluación cuantitativa independiente corresponde al objetivo D.
+Las 6.696 predicciones fueron evaluadas en el objetivo D sin reajustar los métodos ni las referencias.
 
 [Resultados del objetivo C](docs/C_Pseudobulk_Deconvolucion/).
 
 [Predicciones consolidadas](docs/C_Pseudobulk_Deconvolucion/06_predicciones_consolidadas/01_predicciones_TEST_consolidadas.csv).
+
+### D. Evaluación cuantitativa independiente
+
+Se evaluaron 248 mezclas pseudobulk de ocho donantes TEST independientes: 240 simuladas y ocho naturales.
+
+La referencia primaria corresponde a proporciones por número de células. La fracción UMI se evaluó de manera complementaria.
+
+#### Resultados principales: mezclas simuladas
+
+| Método | MAE (pp) | RMSE (pp) |
+|---|---:|---:|
+| Basal | 8,4487 | 11,9258 |
+| NNLS | 9,8403 | 16,8169 |
+| MuSiC | 7,8110 | 12,3355 |
+
+#### Resultados secundarios: mezclas naturales
+
+| Método | MAE (pp) | RMSE (pp) |
+|---|---:|---:|
+| Basal | 8,8282 | 13,6212 |
+| NNLS | 9,2892 | 17,3736 |
+| MuSiC | 6,6186 | 10,8523 |
+
+#### Contraste de hipótesis
+
+- Reducción relativa del MAE de MuSiC frente al basal: 7,55%.
+- Diferencia media pareada: -0,6377 puntos porcentuales.
+- IC95% bootstrap: [-1,9141; 0,9821] puntos porcentuales.
+- 10.000 remuestreos pareados a nivel de donante.
+- Seis de ocho donantes presentaron menor MAE con MuSiC.
+
+La hipótesis recibe apoyo descriptivo, pero el resultado es inconcluso respecto de la superioridad de MuSiC. El intervalo incluye cero y no demuestra equivalencia entre métodos.
+
+#### Hallazgos y limitaciones
+
+- MuSiC obtiene menor MAE en tres de cuatro escenarios.
+- MuSiC obtiene menor MAE en cinco de nueve tipos celulares.
+- El basal presenta menor RMSE global en mezclas simuladas.
+- B-cells presenta un sesgo de +21,46 pp con MuSiC.
+- B-cells representa el 57,34% del error cuadrático de MuSiC.
+- En 30 mezclas simuladas de un único donante sin B-cells observadas, MuSiC estima una proporción media de 34,41%.
+- Se observaron diferencias relevantes entre fracción celular y fracción UMI.
+- Las mezclas repetidas no se consideran réplicas biológicas independientes.
+- No se modificaron referencias ni predicciones utilizando TEST.
+
+[Protocolo metodológico](docs/D_Evaluacion_Independiente/01_protocolo/03_protocolo_metodologico.md).
+
+[Resultados del objetivo D](docs/D_Evaluacion_Independiente/).
+
+[Conclusiones científicas](docs/D_Evaluacion_Independiente/07_figuras_conclusiones/04_conclusiones_objetivo_D.md).
+
+[Auditoría final D08](docs/D_Evaluacion_Independiente/08_auditoria_final/).
+
+![Evaluación independiente](figures/D_Evaluacion_Independiente/07_figuras_conclusiones/01_metricas_globales.png)
+
+![Contraste primario e intervalo bootstrap](figures/D_Evaluacion_Independiente/06_bootstrap_donantes/03_contraste_IC95.png)
+
+![MAE por tipo celular](figures/D_Evaluacion_Independiente/07_figuras_conclusiones/02_heatmap_MAE_tipo.png)
 
 ### E. Preparación y QC de TCGA-BRCA
 
@@ -250,7 +308,7 @@ La prueba utiliza el entorno Windows previamente instalado. No equivale a restau
 
 ### D. Evaluación independiente
 
-Calcular MAE, RMSE, sesgo y errores por método, tipo celular, escenario y donante. Evaluar tipos celulares ausentes y comparar contra el basal sin reajustar configuraciones utilizando TEST.
+Completado. Se calcularon métricas globales y desagregadas, correlaciones, errores en poblaciones ausentes e intervalos bootstrap pareados por donante. Los resultados se encuentran auditados en D08.
 
 ### E. Aplicación bulk real
 
@@ -272,8 +330,8 @@ La metodología y las referencias específicas de cada etapa se encuentran en su
 
 ## 10. Alcance de la entrega
 
-El presente repositorio documenta el análisis preliminar de la Entrega Parcial 2.
+El presente repositorio conserva la Entrega Parcial 2 y documenta adicionalmente la evaluación independiente completa del objetivo D.
 
-Los resultados internos de selección de métodos no sustituyen la evaluación independiente TEST. La aplicación de los métodos a TCGA-BRCA y las asociaciones clínicas todavía no se han ejecutado.
+La evaluación independiente TEST fue completada sin reajustar los métodos. La aplicación de la deconvolución a TCGA-BRCA y las asociaciones clínicas o moleculares todavía no se han ejecutado.
 
 El historial de decisiones, resultados anteriores y procedimientos detallados se conserva en [HISTORIAL_Y_TRAZABILIDAD.md](docs/HISTORIAL_Y_TRAZABILIDAD.md).

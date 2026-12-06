@@ -1,0 +1,11 @@
+"indicador","valor"
+"Donantes_TRAIN",18
+"Donantes_TEST",8
+"Solapamiento_TRAIN_TEST",0
+"Tipos_celulares",9
+"Mezclas_naturales",8
+"Mezclas_simuladas",240
+"Mezclas_totales",248
+"Predicciones",6696
+"Proporciones_verdaderas",2232
+"Metricas_error_calculadas",0

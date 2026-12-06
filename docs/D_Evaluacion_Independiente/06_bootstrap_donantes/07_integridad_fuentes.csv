@@ -1,0 +1,6 @@
+"fuente","archivo","md5_antes","md5_despues","intacto"
+"protocolo","docs/D_Evaluacion_Independiente/01_protocolo/02_protocolo_congelado.rds","9bdd1cdc39b881f2404905234a489507","9bdd1cdc39b881f2404905234a489507",TRUE
+"metricas_donante","docs/D_Evaluacion_Independiente/03_metricas_globales/02_metricas_por_donante.csv","824afcd6522e44d423a9fa1316cde8ec","824afcd6522e44d423a9fa1316cde8ec",TRUE
+"contraste_D03","docs/D_Evaluacion_Independiente/03_metricas_globales/03_contraste_primario_descriptivo.csv","d5b4a004014f18ea273a982ff1eb5b33","d5b4a004014f18ea273a982ff1eb5b33",TRUE
+"contraste_D04","docs/D_Evaluacion_Independiente/04_evaluacion_desagregada/07_contraste_pareado_donante.csv","0acd6c533bac13aa4c84e8063b80b4ea","0acd6c533bac13aa4c84e8063b80b4ea",TRUE
+"control_D05","docs/D_Evaluacion_Independiente/05_correlaciones_ausencias/D05_OK.txt","7a0d1fb2ffeec068ffb1e602908b3e63","7a0d1fb2ffeec068ffb1e602908b3e63",TRUE

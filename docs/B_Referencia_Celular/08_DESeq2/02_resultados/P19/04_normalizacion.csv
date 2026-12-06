@@ -1,0 +1,11 @@
+"profile_id","Patient","celltype_major","n_cells","total_UMI","size_factor"
+"CID3948__Cancer Epithelial","CID3948","Cancer Epithelial",261,2339114,1.55914451136382
+"CID4465__Cancer Epithelial","CID4465","Cancer Epithelial",124,343481,0.284666286317179
+"CID4471__Cancer Epithelial","CID4471","Cancer Epithelial",212,2680361,1.97042504788772
+"CID44991__Cancer Epithelial","CID44991","Cancer Epithelial",4018,39502275,29.9553333199604
+"CID4535__Cancer Epithelial","CID4535","Cancer Epithelial",2223,44760176,25.4001146665134
+"CID3948__Plasmablasts","CID3948","Plasmablasts",232,796867,0.192607352855318
+"CID4465__Plasmablasts","CID4465","Plasmablasts",110,349629,0.0752740123218409
+"CID4471__Plasmablasts","CID4471","Plasmablasts",51,747601,0.186501060643465
+"CID44991__Plasmablasts","CID44991","Plasmablasts",1453,9684550,1.79477634496011
+"CID4535__Plasmablasts","CID4535","Plasmablasts",96,1433118,0.309669383613745

@@ -1,0 +1,2 @@
+"comparison_id","tipo_A","tipo_B","n_donantes","genes_originales","genes_prefiltrados","genes_con_padj","genes_sin_padj","genes_FDR_lt005","genes_mayor_A","genes_mayor_B","genes_no_convergentes","fit_type_real","estado"
+"P02","B-cells","Cancer Epithelial",7,29733,13915,10947,2968,3962,960,2776,0,"parametric","OK"

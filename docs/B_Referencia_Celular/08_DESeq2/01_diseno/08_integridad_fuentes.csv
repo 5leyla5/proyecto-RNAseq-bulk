@@ -1,0 +1,4 @@
+"archivo","md5_antes","md5_despues","intacto"
+"data/processed/GSE176078/B/04_perfiles/01_conteos_agregados.rds","de354d5d3ee4483f2125d5f8e47cf7c5","de354d5d3ee4483f2125d5f8e47cf7c5",TRUE
+"data/processed/GSE176078/B/04_perfiles/04_metadata_perfiles.rds","a35491f12fe771cc0d269390cb5dd22c","a35491f12fe771cc0d269390cb5dd22c",TRUE
+"data/processed/GSE176078/B/06_referencias_definitivas/01_referencias_congeladas.rds","efc045af80485c84410984012fe35fdc","efc045af80485c84410984012fe35fdc",TRUE

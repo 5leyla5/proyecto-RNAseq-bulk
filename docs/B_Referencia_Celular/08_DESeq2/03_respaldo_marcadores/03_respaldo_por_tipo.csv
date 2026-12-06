@@ -1,0 +1,10 @@
+"celltype_major","marcadores","comparaciones_por_marcador","marcadores_evaluables","marcadores_respaldo_alguno","marcadores_respaldo_todos","marcadores_con_contradiccion","contrastes_respaldo","contrastes_elegibles","porcentaje_respaldo"
+"B-cells",50,7,50,50,35,0,333,350,95.1428571428571
+"CAFs",50,7,50,50,44,0,344,350,98.2857142857143
+"Cancer Epithelial",50,7,50,46,23,2,261,350,74.5714285714286
+"Endothelial",50,7,50,50,46,0,344,350,98.2857142857143
+"Myeloid",50,7,50,50,50,0,350,350,100
+"Normal Epithelial",50,0,0,0,0,0,0,0,NA
+"Plasmablasts",50,7,50,50,37,0,323,350,92.2857142857143
+"PVL",50,7,50,50,46,0,345,350,98.5714285714286
+"T-cells",50,7,50,50,45,0,345,350,98.5714285714286

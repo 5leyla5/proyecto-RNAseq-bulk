@@ -1,0 +1,73 @@
+"celltype_major","tipo_comparador","n_donantes","elegible","marcadores","respaldo","porcentaje"
+"CAFs","B-cells",6,TRUE,50,49,98
+"Cancer Epithelial","B-cells",7,TRUE,50,41,82
+"Endothelial","B-cells",6,TRUE,50,48,96
+"Myeloid","B-cells",8,TRUE,50,50,100
+"Normal Epithelial","B-cells",2,FALSE,50,0,NA
+"Plasmablasts","B-cells",5,TRUE,50,43,86
+"PVL","B-cells",6,TRUE,50,49,98
+"T-cells","B-cells",9,TRUE,50,49,98
+"B-cells","CAFs",6,TRUE,50,50,100
+"Cancer Epithelial","CAFs",6,TRUE,50,37,74
+"Endothelial","CAFs",9,TRUE,50,49,98
+"Myeloid","CAFs",10,TRUE,50,50,100
+"Normal Epithelial","CAFs",3,FALSE,50,0,NA
+"Plasmablasts","CAFs",6,TRUE,50,47,94
+"PVL","CAFs",9,TRUE,50,48,96
+"T-cells","CAFs",10,TRUE,50,50,100
+"B-cells","Cancer Epithelial",7,TRUE,50,49,98
+"CAFs","Cancer Epithelial",6,TRUE,50,50,100
+"Endothelial","Cancer Epithelial",10,TRUE,50,50,100
+"Myeloid","Cancer Epithelial",13,TRUE,50,50,100
+"Normal Epithelial","Cancer Epithelial",2,FALSE,50,0,NA
+"Plasmablasts","Cancer Epithelial",5,TRUE,50,50,100
+"PVL","Cancer Epithelial",7,TRUE,50,50,100
+"T-cells","Cancer Epithelial",14,TRUE,50,50,100
+"B-cells","Endothelial",6,TRUE,50,50,100
+"CAFs","Endothelial",9,TRUE,50,50,100
+"Cancer Epithelial","Endothelial",10,TRUE,50,42,84
+"Myeloid","Endothelial",14,TRUE,50,50,100
+"Normal Epithelial","Endothelial",3,FALSE,50,0,NA
+"Plasmablasts","Endothelial",6,TRUE,50,42,84
+"PVL","Endothelial",11,TRUE,50,50,100
+"T-cells","Endothelial",14,TRUE,50,50,100
+"B-cells","Myeloid",8,TRUE,50,47,94
+"CAFs","Myeloid",10,TRUE,50,48,96
+"Cancer Epithelial","Myeloid",13,TRUE,50,37,74
+"Endothelial","Myeloid",14,TRUE,50,50,100
+"Normal Epithelial","Myeloid",3,FALSE,50,0,NA
+"Plasmablasts","Myeloid",7,TRUE,50,50,100
+"PVL","Myeloid",11,TRUE,50,50,100
+"T-cells","Myeloid",17,TRUE,50,48,96
+"B-cells","Normal Epithelial",2,FALSE,50,0,NA
+"CAFs","Normal Epithelial",3,FALSE,50,0,NA
+"Cancer Epithelial","Normal Epithelial",2,FALSE,50,0,NA
+"Endothelial","Normal Epithelial",3,FALSE,50,0,NA
+"Myeloid","Normal Epithelial",3,FALSE,50,0,NA
+"Plasmablasts","Normal Epithelial",1,FALSE,50,0,NA
+"PVL","Normal Epithelial",3,FALSE,50,0,NA
+"T-cells","Normal Epithelial",3,FALSE,50,0,NA
+"B-cells","Plasmablasts",5,TRUE,50,39,78
+"CAFs","Plasmablasts",6,TRUE,50,49,98
+"Cancer Epithelial","Plasmablasts",5,TRUE,50,27,54
+"Endothelial","Plasmablasts",6,TRUE,50,48,96
+"Myeloid","Plasmablasts",7,TRUE,50,50,100
+"Normal Epithelial","Plasmablasts",1,FALSE,50,0,NA
+"PVL","Plasmablasts",6,TRUE,50,50,100
+"T-cells","Plasmablasts",7,TRUE,50,48,96
+"B-cells","PVL",6,TRUE,50,50,100
+"CAFs","PVL",9,TRUE,50,48,96
+"Cancer Epithelial","PVL",7,TRUE,50,39,78
+"Endothelial","PVL",11,TRUE,50,50,100
+"Myeloid","PVL",11,TRUE,50,50,100
+"Normal Epithelial","PVL",3,FALSE,50,0,NA
+"Plasmablasts","PVL",6,TRUE,50,41,82
+"T-cells","PVL",11,TRUE,50,50,100
+"B-cells","T-cells",9,TRUE,50,48,96
+"CAFs","T-cells",10,TRUE,50,50,100
+"Cancer Epithelial","T-cells",14,TRUE,50,38,76
+"Endothelial","T-cells",14,TRUE,50,49,98
+"Myeloid","T-cells",17,TRUE,50,50,100
+"Normal Epithelial","T-cells",3,FALSE,50,0,NA
+"Plasmablasts","T-cells",7,TRUE,50,50,100
+"PVL","T-cells",11,TRUE,50,48,96

@@ -1,0 +1,7 @@
+"fuente","archivo","md5_antes","md5_despues","intacto"
+"predicciones","docs/C_Pseudobulk_Deconvolucion/06_predicciones_consolidadas/01_predicciones_TEST_consolidadas.csv","16febefbc128b4bd7328cf8199f50243","16febefbc128b4bd7328cf8199f50243",TRUE
+"protocolo","docs/D_Evaluacion_Independiente/01_protocolo/02_protocolo_congelado.rds","9bdd1cdc39b881f2404905234a489507","9bdd1cdc39b881f2404905234a489507",TRUE
+"integridad_D01","docs/D_Evaluacion_Independiente/01_protocolo/04_integridad_fuentes.csv","a1379bda7a81c77884d4b47f1ced58ca","a1379bda7a81c77884d4b47f1ced58ca",TRUE
+"fracciones","docs/D_Evaluacion_Independiente/02_fraccion_UMI/01_fracciones_celular_UMI.csv","754b18e24f71ae53d57fb055dc98493a","754b18e24f71ae53d57fb055dc98493a",TRUE
+"controles_D01","docs/D_Evaluacion_Independiente/01_protocolo/D01_OK.txt","7a0d1fb2ffeec068ffb1e602908b3e63","7a0d1fb2ffeec068ffb1e602908b3e63",TRUE
+"controles_D02","docs/D_Evaluacion_Independiente/02_fraccion_UMI/D02_OK.txt","7a0d1fb2ffeec068ffb1e602908b3e63","7a0d1fb2ffeec068ffb1e602908b3e63",TRUE

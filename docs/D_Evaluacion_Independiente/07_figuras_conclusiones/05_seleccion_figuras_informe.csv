@@ -1,0 +1,7 @@
+"prioridad","contenido","archivo"
+"Principal","Comparacion global MAE y RMSE","figures/D_Evaluacion_Independiente/07_figuras_conclusiones/01_metricas_globales.png"
+"Principal","Contraste primario e IC95","figures/D_Evaluacion_Independiente/06_bootstrap_donantes/03_contraste_IC95.png"
+"Principal","MAE por tipo celular","figures/D_Evaluacion_Independiente/07_figuras_conclusiones/02_heatmap_MAE_tipo.png"
+"Complementaria","Observado versus estimado","figures/D_Evaluacion_Independiente/07_figuras_conclusiones/03_observado_vs_estimado.png"
+"Complementaria","Sesgo por tipo celular","figures/D_Evaluacion_Independiente/07_figuras_conclusiones/04_sesgo_tipo.png"
+"Complementaria","Estimaciones en ausencias","figures/D_Evaluacion_Independiente/07_figuras_conclusiones/05_estimaciones_en_ausencias.png"

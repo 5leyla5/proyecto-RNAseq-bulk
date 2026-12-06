@@ -1,0 +1,2 @@
+"comparison_id","tipo_A","tipo_B","n_donantes","genes_originales","genes_prefiltrados","genes_con_padj","genes_sin_padj","genes_FDR_lt005","genes_mayor_A","genes_mayor_B","genes_no_convergentes","fit_type_real","estado"
+"P11","CAFs","Myeloid",10,29733,13351,13351,0,7251,2735,2228,0,"parametric","OK"

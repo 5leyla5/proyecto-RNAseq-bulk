@@ -1,0 +1,6 @@
+"fuente","archivo","md5_antes","md5_despues","intacto"
+"datos","docs/D_Evaluacion_Independiente/03_metricas_globales/05_predicciones_con_errores.csv","59cbdf4476a6a617135598a0736ab5eb","59cbdf4476a6a617135598a0736ab5eb",TRUE
+"metricas_globales","docs/D_Evaluacion_Independiente/03_metricas_globales/01_metricas_globales.csv","e8a4750602bcf4531c292af9c023a794","e8a4750602bcf4531c292af9c023a794",TRUE
+"metricas_donante","docs/D_Evaluacion_Independiente/03_metricas_globales/02_metricas_por_donante.csv","824afcd6522e44d423a9fa1316cde8ec","824afcd6522e44d423a9fa1316cde8ec",TRUE
+"protocolo","docs/D_Evaluacion_Independiente/01_protocolo/02_protocolo_congelado.rds","9bdd1cdc39b881f2404905234a489507","9bdd1cdc39b881f2404905234a489507",TRUE
+"control_D03","docs/D_Evaluacion_Independiente/03_metricas_globales/D03_OK.txt","7a0d1fb2ffeec068ffb1e602908b3e63","7a0d1fb2ffeec068ffb1e602908b3e63",TRUE

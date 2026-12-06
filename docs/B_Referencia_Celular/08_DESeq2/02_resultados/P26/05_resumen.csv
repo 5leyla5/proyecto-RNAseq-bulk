@@ -1,0 +1,2 @@
+"comparison_id","tipo_A","tipo_B","n_donantes","genes_originales","genes_prefiltrados","genes_con_padj","genes_sin_padj","genes_FDR_lt005","genes_mayor_A","genes_mayor_B","genes_no_convergentes","fit_type_real","estado"
+"P26","Endothelial","T-cells",14,29733,13600,13600,0,8379,2884,2318,0,"parametric","OK"

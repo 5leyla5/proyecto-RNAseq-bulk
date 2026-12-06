@@ -1,0 +1,55 @@
+"config_id","evaluacion","celltype_major","n_presentes","n_omisiones_numericas","pct_omisiones_numericas","n_elegibles_1pct","n_omisiones_1pct","pct_omisiones_1pct"
+"BASE","natural","B-cells",7,0,0,6,0,0
+"MuSiC","natural","B-cells",7,0,0,6,0,0
+"U50_S4_N50","natural","B-cells",7,4,57.1428571428571,6,3,50
+"BASE","simulated","B-cells",210,0,0,196,0,0
+"MuSiC","simulated","B-cells",210,2,0.952380952380952,196,4,2.04081632653061
+"U50_S4_N50","simulated","B-cells",210,99,47.1428571428571,196,86,43.8775510204082
+"BASE","natural","CAFs",8,0,0,8,0,0
+"MuSiC","natural","CAFs",8,0,0,8,1,12.5
+"U50_S4_N50","natural","CAFs",8,0,0,8,2,25
+"BASE","simulated","CAFs",240,0,0,232,0,0
+"MuSiC","simulated","CAFs",240,2,0.833333333333333,232,21,9.05172413793103
+"U50_S4_N50","simulated","CAFs",240,17,7.08333333333333,232,47,20.2586206896552
+"BASE","natural","Cancer Epithelial",6,0,0,6,0,0
+"MuSiC","natural","Cancer Epithelial",6,0,0,6,0,0
+"U50_S4_N50","natural","Cancer Epithelial",6,0,0,6,2,33.3333333333333
+"BASE","simulated","Cancer Epithelial",180,0,0,179,0,0
+"MuSiC","simulated","Cancer Epithelial",180,9,5,179,15,8.37988826815642
+"U50_S4_N50","simulated","Cancer Epithelial",180,26,14.4444444444444,179,55,30.7262569832402
+"BASE","natural","Endothelial",8,0,0,8,0,0
+"MuSiC","natural","Endothelial",8,0,0,8,2,25
+"U50_S4_N50","natural","Endothelial",8,1,12.5,8,2,25
+"BASE","simulated","Endothelial",239,0,0,232,0,0
+"MuSiC","simulated","Endothelial",239,4,1.67364016736402,232,29,12.5
+"U50_S4_N50","simulated","Endothelial",239,37,15.4811715481172,232,46,19.8275862068966
+"BASE","natural","Myeloid",8,0,0,8,0,0
+"MuSiC","natural","Myeloid",8,2,25,8,3,37.5
+"U50_S4_N50","natural","Myeloid",8,0,0,8,0,0
+"BASE","simulated","Myeloid",239,0,0,232,0,0
+"MuSiC","simulated","Myeloid",239,39,16.3179916317992,232,45,19.3965517241379
+"U50_S4_N50","simulated","Myeloid",239,6,2.51046025104602,232,5,2.1551724137931
+"BASE","natural","Normal Epithelial",5,0,0,3,0,0
+"MuSiC","natural","Normal Epithelial",5,0,0,3,0,0
+"U50_S4_N50","natural","Normal Epithelial",5,0,0,3,0,0
+"BASE","simulated","Normal Epithelial",149,0,0,133,0,0
+"MuSiC","simulated","Normal Epithelial",149,0,0,133,0,0
+"U50_S4_N50","simulated","Normal Epithelial",149,0,0,133,0,0
+"BASE","natural","Plasmablasts",6,0,0,4,0,0
+"MuSiC","natural","Plasmablasts",6,4,66.6666666666667,4,3,75
+"U50_S4_N50","natural","Plasmablasts",6,2,33.3333333333333,4,3,75
+"BASE","simulated","Plasmablasts",180,0,0,158,0,0
+"MuSiC","simulated","Plasmablasts",180,41,22.7777777777778,158,89,56.3291139240506
+"U50_S4_N50","simulated","Plasmablasts",180,56,31.1111111111111,158,84,53.1645569620253
+"BASE","natural","PVL",8,0,0,7,0,0
+"MuSiC","natural","PVL",8,2,25,7,4,57.1428571428571
+"U50_S4_N50","natural","PVL",8,3,37.5,7,4,57.1428571428571
+"BASE","simulated","PVL",238,0,0,224,0,0
+"MuSiC","simulated","PVL",238,39,16.3865546218487,224,54,24.1071428571429
+"U50_S4_N50","simulated","PVL",238,66,27.7310924369748,224,100,44.6428571428571
+"BASE","natural","T-cells",8,0,0,8,0,0
+"MuSiC","natural","T-cells",8,1,12.5,8,1,12.5
+"U50_S4_N50","natural","T-cells",8,2,25,8,2,25
+"BASE","simulated","T-cells",240,0,0,237,0,0
+"MuSiC","simulated","T-cells",240,33,13.75,237,39,16.4556962025316
+"U50_S4_N50","simulated","T-cells",240,65,27.0833333333333,237,65,27.4261603375527

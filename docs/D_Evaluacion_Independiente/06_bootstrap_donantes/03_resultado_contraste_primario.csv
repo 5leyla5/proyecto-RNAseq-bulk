@@ -1,0 +1,2 @@
+"metodo_principal","comparador","evaluacion","verdad","n_donantes","n_bootstrap","semilla","MAE_MuSiC_pp","MAE_basal_pp","delta_MAE_pp","IC95_inferior_pp","IC95_superior_pp","incluye_cero","error_estandar_bootstrap_pp","donantes_favorables_MuSiC","donantes_favorables_basal","donantes_empatados","interpretacion"
+"MuSiC","BASE","simulated","fraccion_celular",8,10000,20261206,7.81095862664386,8.44866424778143,-0.637705621137571,-1.91411517125864,0.982143918718936,TRUE,0.743361215795517,6,2,0,"Resultado inconcluso respecto de superioridad"

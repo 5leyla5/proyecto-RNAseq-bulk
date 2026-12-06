@@ -1,0 +1,6 @@
+"fuente","archivo","md5_antes","md5_despues","intacto"
+"metadata","data/processed/GSE176078/C/01_test/metadata_test.rds","1b39cdfef0b908460cf0ae2acceceb7a","1b39cdfef0b908460cf0ae2acceceb7a",TRUE
+"mezclas","data/processed/GSE176078/C/02_mezclas/01_mezclas_TEST.rds","de42bdcf6dd001a61195795d98aeb9ba","de42bdcf6dd001a61195795d98aeb9ba",TRUE
+"predicciones","docs/C_Pseudobulk_Deconvolucion/06_predicciones_consolidadas/01_predicciones_TEST_consolidadas.csv","16febefbc128b4bd7328cf8199f50243","16febefbc128b4bd7328cf8199f50243",TRUE
+"protocolo","docs/D_Evaluacion_Independiente/01_protocolo/02_protocolo_congelado.rds","9bdd1cdc39b881f2404905234a489507","9bdd1cdc39b881f2404905234a489507",TRUE
+"controles_D01","docs/D_Evaluacion_Independiente/01_protocolo/D01_OK.txt","7a0d1fb2ffeec068ffb1e602908b3e63","7a0d1fb2ffeec068ffb1e602908b3e63",TRUE

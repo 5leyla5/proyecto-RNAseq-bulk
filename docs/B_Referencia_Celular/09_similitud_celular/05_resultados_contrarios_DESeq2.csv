@@ -1,0 +1,3 @@
+"gene","celltype_major","tipo_comparador","n_donantes_pareados","log2FC_orientado","padj","estado_DESeq2"
+"S100A8","Cancer Epithelial","Myeloid",13,-4.34185871940834,3.60118323312404e-07,"Direccion contraria"
+"S100A9","Cancer Epithelial","Myeloid",13,-4.13782004142225,7.09053356172245e-06,"Direccion contraria"

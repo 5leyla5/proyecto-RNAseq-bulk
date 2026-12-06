@@ -1,0 +1,55 @@
+"config_id","verdad","celltype_major","Pearson_medio","Spearman_medio","n_donantes_Pearson","n_donantes_Spearman","n_donantes_totales"
+"BASE","fraccion_celular","B-cells",NA,NA,0,0,8
+"MuSiC","fraccion_celular","B-cells",0.638091648560544,0.605551724441535,7,7,8
+"U50_S4_N50","fraccion_celular","B-cells",0.279941080907403,0.293672802205199,7,7,8
+"BASE","fraccion_UMI","B-cells",NA,NA,0,0,8
+"MuSiC","fraccion_UMI","B-cells",0.667236109178067,0.615108945156147,7,7,8
+"U50_S4_N50","fraccion_UMI","B-cells",0.256152148428018,0.294002711685873,7,7,8
+"BASE","fraccion_celular","CAFs",NA,NA,0,0,8
+"MuSiC","fraccion_celular","CAFs",0.969367012346661,0.936425900565665,8,8,8
+"U50_S4_N50","fraccion_celular","CAFs",0.888670445170005,0.83122410610948,8,8,8
+"BASE","fraccion_UMI","CAFs",NA,NA,0,0,8
+"MuSiC","fraccion_UMI","CAFs",0.977693893261648,0.968075639599555,8,8,8
+"U50_S4_N50","fraccion_UMI","CAFs",0.909429139746914,0.858936526967818,8,8,8
+"BASE","fraccion_celular","Cancer Epithelial",NA,NA,0,0,8
+"MuSiC","fraccion_celular","Cancer Epithelial",0.969017965425033,0.886950308145202,6,6,8
+"U50_S4_N50","fraccion_celular","Cancer Epithelial",0.868900607674481,0.734026319392277,6,6,8
+"BASE","fraccion_UMI","Cancer Epithelial",NA,NA,0,0,8
+"MuSiC","fraccion_UMI","Cancer Epithelial",0.958877859923759,0.908970223978787,6,6,8
+"U50_S4_N50","fraccion_UMI","Cancer Epithelial",0.850432505873326,0.772491295185022,6,6,8
+"BASE","fraccion_celular","Endothelial",NA,NA,0,0,8
+"MuSiC","fraccion_celular","Endothelial",0.981100685418845,0.959585805940728,8,8,8
+"U50_S4_N50","fraccion_celular","Endothelial",0.685535422825725,0.686086441033207,8,8,8
+"BASE","fraccion_UMI","Endothelial",NA,NA,0,0,8
+"MuSiC","fraccion_UMI","Endothelial",0.973091880270258,0.966793728960393,8,8,8
+"U50_S4_N50","fraccion_UMI","Endothelial",0.675755557975788,0.693575249624834,8,8,8
+"BASE","fraccion_celular","Myeloid",NA,NA,0,0,8
+"MuSiC","fraccion_celular","Myeloid",0.948005088518479,0.889269861420255,8,8,8
+"U50_S4_N50","fraccion_celular","Myeloid",0.821570448053139,0.739257505589017,8,8,8
+"BASE","fraccion_UMI","Myeloid",NA,NA,0,0,8
+"MuSiC","fraccion_UMI","Myeloid",0.933487420962775,0.828703161014864,8,8,8
+"U50_S4_N50","fraccion_UMI","Myeloid",0.826142399219904,0.738604065240155,8,8,8
+"BASE","fraccion_celular","Normal Epithelial",NA,NA,0,0,8
+"MuSiC","fraccion_celular","Normal Epithelial",0.439390134942938,0.416007868240073,5,5,8
+"U50_S4_N50","fraccion_celular","Normal Epithelial",0.276285631956101,0.249427834201782,5,5,8
+"BASE","fraccion_UMI","Normal Epithelial",NA,NA,0,0,8
+"MuSiC","fraccion_UMI","Normal Epithelial",0.300820844270824,0.260155728587319,5,5,8
+"U50_S4_N50","fraccion_UMI","Normal Epithelial",0.249259337961415,0.241913236929922,5,5,8
+"BASE","fraccion_celular","Plasmablasts",NA,NA,0,0,8
+"MuSiC","fraccion_celular","Plasmablasts",0.856798187129811,0.867229373194361,6,6,8
+"U50_S4_N50","fraccion_celular","Plasmablasts",0.701376475489453,0.711114383768,6,6,8
+"BASE","fraccion_UMI","Plasmablasts",NA,NA,0,0,8
+"MuSiC","fraccion_UMI","Plasmablasts",0.856704355239162,0.891737886197468,6,6,8
+"U50_S4_N50","fraccion_UMI","Plasmablasts",0.690652699130421,0.700474270408403,6,6,8
+"BASE","fraccion_celular","PVL",NA,NA,0,0,8
+"MuSiC","fraccion_celular","PVL",0.941582937433382,0.8454657023774,8,8,8
+"U50_S4_N50","fraccion_celular","PVL",0.744942615803032,0.68693453426641,8,8,8
+"BASE","fraccion_UMI","PVL",NA,NA,0,0,8
+"MuSiC","fraccion_UMI","PVL",0.949581305494174,0.871624253298022,8,8,8
+"U50_S4_N50","fraccion_UMI","PVL",0.782263112706651,0.721393736373888,8,8,8
+"BASE","fraccion_celular","T-cells",NA,NA,0,0,8
+"MuSiC","fraccion_celular","T-cells",0.913485983352427,0.768194854917067,8,8,8
+"U50_S4_N50","fraccion_celular","T-cells",0.589996574868624,0.544380960194864,8,8,8
+"BASE","fraccion_UMI","T-cells",NA,NA,0,0,8
+"MuSiC","fraccion_UMI","T-cells",0.917682100160761,0.779413074409084,8,8,8
+"U50_S4_N50","fraccion_UMI","T-cells",0.545299722953031,0.525804704993948,8,8,8

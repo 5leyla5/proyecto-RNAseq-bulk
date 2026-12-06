@@ -1,0 +1,13 @@
+"profile_id","Patient","celltype_major","n_cells","total_UMI","size_factor"
+"CID3838__Endothelial","CID3838","Endothelial",99,1716779,3.87975947121525
+"CID3948__Endothelial","CID3948","Endothelial",85,160120,0.342440531306549
+"CID4040__Endothelial","CID4040","Endothelial",218,3840501,7.72140716452838
+"CID4465__Endothelial","CID4465","Endothelial",294,356223,0.705828920245605
+"CID4471__Endothelial","CID4471","Endothelial",2778,21267739,35.4474496490173
+"CID4535__Endothelial","CID4535","Endothelial",219,1227612,2.14199648294229
+"CID3838__Plasmablasts","CID3838","Plasmablasts",51,794439,0.432492016149337
+"CID3948__Plasmablasts","CID3948","Plasmablasts",232,796867,0.423755142733897
+"CID4040__Plasmablasts","CID4040","Plasmablasts",74,675826,0.21535359662957
+"CID4465__Plasmablasts","CID4465","Plasmablasts",110,349629,0.165139522183579
+"CID4471__Plasmablasts","CID4471","Plasmablasts",51,747601,0.400050762135847
+"CID4535__Plasmablasts","CID4535","Plasmablasts",96,1433118,0.697588083504307

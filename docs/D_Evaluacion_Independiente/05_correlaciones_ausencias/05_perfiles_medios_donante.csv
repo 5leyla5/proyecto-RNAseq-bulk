@@ -1,0 +1,865 @@
+"Patient","config_id","evaluacion","verdad","celltype_major","observado","estimado"
+"CID3586","BASE","natural","fraccion_celular","B-cells",0.0519585626416316,0.0210436109876161
+"CID3921","BASE","natural","fraccion_celular","B-cells",0.0535714285714286,0.0210436109876161
+"CID4290A","BASE","natural","fraccion_celular","B-cells",0.0202107445154604,0.0210436109876161
+"CID4398","BASE","natural","fraccion_celular","B-cells",0.0080880700966075,0.0210436109876161
+"CID4495","BASE","natural","fraccion_celular","B-cells",0.0968065122103945,0.0210436109876161
+"CID44971","BASE","natural","fraccion_celular","B-cells",0.046205860255447,0.0210436109876161
+"CID4515","BASE","natural","fraccion_celular","B-cells",0.119064834899976,0.0210436109876161
+"CID4530N","BASE","natural","fraccion_celular","B-cells",0,0.0210436109876161
+"CID3586","MuSiC","natural","fraccion_celular","B-cells",0.0519585626416316,0.324622907727885
+"CID3921","MuSiC","natural","fraccion_celular","B-cells",0.0535714285714286,0.117419765472603
+"CID4290A","MuSiC","natural","fraccion_celular","B-cells",0.0202107445154604,0.0207871714629972
+"CID4398","MuSiC","natural","fraccion_celular","B-cells",0.0080880700966075,0.364046997102964
+"CID4495","MuSiC","natural","fraccion_celular","B-cells",0.0968065122103945,0.304458603628281
+"CID44971","MuSiC","natural","fraccion_celular","B-cells",0.046205860255447,0.11221323031658
+"CID4515","MuSiC","natural","fraccion_celular","B-cells",0.119064834899976,0.0819843580606683
+"CID4530N","MuSiC","natural","fraccion_celular","B-cells",0,0.253927991149406
+"CID3586","U50_S4_N50","natural","fraccion_celular","B-cells",0.0519585626416316,0
+"CID3921","U50_S4_N50","natural","fraccion_celular","B-cells",0.0535714285714286,0.323960156394748
+"CID4290A","U50_S4_N50","natural","fraccion_celular","B-cells",0.0202107445154604,0
+"CID4398","U50_S4_N50","natural","fraccion_celular","B-cells",0.0080880700966075,0
+"CID4495","U50_S4_N50","natural","fraccion_celular","B-cells",0.0968065122103945,0.953241867262598
+"CID44971","U50_S4_N50","natural","fraccion_celular","B-cells",0.046205860255447,0.17289343694447
+"CID4515","U50_S4_N50","natural","fraccion_celular","B-cells",0.119064834899976,0
+"CID4530N","U50_S4_N50","natural","fraccion_celular","B-cells",0,0
+"CID3586","BASE","simulated","fraccion_celular","B-cells",0.135466666666667,0.0210436109876161
+"CID3921","BASE","simulated","fraccion_celular","B-cells",0.100333333333333,0.0210436109876161
+"CID4290A","BASE","simulated","fraccion_celular","B-cells",0.0864,0.0210436109876161
+"CID4398","BASE","simulated","fraccion_celular","B-cells",0.0420666666666667,0.0210436109876161
+"CID4495","BASE","simulated","fraccion_celular","B-cells",0.117733333333333,0.0210436109876161
+"CID44971","BASE","simulated","fraccion_celular","B-cells",0.0925333333333333,0.0210436109876161
+"CID4515","BASE","simulated","fraccion_celular","B-cells",0.1202,0.0210436109876161
+"CID4530N","BASE","simulated","fraccion_celular","B-cells",0,0.0210436109876161
+"CID3586","MuSiC","simulated","fraccion_celular","B-cells",0.135466666666667,0.512843819087743
+"CID3921","MuSiC","simulated","fraccion_celular","B-cells",0.100333333333333,0.120838893343594
+"CID4290A","MuSiC","simulated","fraccion_celular","B-cells",0.0864,0.234620530421407
+"CID4398","MuSiC","simulated","fraccion_celular","B-cells",0.0420666666666667,0.540742770636972
+"CID4495","MuSiC","simulated","fraccion_celular","B-cells",0.117733333333333,0.285528825279542
+"CID44971","MuSiC","simulated","fraccion_celular","B-cells",0.0925333333333333,0.212353521725905
+"CID4515","MuSiC","simulated","fraccion_celular","B-cells",0.1202,0.160178519683988
+"CID4530N","MuSiC","simulated","fraccion_celular","B-cells",0,0.344095052930582
+"CID3586","U50_S4_N50","simulated","fraccion_celular","B-cells",0.135466666666667,0.106709710165256
+"CID3921","U50_S4_N50","simulated","fraccion_celular","B-cells",0.100333333333333,0.324491073939461
+"CID4290A","U50_S4_N50","simulated","fraccion_celular","B-cells",0.0864,6.7656175973472e-05
+"CID4398","U50_S4_N50","simulated","fraccion_celular","B-cells",0.0420666666666667,0.0038981519031151
+"CID4495","U50_S4_N50","simulated","fraccion_celular","B-cells",0.117733333333333,0.875306094225695
+"CID44971","U50_S4_N50","simulated","fraccion_celular","B-cells",0.0925333333333333,0.547590378690341
+"CID4515","U50_S4_N50","simulated","fraccion_celular","B-cells",0.1202,0.00059691260763148
+"CID4530N","U50_S4_N50","simulated","fraccion_celular","B-cells",0,0
+"CID3586","BASE","natural","fraccion_UMI","B-cells",0.0349458925113284,0.0210436109876161
+"CID3921","BASE","natural","fraccion_UMI","B-cells",0.0144060269940311,0.0210436109876161
+"CID4290A","BASE","natural","fraccion_UMI","B-cells",0.00310896327821864,0.0210436109876161
+"CID4398","BASE","natural","fraccion_UMI","B-cells",0.00694371180683875,0.0210436109876161
+"CID4495","BASE","natural","fraccion_UMI","B-cells",0.0443735276752615,0.0210436109876161
+"CID44971","BASE","natural","fraccion_UMI","B-cells",0.02223126214891,0.0210436109876161
+"CID4515","BASE","natural","fraccion_UMI","B-cells",0.0166277117024333,0.0210436109876161
+"CID4530N","BASE","natural","fraccion_UMI","B-cells",0,0.0210436109876161
+"CID3586","MuSiC","natural","fraccion_UMI","B-cells",0.0349458925113284,0.324622907727885
+"CID3921","MuSiC","natural","fraccion_UMI","B-cells",0.0144060269940311,0.117419765472603
+"CID4290A","MuSiC","natural","fraccion_UMI","B-cells",0.00310896327821864,0.0207871714629972
+"CID4398","MuSiC","natural","fraccion_UMI","B-cells",0.00694371180683875,0.364046997102964
+"CID4495","MuSiC","natural","fraccion_UMI","B-cells",0.0443735276752615,0.304458603628281
+"CID44971","MuSiC","natural","fraccion_UMI","B-cells",0.02223126214891,0.11221323031658
+"CID4515","MuSiC","natural","fraccion_UMI","B-cells",0.0166277117024333,0.0819843580606683
+"CID4530N","MuSiC","natural","fraccion_UMI","B-cells",0,0.253927991149406
+"CID3586","U50_S4_N50","natural","fraccion_UMI","B-cells",0.0349458925113284,0
+"CID3921","U50_S4_N50","natural","fraccion_UMI","B-cells",0.0144060269940311,0.323960156394748
+"CID4290A","U50_S4_N50","natural","fraccion_UMI","B-cells",0.00310896327821864,0
+"CID4398","U50_S4_N50","natural","fraccion_UMI","B-cells",0.00694371180683875,0
+"CID4495","U50_S4_N50","natural","fraccion_UMI","B-cells",0.0443735276752615,0.953241867262598
+"CID44971","U50_S4_N50","natural","fraccion_UMI","B-cells",0.02223126214891,0.17289343694447
+"CID4515","U50_S4_N50","natural","fraccion_UMI","B-cells",0.0166277117024333,0
+"CID4530N","U50_S4_N50","natural","fraccion_UMI","B-cells",0,0
+"CID3586","BASE","simulated","fraccion_UMI","B-cells",0.0738760553760104,0.0210436109876161
+"CID3921","BASE","simulated","fraccion_UMI","B-cells",0.0256677330162442,0.0210436109876161
+"CID4290A","BASE","simulated","fraccion_UMI","B-cells",0.0245769682378235,0.0210436109876161
+"CID4398","BASE","simulated","fraccion_UMI","B-cells",0.0192148394129382,0.0210436109876161
+"CID4495","BASE","simulated","fraccion_UMI","B-cells",0.0493185444580457,0.0210436109876161
+"CID44971","BASE","simulated","fraccion_UMI","B-cells",0.0368861667848004,0.0210436109876161
+"CID4515","BASE","simulated","fraccion_UMI","B-cells",0.0272126186406947,0.0210436109876161
+"CID4530N","BASE","simulated","fraccion_UMI","B-cells",0,0.0210436109876161
+"CID3586","MuSiC","simulated","fraccion_UMI","B-cells",0.0738760553760104,0.512843819087743
+"CID3921","MuSiC","simulated","fraccion_UMI","B-cells",0.0256677330162442,0.120838893343594
+"CID4290A","MuSiC","simulated","fraccion_UMI","B-cells",0.0245769682378235,0.234620530421407
+"CID4398","MuSiC","simulated","fraccion_UMI","B-cells",0.0192148394129382,0.540742770636972
+"CID4495","MuSiC","simulated","fraccion_UMI","B-cells",0.0493185444580457,0.285528825279542
+"CID44971","MuSiC","simulated","fraccion_UMI","B-cells",0.0368861667848004,0.212353521725905
+"CID4515","MuSiC","simulated","fraccion_UMI","B-cells",0.0272126186406947,0.160178519683988
+"CID4530N","MuSiC","simulated","fraccion_UMI","B-cells",0,0.344095052930582
+"CID3586","U50_S4_N50","simulated","fraccion_UMI","B-cells",0.0738760553760104,0.106709710165256
+"CID3921","U50_S4_N50","simulated","fraccion_UMI","B-cells",0.0256677330162442,0.324491073939461
+"CID4290A","U50_S4_N50","simulated","fraccion_UMI","B-cells",0.0245769682378235,6.7656175973472e-05
+"CID4398","U50_S4_N50","simulated","fraccion_UMI","B-cells",0.0192148394129382,0.0038981519031151
+"CID4495","U50_S4_N50","simulated","fraccion_UMI","B-cells",0.0493185444580457,0.875306094225695
+"CID44971","U50_S4_N50","simulated","fraccion_UMI","B-cells",0.0368861667848004,0.547590378690341
+"CID4515","U50_S4_N50","simulated","fraccion_UMI","B-cells",0.0272126186406947,0.00059691260763148
+"CID4530N","U50_S4_N50","simulated","fraccion_UMI","B-cells",0,0
+"CID3586","BASE","natural","fraccion_celular","CAFs",0.029944966008417,0.0826254823998334
+"CID3921","BASE","natural","fraccion_celular","CAFs",0.0350529100529101,0.0826254823998334
+"CID4290A","BASE","natural","fraccion_celular","CAFs",0.0483675937122128,0.0826254823998334
+"CID4398","BASE","natural","fraccion_celular","CAFs",0.0399910132554482,0.0826254823998334
+"CID4495","BASE","natural","fraccion_celular","CAFs",0.0290544771446462,0.0826254823998334
+"CID44971","BASE","natural","fraccion_celular","CAFs",0.072877535687453,0.0826254823998334
+"CID4515","BASE","natural","fraccion_celular","CAFs",0.0450711014702338,0.0826254823998334
+"CID4530N","BASE","natural","fraccion_celular","CAFs",0.0834656384667725,0.0826254823998334
+"CID3586","MuSiC","natural","fraccion_celular","CAFs",0.029944966008417,0.00285742685216656
+"CID3921","MuSiC","natural","fraccion_celular","CAFs",0.0350529100529101,0.0251903015166303
+"CID4290A","MuSiC","natural","fraccion_celular","CAFs",0.0483675937122128,0.0264010056339035
+"CID4398","MuSiC","natural","fraccion_celular","CAFs",0.0399910132554482,0.0228475621091244
+"CID4495","MuSiC","natural","fraccion_celular","CAFs",0.0290544771446462,0.0153544148064582
+"CID44971","MuSiC","natural","fraccion_celular","CAFs",0.072877535687453,0.0277532093414209
+"CID4515","MuSiC","natural","fraccion_celular","CAFs",0.0450711014702338,0.0409228113704127
+"CID4530N","MuSiC","natural","fraccion_celular","CAFs",0.0834656384667725,0.0405946945258585
+"CID3586","U50_S4_N50","natural","fraccion_celular","CAFs",0.029944966008417,0.000170486811899825
+"CID3921","U50_S4_N50","natural","fraccion_celular","CAFs",0.0350529100529101,0.012384833379438
+"CID4290A","U50_S4_N50","natural","fraccion_celular","CAFs",0.0483675937122128,0.0528259584886413
+"CID4398","U50_S4_N50","natural","fraccion_celular","CAFs",0.0399910132554482,0.0299837658024655
+"CID4495","U50_S4_N50","natural","fraccion_celular","CAFs",0.0290544771446462,0.00123408704715434
+"CID44971","U50_S4_N50","natural","fraccion_celular","CAFs",0.072877535687453,0.0189483561882846
+"CID4515","U50_S4_N50","natural","fraccion_celular","CAFs",0.0450711014702338,0.0285033635859293
+"CID4530N","U50_S4_N50","natural","fraccion_celular","CAFs",0.0834656384667725,0.0348085477016379
+"CID3586","BASE","simulated","fraccion_celular","CAFs",0.0988666666666667,0.0826254823998334
+"CID3921","BASE","simulated","fraccion_celular","CAFs",0.0776,0.0826254823998334
+"CID4290A","BASE","simulated","fraccion_celular","CAFs",0.0928666666666667,0.0826254823998334
+"CID4398","BASE","simulated","fraccion_celular","CAFs",0.115266666666667,0.0826254823998334
+"CID4495","BASE","simulated","fraccion_celular","CAFs",0.0794,0.0826254823998334
+"CID44971","BASE","simulated","fraccion_celular","CAFs",0.123333333333333,0.0826254823998334
+"CID4515","BASE","simulated","fraccion_celular","CAFs",0.0797333333333333,0.0826254823998334
+"CID4530N","BASE","simulated","fraccion_celular","CAFs",0.111866666666667,0.0826254823998334
+"CID3586","MuSiC","simulated","fraccion_celular","CAFs",0.0988666666666667,0.0148757622639555
+"CID3921","MuSiC","simulated","fraccion_celular","CAFs",0.0776,0.0731271856630654
+"CID4290A","MuSiC","simulated","fraccion_celular","CAFs",0.0928666666666667,0.0907278495889008
+"CID4398","MuSiC","simulated","fraccion_celular","CAFs",0.115266666666667,0.0444226289331929
+"CID4495","MuSiC","simulated","fraccion_celular","CAFs",0.0794,0.0676034009840659
+"CID44971","MuSiC","simulated","fraccion_celular","CAFs",0.123333333333333,0.0464926370735053
+"CID4515","MuSiC","simulated","fraccion_celular","CAFs",0.0797333333333333,0.0914217460901134
+"CID4530N","MuSiC","simulated","fraccion_celular","CAFs",0.111866666666667,0.0662600296260419
+"CID3586","U50_S4_N50","simulated","fraccion_celular","CAFs",0.0988666666666667,0.0145592897154768
+"CID3921","U50_S4_N50","simulated","fraccion_celular","CAFs",0.0776,0.0342092815724223
+"CID4290A","U50_S4_N50","simulated","fraccion_celular","CAFs",0.0928666666666667,0.140344012145865
+"CID4398","U50_S4_N50","simulated","fraccion_celular","CAFs",0.115266666666667,0.0497636241028821
+"CID4495","U50_S4_N50","simulated","fraccion_celular","CAFs",0.0794,0.00987435941761935
+"CID44971","U50_S4_N50","simulated","fraccion_celular","CAFs",0.123333333333333,0.0205730063584166
+"CID4515","U50_S4_N50","simulated","fraccion_celular","CAFs",0.0797333333333333,0.0655448688574987
+"CID4530N","U50_S4_N50","simulated","fraccion_celular","CAFs",0.111866666666667,0.0584248870335031
+"CID3586","BASE","natural","fraccion_UMI","CAFs",0.0260073652279721,0.0826254823998334
+"CID3921","BASE","natural","fraccion_UMI","CAFs",0.0338314287513404,0.0826254823998334
+"CID4290A","BASE","natural","fraccion_UMI","CAFs",0.025488733189925,0.0826254823998334
+"CID4398","BASE","natural","fraccion_UMI","CAFs",0.0907800001367974,0.0826254823998334
+"CID4495","BASE","natural","fraccion_UMI","CAFs",0.0388313638384443,0.0826254823998334
+"CID44971","BASE","natural","fraccion_UMI","CAFs",0.0657082451265194,0.0826254823998334
+"CID4515","BASE","natural","fraccion_UMI","CAFs",0.0314062175308363,0.0826254823998334
+"CID4530N","BASE","natural","fraccion_UMI","CAFs",0.037385439900055,0.0826254823998334
+"CID3586","MuSiC","natural","fraccion_UMI","CAFs",0.0260073652279721,0.00285742685216656
+"CID3921","MuSiC","natural","fraccion_UMI","CAFs",0.0338314287513404,0.0251903015166303
+"CID4290A","MuSiC","natural","fraccion_UMI","CAFs",0.025488733189925,0.0264010056339035
+"CID4398","MuSiC","natural","fraccion_UMI","CAFs",0.0907800001367974,0.0228475621091244
+"CID4495","MuSiC","natural","fraccion_UMI","CAFs",0.0388313638384443,0.0153544148064582
+"CID44971","MuSiC","natural","fraccion_UMI","CAFs",0.0657082451265194,0.0277532093414209
+"CID4515","MuSiC","natural","fraccion_UMI","CAFs",0.0314062175308363,0.0409228113704127
+"CID4530N","MuSiC","natural","fraccion_UMI","CAFs",0.037385439900055,0.0405946945258585
+"CID3586","U50_S4_N50","natural","fraccion_UMI","CAFs",0.0260073652279721,0.000170486811899825
+"CID3921","U50_S4_N50","natural","fraccion_UMI","CAFs",0.0338314287513404,0.012384833379438
+"CID4290A","U50_S4_N50","natural","fraccion_UMI","CAFs",0.025488733189925,0.0528259584886413
+"CID4398","U50_S4_N50","natural","fraccion_UMI","CAFs",0.0907800001367974,0.0299837658024655
+"CID4495","U50_S4_N50","natural","fraccion_UMI","CAFs",0.0388313638384443,0.00123408704715434
+"CID44971","U50_S4_N50","natural","fraccion_UMI","CAFs",0.0657082451265194,0.0189483561882846
+"CID4515","U50_S4_N50","natural","fraccion_UMI","CAFs",0.0314062175308363,0.0285033635859293
+"CID4530N","U50_S4_N50","natural","fraccion_UMI","CAFs",0.037385439900055,0.0348085477016379
+"CID3586","BASE","simulated","fraccion_UMI","CAFs",0.0689574016989658,0.0826254823998334
+"CID3921","BASE","simulated","fraccion_UMI","CAFs",0.0691768847505001,0.0826254823998334
+"CID4290A","BASE","simulated","fraccion_UMI","CAFs",0.0830551283466709,0.0826254823998334
+"CID4398","BASE","simulated","fraccion_UMI","CAFs",0.141644535324816,0.0826254823998334
+"CID4495","BASE","simulated","fraccion_UMI","CAFs",0.0976873542082335,0.0826254823998334
+"CID44971","BASE","simulated","fraccion_UMI","CAFs",0.0954562871654456,0.0826254823998334
+"CID4515","BASE","simulated","fraccion_UMI","CAFs",0.0916728301312264,0.0826254823998334
+"CID4530N","BASE","simulated","fraccion_UMI","CAFs",0.0607526418156508,0.0826254823998334
+"CID3586","MuSiC","simulated","fraccion_UMI","CAFs",0.0689574016989658,0.0148757622639555
+"CID3921","MuSiC","simulated","fraccion_UMI","CAFs",0.0691768847505001,0.0731271856630654
+"CID4290A","MuSiC","simulated","fraccion_UMI","CAFs",0.0830551283466709,0.0907278495889008
+"CID4398","MuSiC","simulated","fraccion_UMI","CAFs",0.141644535324816,0.0444226289331929
+"CID4495","MuSiC","simulated","fraccion_UMI","CAFs",0.0976873542082335,0.0676034009840659
+"CID44971","MuSiC","simulated","fraccion_UMI","CAFs",0.0954562871654456,0.0464926370735053
+"CID4515","MuSiC","simulated","fraccion_UMI","CAFs",0.0916728301312264,0.0914217460901134
+"CID4530N","MuSiC","simulated","fraccion_UMI","CAFs",0.0607526418156508,0.0662600296260419
+"CID3586","U50_S4_N50","simulated","fraccion_UMI","CAFs",0.0689574016989658,0.0145592897154768
+"CID3921","U50_S4_N50","simulated","fraccion_UMI","CAFs",0.0691768847505001,0.0342092815724223
+"CID4290A","U50_S4_N50","simulated","fraccion_UMI","CAFs",0.0830551283466709,0.140344012145865
+"CID4398","U50_S4_N50","simulated","fraccion_UMI","CAFs",0.141644535324816,0.0497636241028821
+"CID4495","U50_S4_N50","simulated","fraccion_UMI","CAFs",0.0976873542082335,0.00987435941761935
+"CID44971","U50_S4_N50","simulated","fraccion_UMI","CAFs",0.0954562871654456,0.0205730063584166
+"CID4515","U50_S4_N50","simulated","fraccion_UMI","CAFs",0.0916728301312264,0.0655448688574987
+"CID4530N","U50_S4_N50","simulated","fraccion_UMI","CAFs",0.0607526418156508,0.0584248870335031
+"CID3586","BASE","natural","fraccion_celular","Cancer Epithelial",0,0.252165718409683
+"CID3921","BASE","natural","fraccion_celular","Cancer Epithelial",0.145833333333333,0.252165718409683
+"CID4290A","BASE","natural","fraccion_celular","Cancer Epithelial",0.700120918984281,0.252165718409683
+"CID4398","BASE","natural","fraccion_celular","Cancer Epithelial",0,0.252165718409683
+"CID4495","BASE","natural","fraccion_celular","Cancer Epithelial",0.148278021289919,0.252165718409683
+"CID44971","BASE","natural","fraccion_celular","Cancer Epithelial",0.111945905334335,0.252165718409683
+"CID4515","BASE","natural","fraccion_celular","Cancer Epithelial",0.522776572668113,0.252165718409683
+"CID4530N","BASE","natural","fraccion_celular","Cancer Epithelial",0.388977092311182,0.252165718409683
+"CID3586","MuSiC","natural","fraccion_celular","Cancer Epithelial",0,0
+"CID3921","MuSiC","natural","fraccion_celular","Cancer Epithelial",0.145833333333333,0.200339908572624
+"CID4290A","MuSiC","natural","fraccion_celular","Cancer Epithelial",0.700120918984281,0.704422820075016
+"CID4398","MuSiC","natural","fraccion_celular","Cancer Epithelial",0,0
+"CID4495","MuSiC","natural","fraccion_celular","Cancer Epithelial",0.148278021289919,0.0713048798206476
+"CID44971","MuSiC","natural","fraccion_celular","Cancer Epithelial",0.111945905334335,0.0933197077745867
+"CID4515","MuSiC","natural","fraccion_celular","Cancer Epithelial",0.522776572668113,0.212027207576382
+"CID4530N","MuSiC","natural","fraccion_celular","Cancer Epithelial",0.388977092311182,0.117256343120652
+"CID3586","U50_S4_N50","natural","fraccion_celular","Cancer Epithelial",0,0.000697403347048107
+"CID3921","U50_S4_N50","natural","fraccion_celular","Cancer Epithelial",0.145833333333333,0.091538545498993
+"CID4290A","U50_S4_N50","natural","fraccion_celular","Cancer Epithelial",0.700120918984281,0.362275044801673
+"CID4398","U50_S4_N50","natural","fraccion_celular","Cancer Epithelial",0,0.00198677728584147
+"CID4495","U50_S4_N50","natural","fraccion_celular","Cancer Epithelial",0.148278021289919,0.00717018157770562
+"CID44971","U50_S4_N50","natural","fraccion_celular","Cancer Epithelial",0.111945905334335,0.00687092715609297
+"CID4515","U50_S4_N50","natural","fraccion_celular","Cancer Epithelial",0.522776572668113,0.0518350060095871
+"CID4530N","U50_S4_N50","natural","fraccion_celular","Cancer Epithelial",0.388977092311182,0.132318272334659
+"CID3586","BASE","simulated","fraccion_celular","Cancer Epithelial",0,0.252165718409683
+"CID3921","BASE","simulated","fraccion_celular","Cancer Epithelial",0.143133333333333,0.252165718409683
+"CID4290A","BASE","simulated","fraccion_celular","Cancer Epithelial",0.3488,0.252165718409683
+"CID4398","BASE","simulated","fraccion_celular","Cancer Epithelial",0,0.252165718409683
+"CID4495","BASE","simulated","fraccion_celular","Cancer Epithelial",0.155533333333333,0.252165718409683
+"CID44971","BASE","simulated","fraccion_celular","Cancer Epithelial",0.1178,0.252165718409683
+"CID4515","BASE","simulated","fraccion_celular","Cancer Epithelial",0.2838,0.252165718409683
+"CID4530N","BASE","simulated","fraccion_celular","Cancer Epithelial",0.2574,0.252165718409683
+"CID3586","MuSiC","simulated","fraccion_celular","Cancer Epithelial",0,0
+"CID3921","MuSiC","simulated","fraccion_celular","Cancer Epithelial",0.143133333333333,0.207523526032469
+"CID4290A","MuSiC","simulated","fraccion_celular","Cancer Epithelial",0.3488,0.321462013207016
+"CID4398","MuSiC","simulated","fraccion_celular","Cancer Epithelial",0,0
+"CID4495","MuSiC","simulated","fraccion_celular","Cancer Epithelial",0.155533333333333,0.0645304240666018
+"CID44971","MuSiC","simulated","fraccion_celular","Cancer Epithelial",0.1178,0.0862851561924651
+"CID4515","MuSiC","simulated","fraccion_celular","Cancer Epithelial",0.2838,0.113064944411763
+"CID4530N","MuSiC","simulated","fraccion_celular","Cancer Epithelial",0.2574,0.0646516184440898
+"CID3586","U50_S4_N50","simulated","fraccion_celular","Cancer Epithelial",0,0.00345263719306188
+"CID3921","U50_S4_N50","simulated","fraccion_celular","Cancer Epithelial",0.143133333333333,0.0942644756359244
+"CID4290A","U50_S4_N50","simulated","fraccion_celular","Cancer Epithelial",0.3488,0.166806434729132
+"CID4398","U50_S4_N50","simulated","fraccion_celular","Cancer Epithelial",0,0.0087583444446362
+"CID4495","U50_S4_N50","simulated","fraccion_celular","Cancer Epithelial",0.155533333333333,0.0106264098179188
+"CID44971","U50_S4_N50","simulated","fraccion_celular","Cancer Epithelial",0.1178,0.00349963419923946
+"CID4515","U50_S4_N50","simulated","fraccion_celular","Cancer Epithelial",0.2838,0.0295885784130826
+"CID4530N","U50_S4_N50","simulated","fraccion_celular","Cancer Epithelial",0.2574,0.0840829466976089
+"CID3586","BASE","natural","fraccion_UMI","Cancer Epithelial",0,0.252165718409683
+"CID3921","BASE","natural","fraccion_UMI","Cancer Epithelial",0.508088942522319,0.252165718409683
+"CID4290A","BASE","natural","fraccion_UMI","Cancer Epithelial",0.894675350868122,0.252165718409683
+"CID4398","BASE","natural","fraccion_UMI","Cancer Epithelial",0,0.252165718409683
+"CID4495","BASE","natural","fraccion_UMI","Cancer Epithelial",0.236748508561518,0.252165718409683
+"CID44971","BASE","natural","fraccion_UMI","Cancer Epithelial",0.322680187317641,0.252165718409683
+"CID4515","BASE","natural","fraccion_UMI","Cancer Epithelial",0.841963962046174,0.252165718409683
+"CID4530N","BASE","natural","fraccion_UMI","Cancer Epithelial",0.531233087186077,0.252165718409683
+"CID3586","MuSiC","natural","fraccion_UMI","Cancer Epithelial",0,0
+"CID3921","MuSiC","natural","fraccion_UMI","Cancer Epithelial",0.508088942522319,0.200339908572624
+"CID4290A","MuSiC","natural","fraccion_UMI","Cancer Epithelial",0.894675350868122,0.704422820075016
+"CID4398","MuSiC","natural","fraccion_UMI","Cancer Epithelial",0,0
+"CID4495","MuSiC","natural","fraccion_UMI","Cancer Epithelial",0.236748508561518,0.0713048798206476
+"CID44971","MuSiC","natural","fraccion_UMI","Cancer Epithelial",0.322680187317641,0.0933197077745867
+"CID4515","MuSiC","natural","fraccion_UMI","Cancer Epithelial",0.841963962046174,0.212027207576382
+"CID4530N","MuSiC","natural","fraccion_UMI","Cancer Epithelial",0.531233087186077,0.117256343120652
+"CID3586","U50_S4_N50","natural","fraccion_UMI","Cancer Epithelial",0,0.000697403347048107
+"CID3921","U50_S4_N50","natural","fraccion_UMI","Cancer Epithelial",0.508088942522319,0.091538545498993
+"CID4290A","U50_S4_N50","natural","fraccion_UMI","Cancer Epithelial",0.894675350868122,0.362275044801673
+"CID4398","U50_S4_N50","natural","fraccion_UMI","Cancer Epithelial",0,0.00198677728584147
+"CID4495","U50_S4_N50","natural","fraccion_UMI","Cancer Epithelial",0.236748508561518,0.00717018157770562
+"CID44971","U50_S4_N50","natural","fraccion_UMI","Cancer Epithelial",0.322680187317641,0.00687092715609297
+"CID4515","U50_S4_N50","natural","fraccion_UMI","Cancer Epithelial",0.841963962046174,0.0518350060095871
+"CID4530N","U50_S4_N50","natural","fraccion_UMI","Cancer Epithelial",0.531233087186077,0.132318272334659
+"CID3586","BASE","simulated","fraccion_UMI","Cancer Epithelial",0,0.252165718409683
+"CID3921","BASE","simulated","fraccion_UMI","Cancer Epithelial",0.460215791176273,0.252165718409683
+"CID4290A","BASE","simulated","fraccion_UMI","Cancer Epithelial",0.562209477161698,0.252165718409683
+"CID4398","BASE","simulated","fraccion_UMI","Cancer Epithelial",0,0.252165718409683
+"CID4495","BASE","simulated","fraccion_UMI","Cancer Epithelial",0.218891154856104,0.252165718409683
+"CID44971","BASE","simulated","fraccion_UMI","Cancer Epithelial",0.284499445592161,0.252165718409683
+"CID4515","BASE","simulated","fraccion_UMI","Cancer Epithelial",0.539976295232935,0.252165718409683
+"CID4530N","BASE","simulated","fraccion_UMI","Cancer Epithelial",0.37125957379585,0.252165718409683
+"CID3586","MuSiC","simulated","fraccion_UMI","Cancer Epithelial",0,0
+"CID3921","MuSiC","simulated","fraccion_UMI","Cancer Epithelial",0.460215791176273,0.207523526032469
+"CID4290A","MuSiC","simulated","fraccion_UMI","Cancer Epithelial",0.562209477161698,0.321462013207016
+"CID4398","MuSiC","simulated","fraccion_UMI","Cancer Epithelial",0,0
+"CID4495","MuSiC","simulated","fraccion_UMI","Cancer Epithelial",0.218891154856104,0.0645304240666018
+"CID44971","MuSiC","simulated","fraccion_UMI","Cancer Epithelial",0.284499445592161,0.0862851561924651
+"CID4515","MuSiC","simulated","fraccion_UMI","Cancer Epithelial",0.539976295232935,0.113064944411763
+"CID4530N","MuSiC","simulated","fraccion_UMI","Cancer Epithelial",0.37125957379585,0.0646516184440898
+"CID3586","U50_S4_N50","simulated","fraccion_UMI","Cancer Epithelial",0,0.00345263719306188
+"CID3921","U50_S4_N50","simulated","fraccion_UMI","Cancer Epithelial",0.460215791176273,0.0942644756359244
+"CID4290A","U50_S4_N50","simulated","fraccion_UMI","Cancer Epithelial",0.562209477161698,0.166806434729132
+"CID4398","U50_S4_N50","simulated","fraccion_UMI","Cancer Epithelial",0,0.0087583444446362
+"CID4495","U50_S4_N50","simulated","fraccion_UMI","Cancer Epithelial",0.218891154856104,0.0106264098179188
+"CID44971","U50_S4_N50","simulated","fraccion_UMI","Cancer Epithelial",0.284499445592161,0.00349963419923946
+"CID4515","U50_S4_N50","simulated","fraccion_UMI","Cancer Epithelial",0.539976295232935,0.0295885784130826
+"CID4530N","U50_S4_N50","simulated","fraccion_UMI","Cancer Epithelial",0.37125957379585,0.0840829466976089
+"CID3586","BASE","natural","fraccion_celular","Endothelial",0.0254127549368728,0.0884142168779191
+"CID3921","BASE","natural","fraccion_celular","Endothelial",0.0694444444444444,0.0884142168779191
+"CID4290A","BASE","natural","fraccion_celular","Endothelial",0.0514769390222836,0.0884142168779191
+"CID4398","BASE","natural","fraccion_celular","Endothelial",0.0226915299932599,0.0884142168779191
+"CID4495","BASE","natural","fraccion_celular","Endothelial",0.0230432060112711,0.0884142168779191
+"CID44971","BASE","natural","fraccion_celular","Endothelial",0.0271725519659404,0.0884142168779191
+"CID4515","BASE","natural","fraccion_celular","Endothelial",0.0294046758255001,0.0884142168779191
+"CID4530N","BASE","natural","fraccion_celular","Endothelial",0.23043774098435,0.0884142168779191
+"CID3586","MuSiC","natural","fraccion_celular","Endothelial",0.0254127549368728,0.00415637393685112
+"CID3921","MuSiC","natural","fraccion_celular","Endothelial",0.0694444444444444,0.0485820688404465
+"CID4290A","MuSiC","natural","fraccion_celular","Endothelial",0.0514769390222836,0.0330117073046717
+"CID4398","MuSiC","natural","fraccion_celular","Endothelial",0.0226915299932599,0.00492548064785465
+"CID4495","MuSiC","natural","fraccion_celular","Endothelial",0.0230432060112711,0.0115810433623827
+"CID44971","MuSiC","natural","fraccion_celular","Endothelial",0.0271725519659404,0.0176146676118205
+"CID4515","MuSiC","natural","fraccion_celular","Endothelial",0.0294046758255001,0.0522177322286068
+"CID4530N","MuSiC","natural","fraccion_celular","Endothelial",0.23043774098435,0.175930666500767
+"CID3586","U50_S4_N50","natural","fraccion_celular","Endothelial",0.0254127549368728,0.0382998590265965
+"CID3921","U50_S4_N50","natural","fraccion_celular","Endothelial",0.0694444444444444,0.0480911812744874
+"CID4290A","U50_S4_N50","natural","fraccion_celular","Endothelial",0.0514769390222836,0.00027055490403873
+"CID4398","U50_S4_N50","natural","fraccion_celular","Endothelial",0.0226915299932599,0.11109856578518
+"CID4495","U50_S4_N50","natural","fraccion_celular","Endothelial",0.0230432060112711,0
+"CID44971","U50_S4_N50","natural","fraccion_celular","Endothelial",0.0271725519659404,0.0193339446303572
+"CID4515","U50_S4_N50","natural","fraccion_celular","Endothelial",0.0294046758255001,0.180317495333668
+"CID4530N","U50_S4_N50","natural","fraccion_celular","Endothelial",0.23043774098435,0.336567244198709
+"CID3586","BASE","simulated","fraccion_celular","Endothelial",0.0944,0.0884142168779191
+"CID3921","BASE","simulated","fraccion_celular","Endothelial",0.114733333333333,0.0884142168779191
+"CID4290A","BASE","simulated","fraccion_celular","Endothelial",0.118733333333333,0.0884142168779191
+"CID4398","BASE","simulated","fraccion_celular","Endothelial",0.1004,0.0884142168779191
+"CID4495","BASE","simulated","fraccion_celular","Endothelial",0.0618,0.0884142168779191
+"CID44971","BASE","simulated","fraccion_celular","Endothelial",0.078,0.0884142168779191
+"CID4515","BASE","simulated","fraccion_celular","Endothelial",0.0770666666666667,0.0884142168779191
+"CID4530N","BASE","simulated","fraccion_celular","Endothelial",0.155933333333333,0.0884142168779191
+"CID3586","MuSiC","simulated","fraccion_celular","Endothelial",0.0944,0.0278357182185704
+"CID3921","MuSiC","simulated","fraccion_celular","Endothelial",0.114733333333333,0.0852818137123512
+"CID4290A","MuSiC","simulated","fraccion_celular","Endothelial",0.118733333333333,0.095489283431921
+"CID4398","MuSiC","simulated","fraccion_celular","Endothelial",0.1004,0.0445233146121555
+"CID4495","MuSiC","simulated","fraccion_celular","Endothelial",0.0618,0.0448605713752871
+"CID44971","MuSiC","simulated","fraccion_celular","Endothelial",0.078,0.0515811870369757
+"CID4515","MuSiC","simulated","fraccion_celular","Endothelial",0.0770666666666667,0.087040017997821
+"CID4530N","MuSiC","simulated","fraccion_celular","Endothelial",0.155933333333333,0.113776921380087
+"CID3586","U50_S4_N50","simulated","fraccion_celular","Endothelial",0.0944,0.121933579520025
+"CID3921","U50_S4_N50","simulated","fraccion_celular","Endothelial",0.114733333333333,0.0947790704303527
+"CID4290A","U50_S4_N50","simulated","fraccion_celular","Endothelial",0.118733333333333,0.100114870450921
+"CID4398","U50_S4_N50","simulated","fraccion_celular","Endothelial",0.1004,0.260077022881325
+"CID4495","U50_S4_N50","simulated","fraccion_celular","Endothelial",0.0618,0.00976737494667598
+"CID44971","U50_S4_N50","simulated","fraccion_celular","Endothelial",0.078,0.0181407616683921
+"CID4515","U50_S4_N50","simulated","fraccion_celular","Endothelial",0.0770666666666667,0.178187139426383
+"CID4530N","U50_S4_N50","simulated","fraccion_celular","Endothelial",0.155933333333333,0.253103300378176
+"CID3586","BASE","natural","fraccion_UMI","Endothelial",0.0240026176633238,0.0884142168779191
+"CID3921","BASE","natural","fraccion_UMI","Endothelial",0.0559014974441102,0.0884142168779191
+"CID4290A","BASE","natural","fraccion_UMI","Endothelial",0.0258918361872198,0.0884142168779191
+"CID4398","BASE","natural","fraccion_UMI","Endothelial",0.0497845130002096,0.0884142168779191
+"CID4495","BASE","natural","fraccion_UMI","Endothelial",0.0274350129462705,0.0884142168779191
+"CID44971","BASE","natural","fraccion_UMI","Endothelial",0.0281077328981475,0.0884142168779191
+"CID4515","BASE","natural","fraccion_UMI","Endothelial",0.0131495673922441,0.0884142168779191
+"CID4530N","BASE","natural","fraccion_UMI","Endothelial",0.195124736100498,0.0884142168779191
+"CID3586","MuSiC","natural","fraccion_UMI","Endothelial",0.0240026176633238,0.00415637393685112
+"CID3921","MuSiC","natural","fraccion_UMI","Endothelial",0.0559014974441102,0.0485820688404465
+"CID4290A","MuSiC","natural","fraccion_UMI","Endothelial",0.0258918361872198,0.0330117073046717
+"CID4398","MuSiC","natural","fraccion_UMI","Endothelial",0.0497845130002096,0.00492548064785465
+"CID4495","MuSiC","natural","fraccion_UMI","Endothelial",0.0274350129462705,0.0115810433623827
+"CID44971","MuSiC","natural","fraccion_UMI","Endothelial",0.0281077328981475,0.0176146676118205
+"CID4515","MuSiC","natural","fraccion_UMI","Endothelial",0.0131495673922441,0.0522177322286068
+"CID4530N","MuSiC","natural","fraccion_UMI","Endothelial",0.195124736100498,0.175930666500767
+"CID3586","U50_S4_N50","natural","fraccion_UMI","Endothelial",0.0240026176633238,0.0382998590265965
+"CID3921","U50_S4_N50","natural","fraccion_UMI","Endothelial",0.0559014974441102,0.0480911812744874
+"CID4290A","U50_S4_N50","natural","fraccion_UMI","Endothelial",0.0258918361872198,0.00027055490403873
+"CID4398","U50_S4_N50","natural","fraccion_UMI","Endothelial",0.0497845130002096,0.11109856578518
+"CID4495","U50_S4_N50","natural","fraccion_UMI","Endothelial",0.0274350129462705,0
+"CID44971","U50_S4_N50","natural","fraccion_UMI","Endothelial",0.0281077328981475,0.0193339446303572
+"CID4515","U50_S4_N50","natural","fraccion_UMI","Endothelial",0.0131495673922441,0.180317495333668
+"CID4530N","U50_S4_N50","natural","fraccion_UMI","Endothelial",0.195124736100498,0.336567244198709
+"CID3586","BASE","simulated","fraccion_UMI","Endothelial",0.0693242854934441,0.0884142168779191
+"CID3921","BASE","simulated","fraccion_UMI","Endothelial",0.0878726506621019,0.0884142168779191
+"CID4290A","BASE","simulated","fraccion_UMI","Endothelial",0.107922978249566,0.0884142168779191
+"CID4398","BASE","simulated","fraccion_UMI","Endothelial",0.118105815280708,0.0884142168779191
+"CID4495","BASE","simulated","fraccion_UMI","Endothelial",0.0642448590438182,0.0884142168779191
+"CID44971","BASE","simulated","fraccion_UMI","Endothelial",0.0641337024699584,0.0884142168779191
+"CID4515","BASE","simulated","fraccion_UMI","Endothelial",0.0621331627092531,0.0884142168779191
+"CID4530N","BASE","simulated","fraccion_UMI","Endothelial",0.142120914422025,0.0884142168779191
+"CID3586","MuSiC","simulated","fraccion_UMI","Endothelial",0.0693242854934441,0.0278357182185704
+"CID3921","MuSiC","simulated","fraccion_UMI","Endothelial",0.0878726506621019,0.0852818137123512
+"CID4290A","MuSiC","simulated","fraccion_UMI","Endothelial",0.107922978249566,0.095489283431921
+"CID4398","MuSiC","simulated","fraccion_UMI","Endothelial",0.118105815280708,0.0445233146121555
+"CID4495","MuSiC","simulated","fraccion_UMI","Endothelial",0.0642448590438182,0.0448605713752871
+"CID44971","MuSiC","simulated","fraccion_UMI","Endothelial",0.0641337024699584,0.0515811870369757
+"CID4515","MuSiC","simulated","fraccion_UMI","Endothelial",0.0621331627092531,0.087040017997821
+"CID4530N","MuSiC","simulated","fraccion_UMI","Endothelial",0.142120914422025,0.113776921380087
+"CID3586","U50_S4_N50","simulated","fraccion_UMI","Endothelial",0.0693242854934441,0.121933579520025
+"CID3921","U50_S4_N50","simulated","fraccion_UMI","Endothelial",0.0878726506621019,0.0947790704303527
+"CID4290A","U50_S4_N50","simulated","fraccion_UMI","Endothelial",0.107922978249566,0.100114870450921
+"CID4398","U50_S4_N50","simulated","fraccion_UMI","Endothelial",0.118105815280708,0.260077022881325
+"CID4495","U50_S4_N50","simulated","fraccion_UMI","Endothelial",0.0642448590438182,0.00976737494667598
+"CID44971","U50_S4_N50","simulated","fraccion_UMI","Endothelial",0.0641337024699584,0.0181407616683921
+"CID4515","U50_S4_N50","simulated","fraccion_UMI","Endothelial",0.0621331627092531,0.178187139426383
+"CID4530N","U50_S4_N50","simulated","fraccion_UMI","Endothelial",0.142120914422025,0.253103300378176
+"CID3586","BASE","natural","fraccion_celular","Myeloid",0.0323729362253156,0.111396139455014
+"CID3921","BASE","natural","fraccion_celular","Myeloid",0.127314814814815,0.111396139455014
+"CID4290A","BASE","natural","fraccion_celular","Myeloid",0.0589048194852306,0.111396139455014
+"CID4398","BASE","natural","fraccion_celular","Myeloid",0.0505504381037969,0.111396139455014
+"CID4495","BASE","natural","fraccion_celular","Myeloid",0.112335629304947,0.111396139455014
+"CID44971","BASE","natural","fraccion_celular","Myeloid",0.0856498873027799,0.111396139455014
+"CID4515","BASE","natural","fraccion_celular","Myeloid",0.135695348276693,0.111396139455014
+"CID4530N","BASE","natural","fraccion_celular","Myeloid",0.0217736448174189,0.111396139455014
+"CID3586","MuSiC","natural","fraccion_celular","Myeloid",0.0323729362253156,0
+"CID3921","MuSiC","natural","fraccion_celular","Myeloid",0.127314814814815,0.16572715918876
+"CID4290A","MuSiC","natural","fraccion_celular","Myeloid",0.0589048194852306,0.012768263533773
+"CID4398","MuSiC","natural","fraccion_celular","Myeloid",0.0505504381037969,0.000119439100680366
+"CID4495","MuSiC","natural","fraccion_celular","Myeloid",0.112335629304947,0.149405912503744
+"CID44971","MuSiC","natural","fraccion_celular","Myeloid",0.0856498873027799,0.0747511300195565
+"CID4515","MuSiC","natural","fraccion_celular","Myeloid",0.135695348276693,0.0664248299188151
+"CID4530N","MuSiC","natural","fraccion_celular","Myeloid",0.0217736448174189,0
+"CID3586","U50_S4_N50","natural","fraccion_celular","Myeloid",0.0323729362253156,0.0362136496866161
+"CID3921","U50_S4_N50","natural","fraccion_celular","Myeloid",0.127314814814815,0.112173569482399
+"CID4290A","U50_S4_N50","natural","fraccion_celular","Myeloid",0.0589048194852306,0.0590263886459442
+"CID4398","U50_S4_N50","natural","fraccion_celular","Myeloid",0.0505504381037969,0.0828352352133759
+"CID4495","U50_S4_N50","natural","fraccion_celular","Myeloid",0.112335629304947,0.0254815940740343
+"CID44971","U50_S4_N50","natural","fraccion_celular","Myeloid",0.0856498873027799,0.0955495085460628
+"CID4515","U50_S4_N50","natural","fraccion_celular","Myeloid",0.135695348276693,0.100746318578873
+"CID4530N","U50_S4_N50","natural","fraccion_celular","Myeloid",0.0217736448174189,0.0492068113168656
+"CID3586","BASE","simulated","fraccion_celular","Myeloid",0.123333333333333,0.111396139455014
+"CID3921","BASE","simulated","fraccion_celular","Myeloid",0.1442,0.111396139455014
+"CID4290A","BASE","simulated","fraccion_celular","Myeloid",0.115266666666667,0.111396139455014
+"CID4398","BASE","simulated","fraccion_celular","Myeloid",0.145333333333333,0.111396139455014
+"CID4495","BASE","simulated","fraccion_celular","Myeloid",0.128466666666667,0.111396139455014
+"CID44971","BASE","simulated","fraccion_celular","Myeloid",0.1048,0.111396139455014
+"CID4515","BASE","simulated","fraccion_celular","Myeloid",0.130933333333333,0.111396139455014
+"CID4530N","BASE","simulated","fraccion_celular","Myeloid",0.0791333333333333,0.111396139455014
+"CID3586","MuSiC","simulated","fraccion_celular","Myeloid",0.123333333333333,0.0387747583970811
+"CID3921","MuSiC","simulated","fraccion_celular","Myeloid",0.1442,0.207400413522738
+"CID4290A","MuSiC","simulated","fraccion_celular","Myeloid",0.115266666666667,0.0461069485474949
+"CID4398","MuSiC","simulated","fraccion_celular","Myeloid",0.145333333333333,0.0277722515973323
+"CID4495","MuSiC","simulated","fraccion_celular","Myeloid",0.128466666666667,0.20066769738119
+"CID44971","MuSiC","simulated","fraccion_celular","Myeloid",0.1048,0.0844461688368853
+"CID4515","MuSiC","simulated","fraccion_celular","Myeloid",0.130933333333333,0.061018564652729
+"CID4530N","MuSiC","simulated","fraccion_celular","Myeloid",0.0791333333333333,0.0196715110190282
+"CID3586","U50_S4_N50","simulated","fraccion_celular","Myeloid",0.123333333333333,0.10671765725316
+"CID3921","U50_S4_N50","simulated","fraccion_celular","Myeloid",0.1442,0.136224641060576
+"CID4290A","U50_S4_N50","simulated","fraccion_celular","Myeloid",0.115266666666667,0.127352359279601
+"CID4398","U50_S4_N50","simulated","fraccion_celular","Myeloid",0.145333333333333,0.13786755839408
+"CID4495","U50_S4_N50","simulated","fraccion_celular","Myeloid",0.128466666666667,0.0529925026144629
+"CID44971","U50_S4_N50","simulated","fraccion_celular","Myeloid",0.1048,0.0700529205756348
+"CID4515","U50_S4_N50","simulated","fraccion_celular","Myeloid",0.130933333333333,0.0843719300647636
+"CID4530N","U50_S4_N50","simulated","fraccion_celular","Myeloid",0.0791333333333333,0.0652524705095864
+"CID3586","BASE","natural","fraccion_UMI","Myeloid",0.0621195077895417,0.111396139455014
+"CID3921","BASE","natural","fraccion_UMI","Myeloid",0.17160812884805,0.111396139455014
+"CID4290A","BASE","natural","fraccion_UMI","Myeloid",0.0257488950070276,0.111396139455014
+"CID4398","BASE","natural","fraccion_UMI","Myeloid",0.124333812193333,0.111396139455014
+"CID4495","BASE","natural","fraccion_UMI","Myeloid",0.196595057771378,0.111396139455014
+"CID44971","BASE","natural","fraccion_UMI","Myeloid",0.110624203432804,0.111396139455014
+"CID4515","BASE","natural","fraccion_UMI","Myeloid",0.0585524152748478,0.111396139455014
+"CID4530N","BASE","natural","fraccion_UMI","Myeloid",0.0119163812598273,0.111396139455014
+"CID3586","MuSiC","natural","fraccion_UMI","Myeloid",0.0621195077895417,0
+"CID3921","MuSiC","natural","fraccion_UMI","Myeloid",0.17160812884805,0.16572715918876
+"CID4290A","MuSiC","natural","fraccion_UMI","Myeloid",0.0257488950070276,0.012768263533773
+"CID4398","MuSiC","natural","fraccion_UMI","Myeloid",0.124333812193333,0.000119439100680366
+"CID4495","MuSiC","natural","fraccion_UMI","Myeloid",0.196595057771378,0.149405912503744
+"CID44971","MuSiC","natural","fraccion_UMI","Myeloid",0.110624203432804,0.0747511300195565
+"CID4515","MuSiC","natural","fraccion_UMI","Myeloid",0.0585524152748478,0.0664248299188151
+"CID4530N","MuSiC","natural","fraccion_UMI","Myeloid",0.0119163812598273,0
+"CID3586","U50_S4_N50","natural","fraccion_UMI","Myeloid",0.0621195077895417,0.0362136496866161
+"CID3921","U50_S4_N50","natural","fraccion_UMI","Myeloid",0.17160812884805,0.112173569482399
+"CID4290A","U50_S4_N50","natural","fraccion_UMI","Myeloid",0.0257488950070276,0.0590263886459442
+"CID4398","U50_S4_N50","natural","fraccion_UMI","Myeloid",0.124333812193333,0.0828352352133759
+"CID4495","U50_S4_N50","natural","fraccion_UMI","Myeloid",0.196595057771378,0.0254815940740343
+"CID44971","U50_S4_N50","natural","fraccion_UMI","Myeloid",0.110624203432804,0.0955495085460628
+"CID4515","U50_S4_N50","natural","fraccion_UMI","Myeloid",0.0585524152748478,0.100746318578873
+"CID4530N","U50_S4_N50","natural","fraccion_UMI","Myeloid",0.0119163812598273,0.0492068113168656
+"CID3586","BASE","simulated","fraccion_UMI","Myeloid",0.183530641106337,0.111396139455014
+"CID3921","BASE","simulated","fraccion_UMI","Myeloid",0.179775030350652,0.111396139455014
+"CID4290A","BASE","simulated","fraccion_UMI","Myeloid",0.0898822430345148,0.111396139455014
+"CID4398","BASE","simulated","fraccion_UMI","Myeloid",0.193435802235193,0.111396139455014
+"CID4495","BASE","simulated","fraccion_UMI","Myeloid",0.198650210225451,0.111396139455014
+"CID44971","BASE","simulated","fraccion_UMI","Myeloid",0.11580210254672,0.111396139455014
+"CID4515","BASE","simulated","fraccion_UMI","Myeloid",0.087040583361131,0.111396139455014
+"CID4530N","BASE","simulated","fraccion_UMI","Myeloid",0.0523019103066579,0.111396139455014
+"CID3586","MuSiC","simulated","fraccion_UMI","Myeloid",0.183530641106337,0.0387747583970811
+"CID3921","MuSiC","simulated","fraccion_UMI","Myeloid",0.179775030350652,0.207400413522738
+"CID4290A","MuSiC","simulated","fraccion_UMI","Myeloid",0.0898822430345148,0.0461069485474949
+"CID4398","MuSiC","simulated","fraccion_UMI","Myeloid",0.193435802235193,0.0277722515973323
+"CID4495","MuSiC","simulated","fraccion_UMI","Myeloid",0.198650210225451,0.20066769738119
+"CID44971","MuSiC","simulated","fraccion_UMI","Myeloid",0.11580210254672,0.0844461688368853
+"CID4515","MuSiC","simulated","fraccion_UMI","Myeloid",0.087040583361131,0.061018564652729
+"CID4530N","MuSiC","simulated","fraccion_UMI","Myeloid",0.0523019103066579,0.0196715110190282
+"CID3586","U50_S4_N50","simulated","fraccion_UMI","Myeloid",0.183530641106337,0.10671765725316
+"CID3921","U50_S4_N50","simulated","fraccion_UMI","Myeloid",0.179775030350652,0.136224641060576
+"CID4290A","U50_S4_N50","simulated","fraccion_UMI","Myeloid",0.0898822430345148,0.127352359279601
+"CID4398","U50_S4_N50","simulated","fraccion_UMI","Myeloid",0.193435802235193,0.13786755839408
+"CID4495","U50_S4_N50","simulated","fraccion_UMI","Myeloid",0.198650210225451,0.0529925026144629
+"CID44971","U50_S4_N50","simulated","fraccion_UMI","Myeloid",0.11580210254672,0.0700529205756348
+"CID4515","U50_S4_N50","simulated","fraccion_UMI","Myeloid",0.087040583361131,0.0843719300647636
+"CID4530N","U50_S4_N50","simulated","fraccion_UMI","Myeloid",0.0523019103066579,0.0652524705095864
+"CID3586","BASE","natural","fraccion_celular","Normal Epithelial",0.112981547426352,0.0215876353319861
+"CID3921","BASE","natural","fraccion_celular","Normal Epithelial",0,0.0215876353319861
+"CID4290A","BASE","natural","fraccion_celular","Normal Epithelial",0.00310934531007082,0.0215876353319861
+"CID4398","BASE","natural","fraccion_celular","Normal Epithelial",0,0.0215876353319861
+"CID4495","BASE","natural","fraccion_celular","Normal Epithelial",0,0.0215876353319861
+"CID44971","BASE","natural","fraccion_celular","Normal Epithelial",0.0920360631104433,0.0215876353319861
+"CID4515","BASE","natural","fraccion_celular","Normal Epithelial",0.00867678958785249,0.0215876353319861
+"CID4530N","BASE","natural","fraccion_celular","Normal Epithelial",0.0902699024722159,0.0215876353319861
+"CID3586","MuSiC","natural","fraccion_celular","Normal Epithelial",0.112981547426352,0.0808970591148057
+"CID3921","MuSiC","natural","fraccion_celular","Normal Epithelial",0,0.0614652978291372
+"CID4290A","MuSiC","natural","fraccion_celular","Normal Epithelial",0.00310934531007082,0.148128282480564
+"CID4398","MuSiC","natural","fraccion_celular","Normal Epithelial",0,0.000367016777158812
+"CID4495","MuSiC","natural","fraccion_celular","Normal Epithelial",0,0.0252345253741342
+"CID44971","MuSiC","natural","fraccion_celular","Normal Epithelial",0.0920360631104433,0.153359907030734
+"CID4515","MuSiC","natural","fraccion_celular","Normal Epithelial",0.00867678958785249,0.256494995210179
+"CID4530N","MuSiC","natural","fraccion_celular","Normal Epithelial",0.0902699024722159,0.362827163516672
+"CID3586","U50_S4_N50","natural","fraccion_celular","Normal Epithelial",0.112981547426352,0.030056780932152
+"CID3921","U50_S4_N50","natural","fraccion_celular","Normal Epithelial",0,0.00106897948705379
+"CID4290A","U50_S4_N50","natural","fraccion_celular","Normal Epithelial",0.00310934531007082,0.200370720881355
+"CID4398","U50_S4_N50","natural","fraccion_celular","Normal Epithelial",0,0.0417796472276755
+"CID4495","U50_S4_N50","natural","fraccion_celular","Normal Epithelial",0,0.00530731854218875
+"CID44971","U50_S4_N50","natural","fraccion_celular","Normal Epithelial",0.0920360631104433,0.176285073266503
+"CID4515","U50_S4_N50","natural","fraccion_celular","Normal Epithelial",0.00867678958785249,0.632070642051288
+"CID4530N","U50_S4_N50","natural","fraccion_celular","Normal Epithelial",0.0902699024722159,0.206806487592854
+"CID3586","BASE","simulated","fraccion_celular","Normal Epithelial",0.1466,0.0215876353319861
+"CID3921","BASE","simulated","fraccion_celular","Normal Epithelial",0,0.0215876353319861
+"CID4290A","BASE","simulated","fraccion_celular","Normal Epithelial",0.0234666666666667,0.0215876353319861
+"CID4398","BASE","simulated","fraccion_celular","Normal Epithelial",0,0.0215876353319861
+"CID4495","BASE","simulated","fraccion_celular","Normal Epithelial",0,0.0215876353319861
+"CID44971","BASE","simulated","fraccion_celular","Normal Epithelial",0.101866666666667,0.0215876353319861
+"CID4515","BASE","simulated","fraccion_celular","Normal Epithelial",0.0434666666666667,0.0215876353319861
+"CID4530N","BASE","simulated","fraccion_celular","Normal Epithelial",0.1272,0.0215876353319861
+"CID3586","MuSiC","simulated","fraccion_celular","Normal Epithelial",0.1466,0.11070879755033
+"CID3921","MuSiC","simulated","fraccion_celular","Normal Epithelial",0,0.0704556639915691
+"CID4290A","MuSiC","simulated","fraccion_celular","Normal Epithelial",0.0234666666666667,0.149078107655779
+"CID4398","MuSiC","simulated","fraccion_celular","Normal Epithelial",0,0.000828437749629856
+"CID4495","MuSiC","simulated","fraccion_celular","Normal Epithelial",0,0.040939759738722
+"CID44971","MuSiC","simulated","fraccion_celular","Normal Epithelial",0.101866666666667,0.182543657692275
+"CID4515","MuSiC","simulated","fraccion_celular","Normal Epithelial",0.0434666666666667,0.161688281007085
+"CID4530N","MuSiC","simulated","fraccion_celular","Normal Epithelial",0.1272,0.336594536125949
+"CID3586","U50_S4_N50","simulated","fraccion_celular","Normal Epithelial",0.1466,0.04323574139707
+"CID3921","U50_S4_N50","simulated","fraccion_celular","Normal Epithelial",0,0.00746975640878796
+"CID4290A","U50_S4_N50","simulated","fraccion_celular","Normal Epithelial",0.0234666666666667,0.215070614583867
+"CID4398","U50_S4_N50","simulated","fraccion_celular","Normal Epithelial",0,0.0746782836687225
+"CID4495","U50_S4_N50","simulated","fraccion_celular","Normal Epithelial",0,0.00857671769289664
+"CID44971","U50_S4_N50","simulated","fraccion_celular","Normal Epithelial",0.101866666666667,0.127972986919677
+"CID4515","U50_S4_N50","simulated","fraccion_celular","Normal Epithelial",0.0434666666666667,0.364684210537207
+"CID4530N","U50_S4_N50","simulated","fraccion_celular","Normal Epithelial",0.1272,0.246362897766118
+"CID3586","BASE","natural","fraccion_UMI","Normal Epithelial",0.295924159217803,0.0215876353319861
+"CID3921","BASE","natural","fraccion_UMI","Normal Epithelial",0,0.0215876353319861
+"CID4290A","BASE","natural","fraccion_UMI","Normal Epithelial",0.00387256777525756,0.0215876353319861
+"CID4398","BASE","natural","fraccion_UMI","Normal Epithelial",0,0.0215876353319861
+"CID4495","BASE","natural","fraccion_UMI","Normal Epithelial",0,0.0215876353319861
+"CID44971","BASE","natural","fraccion_UMI","Normal Epithelial",0.17473559772793,0.0215876353319861
+"CID4515","BASE","natural","fraccion_UMI","Normal Epithelial",0.00619990420078958,0.0215876353319861
+"CID4530N","BASE","natural","fraccion_UMI","Normal Epithelial",0.165896357531224,0.0215876353319861
+"CID3586","MuSiC","natural","fraccion_UMI","Normal Epithelial",0.295924159217803,0.0808970591148057
+"CID3921","MuSiC","natural","fraccion_UMI","Normal Epithelial",0,0.0614652978291372
+"CID4290A","MuSiC","natural","fraccion_UMI","Normal Epithelial",0.00387256777525756,0.148128282480564
+"CID4398","MuSiC","natural","fraccion_UMI","Normal Epithelial",0,0.000367016777158812
+"CID4495","MuSiC","natural","fraccion_UMI","Normal Epithelial",0,0.0252345253741342
+"CID44971","MuSiC","natural","fraccion_UMI","Normal Epithelial",0.17473559772793,0.153359907030734
+"CID4515","MuSiC","natural","fraccion_UMI","Normal Epithelial",0.00619990420078958,0.256494995210179
+"CID4530N","MuSiC","natural","fraccion_UMI","Normal Epithelial",0.165896357531224,0.362827163516672
+"CID3586","U50_S4_N50","natural","fraccion_UMI","Normal Epithelial",0.295924159217803,0.030056780932152
+"CID3921","U50_S4_N50","natural","fraccion_UMI","Normal Epithelial",0,0.00106897948705379
+"CID4290A","U50_S4_N50","natural","fraccion_UMI","Normal Epithelial",0.00387256777525756,0.200370720881355
+"CID4398","U50_S4_N50","natural","fraccion_UMI","Normal Epithelial",0,0.0417796472276755
+"CID4495","U50_S4_N50","natural","fraccion_UMI","Normal Epithelial",0,0.00530731854218875
+"CID44971","U50_S4_N50","natural","fraccion_UMI","Normal Epithelial",0.17473559772793,0.176285073266503
+"CID4515","U50_S4_N50","natural","fraccion_UMI","Normal Epithelial",0.00619990420078958,0.632070642051288
+"CID4530N","U50_S4_N50","natural","fraccion_UMI","Normal Epithelial",0.165896357531224,0.206806487592854
+"CID3586","BASE","simulated","fraccion_UMI","Normal Epithelial",0.318763196598883,0.0215876353319861
+"CID3921","BASE","simulated","fraccion_UMI","Normal Epithelial",0,0.0215876353319861
+"CID4290A","BASE","simulated","fraccion_UMI","Normal Epithelial",0.0531444359579529,0.0215876353319861
+"CID4398","BASE","simulated","fraccion_UMI","Normal Epithelial",0,0.0215876353319861
+"CID4495","BASE","simulated","fraccion_UMI","Normal Epithelial",0,0.0215876353319861
+"CID44971","BASE","simulated","fraccion_UMI","Normal Epithelial",0.170812223838339,0.0215876353319861
+"CID4515","BASE","simulated","fraccion_UMI","Normal Epithelial",0.054433523935813,0.0215876353319861
+"CID4530N","BASE","simulated","fraccion_UMI","Normal Epithelial",0.249847488516045,0.0215876353319861
+"CID3586","MuSiC","simulated","fraccion_UMI","Normal Epithelial",0.318763196598883,0.11070879755033
+"CID3921","MuSiC","simulated","fraccion_UMI","Normal Epithelial",0,0.0704556639915691
+"CID4290A","MuSiC","simulated","fraccion_UMI","Normal Epithelial",0.0531444359579529,0.149078107655779
+"CID4398","MuSiC","simulated","fraccion_UMI","Normal Epithelial",0,0.000828437749629856
+"CID4495","MuSiC","simulated","fraccion_UMI","Normal Epithelial",0,0.040939759738722
+"CID44971","MuSiC","simulated","fraccion_UMI","Normal Epithelial",0.170812223838339,0.182543657692275
+"CID4515","MuSiC","simulated","fraccion_UMI","Normal Epithelial",0.054433523935813,0.161688281007085
+"CID4530N","MuSiC","simulated","fraccion_UMI","Normal Epithelial",0.249847488516045,0.336594536125949
+"CID3586","U50_S4_N50","simulated","fraccion_UMI","Normal Epithelial",0.318763196598883,0.04323574139707
+"CID3921","U50_S4_N50","simulated","fraccion_UMI","Normal Epithelial",0,0.00746975640878796
+"CID4290A","U50_S4_N50","simulated","fraccion_UMI","Normal Epithelial",0.0531444359579529,0.215070614583867
+"CID4398","U50_S4_N50","simulated","fraccion_UMI","Normal Epithelial",0,0.0746782836687225
+"CID4495","U50_S4_N50","simulated","fraccion_UMI","Normal Epithelial",0,0.00857671769289664
+"CID44971","U50_S4_N50","simulated","fraccion_UMI","Normal Epithelial",0.170812223838339,0.127972986919677
+"CID4515","U50_S4_N50","simulated","fraccion_UMI","Normal Epithelial",0.054433523935813,0.364684210537207
+"CID4530N","U50_S4_N50","simulated","fraccion_UMI","Normal Epithelial",0.249847488516045,0.246362897766118
+"CID3586","BASE","natural","fraccion_celular","Plasmablasts",0,0.0282615950239644
+"CID3921","BASE","natural","fraccion_celular","Plasmablasts",0.0578703703703704,0.0282615950239644
+"CID4290A","BASE","natural","fraccion_celular","Plasmablasts",0,0.0282615950239644
+"CID4398","BASE","natural","fraccion_celular","Plasmablasts",0.0204448438553134,0.0282615950239644
+"CID4495","BASE","natural","fraccion_celular","Plasmablasts",0.12773951158422,0.0282615950239644
+"CID44971","BASE","natural","fraccion_celular","Plasmablasts",0.00601051840721262,0.0282615950239644
+"CID4515","BASE","natural","fraccion_celular","Plasmablasts",0.00867678958785249,0.0282615950239644
+"CID4530N","BASE","natural","fraccion_celular","Plasmablasts",0.0124744840099796,0.0282615950239644
+"CID3586","MuSiC","natural","fraccion_celular","Plasmablasts",0,0
+"CID3921","MuSiC","natural","fraccion_celular","Plasmablasts",0.0578703703703704,0.00301548924036772
+"CID4290A","MuSiC","natural","fraccion_celular","Plasmablasts",0,0
+"CID4398","MuSiC","natural","fraccion_celular","Plasmablasts",0.0204448438553134,0
+"CID4495","MuSiC","natural","fraccion_celular","Plasmablasts",0.12773951158422,0.0136630806730257
+"CID44971","MuSiC","natural","fraccion_celular","Plasmablasts",0.00601051840721262,0
+"CID4515","MuSiC","natural","fraccion_celular","Plasmablasts",0.00867678958785249,0
+"CID4530N","MuSiC","natural","fraccion_celular","Plasmablasts",0.0124744840099796,0
+"CID3586","U50_S4_N50","natural","fraccion_celular","Plasmablasts",0,0
+"CID3921","U50_S4_N50","natural","fraccion_celular","Plasmablasts",0.0578703703703704,0.000729892474379044
+"CID4290A","U50_S4_N50","natural","fraccion_celular","Plasmablasts",0,0
+"CID4398","U50_S4_N50","natural","fraccion_celular","Plasmablasts",0.0204448438553134,0.086739559733932
+"CID4495","U50_S4_N50","natural","fraccion_celular","Plasmablasts",0.12773951158422,0
+"CID44971","U50_S4_N50","natural","fraccion_celular","Plasmablasts",0.00601051840721262,0
+"CID4515","U50_S4_N50","natural","fraccion_celular","Plasmablasts",0.00867678958785249,0.00652717444065478
+"CID4530N","U50_S4_N50","natural","fraccion_celular","Plasmablasts",0.0124744840099796,0.00906637658383031
+"CID3586","BASE","simulated","fraccion_celular","Plasmablasts",0,0.0282615950239644
+"CID3921","BASE","simulated","fraccion_celular","Plasmablasts",0.0762666666666667,0.0282615950239644
+"CID4290A","BASE","simulated","fraccion_celular","Plasmablasts",0,0.0282615950239644
+"CID4398","BASE","simulated","fraccion_celular","Plasmablasts",0.091,0.0282615950239644
+"CID4495","BASE","simulated","fraccion_celular","Plasmablasts",0.134133333333333,0.0282615950239644
+"CID44971","BASE","simulated","fraccion_celular","Plasmablasts",0.0417333333333333,0.0282615950239644
+"CID4515","BASE","simulated","fraccion_celular","Plasmablasts",0.0435333333333333,0.0282615950239644
+"CID4530N","BASE","simulated","fraccion_celular","Plasmablasts",0.0524666666666667,0.0282615950239644
+"CID3586","MuSiC","simulated","fraccion_celular","Plasmablasts",0,0
+"CID3921","MuSiC","simulated","fraccion_celular","Plasmablasts",0.0762666666666667,0.00320836332017821
+"CID4290A","MuSiC","simulated","fraccion_celular","Plasmablasts",0,0
+"CID4398","MuSiC","simulated","fraccion_celular","Plasmablasts",0.091,0.0138171648181676
+"CID4495","MuSiC","simulated","fraccion_celular","Plasmablasts",0.134133333333333,0.0148390914000328
+"CID44971","MuSiC","simulated","fraccion_celular","Plasmablasts",0.0417333333333333,0.000680644530523804
+"CID4515","MuSiC","simulated","fraccion_celular","Plasmablasts",0.0435333333333333,0.0112911656398014
+"CID4530N","MuSiC","simulated","fraccion_celular","Plasmablasts",0.0524666666666667,0.00975717061612525
+"CID3586","U50_S4_N50","simulated","fraccion_celular","Plasmablasts",0,0
+"CID3921","U50_S4_N50","simulated","fraccion_celular","Plasmablasts",0.0762666666666667,0.00212413618953043
+"CID4290A","U50_S4_N50","simulated","fraccion_celular","Plasmablasts",0,0
+"CID4398","U50_S4_N50","simulated","fraccion_celular","Plasmablasts",0.091,0.245429020020314
+"CID4495","U50_S4_N50","simulated","fraccion_celular","Plasmablasts",0.134133333333333,0.000138458149267341
+"CID44971","U50_S4_N50","simulated","fraccion_celular","Plasmablasts",0.0417333333333333,0.000150977107987063
+"CID4515","U50_S4_N50","simulated","fraccion_celular","Plasmablasts",0.0435333333333333,0.0358056012168692
+"CID4530N","U50_S4_N50","simulated","fraccion_celular","Plasmablasts",0.0524666666666667,0.0419147048738805
+"CID3586","BASE","natural","fraccion_UMI","Plasmablasts",0,0.0282615950239644
+"CID3921","BASE","natural","fraccion_UMI","Plasmablasts",0.0453683554618224,0.0282615950239644
+"CID4290A","BASE","natural","fraccion_UMI","Plasmablasts",0,0.0282615950239644
+"CID4398","BASE","natural","fraccion_UMI","Plasmablasts",0.0817684712247699,0.0282615950239644
+"CID4495","BASE","natural","fraccion_UMI","Plasmablasts",0.203517775767746,0.0282615950239644
+"CID44971","BASE","natural","fraccion_UMI","Plasmablasts",0.013275992426887,0.0282615950239644
+"CID4515","BASE","natural","fraccion_UMI","Plasmablasts",0.00504853940828519,0.0282615950239644
+"CID4530N","BASE","natural","fraccion_UMI","Plasmablasts",0.011643131281583,0.0282615950239644
+"CID3586","MuSiC","natural","fraccion_UMI","Plasmablasts",0,0
+"CID3921","MuSiC","natural","fraccion_UMI","Plasmablasts",0.0453683554618224,0.00301548924036772
+"CID4290A","MuSiC","natural","fraccion_UMI","Plasmablasts",0,0
+"CID4398","MuSiC","natural","fraccion_UMI","Plasmablasts",0.0817684712247699,0
+"CID4495","MuSiC","natural","fraccion_UMI","Plasmablasts",0.203517775767746,0.0136630806730257
+"CID44971","MuSiC","natural","fraccion_UMI","Plasmablasts",0.013275992426887,0
+"CID4515","MuSiC","natural","fraccion_UMI","Plasmablasts",0.00504853940828519,0
+"CID4530N","MuSiC","natural","fraccion_UMI","Plasmablasts",0.011643131281583,0
+"CID3586","U50_S4_N50","natural","fraccion_UMI","Plasmablasts",0,0
+"CID3921","U50_S4_N50","natural","fraccion_UMI","Plasmablasts",0.0453683554618224,0.000729892474379044
+"CID4290A","U50_S4_N50","natural","fraccion_UMI","Plasmablasts",0,0
+"CID4398","U50_S4_N50","natural","fraccion_UMI","Plasmablasts",0.0817684712247699,0.086739559733932
+"CID4495","U50_S4_N50","natural","fraccion_UMI","Plasmablasts",0.203517775767746,0
+"CID44971","U50_S4_N50","natural","fraccion_UMI","Plasmablasts",0.013275992426887,0
+"CID4515","U50_S4_N50","natural","fraccion_UMI","Plasmablasts",0.00504853940828519,0.00652717444065478
+"CID4530N","U50_S4_N50","natural","fraccion_UMI","Plasmablasts",0.011643131281583,0.00906637658383031
+"CID3586","BASE","simulated","fraccion_UMI","Plasmablasts",0,0.0282615950239644
+"CID3921","BASE","simulated","fraccion_UMI","Plasmablasts",0.0545928989357526,0.0282615950239644
+"CID4290A","BASE","simulated","fraccion_UMI","Plasmablasts",0,0.0282615950239644
+"CID4398","BASE","simulated","fraccion_UMI","Plasmablasts",0.20106175354196,0.0282615950239644
+"CID4495","BASE","simulated","fraccion_UMI","Plasmablasts",0.196306437290162,0.0282615950239644
+"CID44971","BASE","simulated","fraccion_UMI","Plasmablasts",0.0698163686011528,0.0282615950239644
+"CID4515","BASE","simulated","fraccion_UMI","Plasmablasts",0.0438423462985933,0.0282615950239644
+"CID4530N","BASE","simulated","fraccion_UMI","Plasmablasts",0.0579693411556062,0.0282615950239644
+"CID3586","MuSiC","simulated","fraccion_UMI","Plasmablasts",0,0
+"CID3921","MuSiC","simulated","fraccion_UMI","Plasmablasts",0.0545928989357526,0.00320836332017821
+"CID4290A","MuSiC","simulated","fraccion_UMI","Plasmablasts",0,0
+"CID4398","MuSiC","simulated","fraccion_UMI","Plasmablasts",0.20106175354196,0.0138171648181676
+"CID4495","MuSiC","simulated","fraccion_UMI","Plasmablasts",0.196306437290162,0.0148390914000328
+"CID44971","MuSiC","simulated","fraccion_UMI","Plasmablasts",0.0698163686011528,0.000680644530523804
+"CID4515","MuSiC","simulated","fraccion_UMI","Plasmablasts",0.0438423462985933,0.0112911656398014
+"CID4530N","MuSiC","simulated","fraccion_UMI","Plasmablasts",0.0579693411556062,0.00975717061612525
+"CID3586","U50_S4_N50","simulated","fraccion_UMI","Plasmablasts",0,0
+"CID3921","U50_S4_N50","simulated","fraccion_UMI","Plasmablasts",0.0545928989357526,0.00212413618953043
+"CID4290A","U50_S4_N50","simulated","fraccion_UMI","Plasmablasts",0,0
+"CID4398","U50_S4_N50","simulated","fraccion_UMI","Plasmablasts",0.20106175354196,0.245429020020314
+"CID4495","U50_S4_N50","simulated","fraccion_UMI","Plasmablasts",0.196306437290162,0.000138458149267341
+"CID44971","U50_S4_N50","simulated","fraccion_UMI","Plasmablasts",0.0698163686011528,0.000150977107987063
+"CID4515","U50_S4_N50","simulated","fraccion_UMI","Plasmablasts",0.0438423462985933,0.0358056012168692
+"CID4530N","U50_S4_N50","simulated","fraccion_UMI","Plasmablasts",0.0579693411556062,0.0419147048738805
+"CID3586","BASE","natural","fraccion_celular","PVL",0.00339915830365814,0.0819138520107668
+"CID3921","BASE","natural","fraccion_celular","PVL",0.0238095238095238,0.0819138520107668
+"CID4290A","BASE","natural","fraccion_celular","PVL",0.0241837968561064,0.0819138520107668
+"CID4398","BASE","natural","fraccion_celular","PVL",0.0195461694001348,0.0819138520107668
+"CID4495","BASE","natural","fraccion_celular","PVL",0.0239198497182217,0.0819138520107668
+"CID44971","BASE","natural","fraccion_celular","PVL",0.0113949411470073,0.0819138520107668
+"CID4515","BASE","natural","fraccion_celular","PVL",0.029645697758496,0.0819138520107668
+"CID4530N","BASE","natural","fraccion_celular","PVL",0.106373327285099,0.0819138520107668
+"CID3586","MuSiC","natural","fraccion_celular","PVL",0.00339915830365814,0.000512408333540448
+"CID3921","MuSiC","natural","fraccion_celular","PVL",0.0238095238095238,0.006586508792503
+"CID4290A","MuSiC","natural","fraccion_celular","PVL",0.0241837968561064,0
+"CID4398","MuSiC","natural","fraccion_celular","PVL",0.0195461694001348,0.00135089185306206
+"CID4495","MuSiC","natural","fraccion_celular","PVL",0.0239198497182217,0.0109632815768955
+"CID44971","MuSiC","natural","fraccion_celular","PVL",0.0113949411470073,0.0136437875345821
+"CID4515","MuSiC","natural","fraccion_celular","PVL",0.029645697758496,0
+"CID4530N","MuSiC","natural","fraccion_celular","PVL",0.106373327285099,0.0494631411866436
+"CID3586","U50_S4_N50","natural","fraccion_celular","PVL",0.00339915830365814,0
+"CID3921","U50_S4_N50","natural","fraccion_celular","PVL",0.0238095238095238,0.0180940059864198
+"CID4290A","U50_S4_N50","natural","fraccion_celular","PVL",0.0241837968561064,0.0114281200386793
+"CID4398","U50_S4_N50","natural","fraccion_celular","PVL",0.0195461694001348,0
+"CID4495","U50_S4_N50","natural","fraccion_celular","PVL",0.0239198497182217,0.00756495149631942
+"CID44971","U50_S4_N50","natural","fraccion_celular","PVL",0.0113949411470073,0.00562542735701396
+"CID4515","U50_S4_N50","natural","fraccion_celular","PVL",0.029645697758496,0
+"CID4530N","U50_S4_N50","natural","fraccion_celular","PVL",0.106373327285099,0.0201638826922581
+"CID3586","BASE","simulated","fraccion_celular","PVL",0.0288,0.0819138520107668
+"CID3921","BASE","simulated","fraccion_celular","PVL",0.0652,0.0819138520107668
+"CID4290A","BASE","simulated","fraccion_celular","PVL",0.0791333333333333,0.0819138520107668
+"CID4398","BASE","simulated","fraccion_celular","PVL",0.0867333333333333,0.0819138520107668
+"CID4495","BASE","simulated","fraccion_celular","PVL",0.0878,0.0819138520107668
+"CID44971","BASE","simulated","fraccion_celular","PVL",0.055,0.0819138520107668
+"CID4515","BASE","simulated","fraccion_celular","PVL",0.0786666666666667,0.0819138520107668
+"CID4530N","BASE","simulated","fraccion_celular","PVL",0.118866666666667,0.0819138520107668
+"CID3586","MuSiC","simulated","fraccion_celular","PVL",0.0288,0.0109181986446606
+"CID3921","MuSiC","simulated","fraccion_celular","PVL",0.0652,0.030587970060733
+"CID4290A","MuSiC","simulated","fraccion_celular","PVL",0.0791333333333333,0.0292962967105702
+"CID4398","MuSiC","simulated","fraccion_celular","PVL",0.0867333333333333,0.0395591794586834
+"CID4495","MuSiC","simulated","fraccion_celular","PVL",0.0878,0.0473055952725655
+"CID44971","MuSiC","simulated","fraccion_celular","PVL",0.055,0.0532713084988298
+"CID4515","MuSiC","simulated","fraccion_celular","PVL",0.0786666666666667,0.0312079043458629
+"CID4530N","MuSiC","simulated","fraccion_celular","PVL",0.118866666666667,0.0419082276786626
+"CID3586","U50_S4_N50","simulated","fraccion_celular","PVL",0.0288,0.00283735895103775
+"CID3921","U50_S4_N50","simulated","fraccion_celular","PVL",0.0652,0.0362912843634924
+"CID4290A","U50_S4_N50","simulated","fraccion_celular","PVL",0.0791333333333333,0.0328878176263876
+"CID4398","U50_S4_N50","simulated","fraccion_celular","PVL",0.0867333333333333,0.0157602976626287
+"CID4495","U50_S4_N50","simulated","fraccion_celular","PVL",0.0878,0.0182644524190652
+"CID44971","U50_S4_N50","simulated","fraccion_celular","PVL",0.055,0.0193858230735492
+"CID4515","U50_S4_N50","simulated","fraccion_celular","PVL",0.0786666666666667,0.0151747709864806
+"CID4530N","U50_S4_N50","simulated","fraccion_celular","PVL",0.118866666666667,0.0250951605921143
+"CID3586","BASE","natural","fraccion_UMI","PVL",0.00311473833115467,0.0819138520107668
+"CID3921","BASE","natural","fraccion_UMI","PVL",0.0129875480844689,0.0819138520107668
+"CID4290A","BASE","natural","fraccion_UMI","PVL",0.00770439657506428,0.0819138520107668
+"CID4398","BASE","natural","fraccion_UMI","PVL",0.0289797007163002,0.0819138520107668
+"CID4495","BASE","natural","fraccion_UMI","PVL",0.0175950450118566,0.0819138520107668
+"CID44971","BASE","natural","fraccion_UMI","PVL",0.00908275258489024,0.0819138520107668
+"CID4515","BASE","natural","fraccion_UMI","PVL",0.0112225969499108,0.0819138520107668
+"CID4530N","BASE","natural","fraccion_UMI","PVL",0.0349975480145102,0.0819138520107668
+"CID3586","MuSiC","natural","fraccion_UMI","PVL",0.00311473833115467,0.000512408333540448
+"CID3921","MuSiC","natural","fraccion_UMI","PVL",0.0129875480844689,0.006586508792503
+"CID4290A","MuSiC","natural","fraccion_UMI","PVL",0.00770439657506428,0
+"CID4398","MuSiC","natural","fraccion_UMI","PVL",0.0289797007163002,0.00135089185306206
+"CID4495","MuSiC","natural","fraccion_UMI","PVL",0.0175950450118566,0.0109632815768955
+"CID44971","MuSiC","natural","fraccion_UMI","PVL",0.00908275258489024,0.0136437875345821
+"CID4515","MuSiC","natural","fraccion_UMI","PVL",0.0112225969499108,0
+"CID4530N","MuSiC","natural","fraccion_UMI","PVL",0.0349975480145102,0.0494631411866436
+"CID3586","U50_S4_N50","natural","fraccion_UMI","PVL",0.00311473833115467,0
+"CID3921","U50_S4_N50","natural","fraccion_UMI","PVL",0.0129875480844689,0.0180940059864198
+"CID4290A","U50_S4_N50","natural","fraccion_UMI","PVL",0.00770439657506428,0.0114281200386793
+"CID4398","U50_S4_N50","natural","fraccion_UMI","PVL",0.0289797007163002,0
+"CID4495","U50_S4_N50","natural","fraccion_UMI","PVL",0.0175950450118566,0.00756495149631942
+"CID44971","U50_S4_N50","natural","fraccion_UMI","PVL",0.00908275258489024,0.00562542735701396
+"CID4515","U50_S4_N50","natural","fraccion_UMI","PVL",0.0112225969499108,0
+"CID4530N","U50_S4_N50","natural","fraccion_UMI","PVL",0.0349975480145102,0.0201638826922581
+"CID3586","BASE","simulated","fraccion_UMI","PVL",0.0210162745900389,0.0819138520107668
+"CID3921","BASE","simulated","fraccion_UMI","PVL",0.0321421543187726,0.0819138520107668
+"CID4290A","BASE","simulated","fraccion_UMI","PVL",0.0460401287545809,0.0819138520107668
+"CID4398","BASE","simulated","fraccion_UMI","PVL",0.0704280133590336,0.0819138520107668
+"CID4495","BASE","simulated","fraccion_UMI","PVL",0.057414005031641,0.0819138520107668
+"CID44971","BASE","simulated","fraccion_UMI","PVL",0.0350962077524157,0.0819138520107668
+"CID4515","BASE","simulated","fraccion_UMI","PVL",0.0542868197389678,0.0819138520107668
+"CID4530N","BASE","simulated","fraccion_UMI","PVL",0.0448654117876594,0.0819138520107668
+"CID3586","MuSiC","simulated","fraccion_UMI","PVL",0.0210162745900389,0.0109181986446606
+"CID3921","MuSiC","simulated","fraccion_UMI","PVL",0.0321421543187726,0.030587970060733
+"CID4290A","MuSiC","simulated","fraccion_UMI","PVL",0.0460401287545809,0.0292962967105702
+"CID4398","MuSiC","simulated","fraccion_UMI","PVL",0.0704280133590336,0.0395591794586834
+"CID4495","MuSiC","simulated","fraccion_UMI","PVL",0.057414005031641,0.0473055952725655
+"CID44971","MuSiC","simulated","fraccion_UMI","PVL",0.0350962077524157,0.0532713084988298
+"CID4515","MuSiC","simulated","fraccion_UMI","PVL",0.0542868197389678,0.0312079043458629
+"CID4530N","MuSiC","simulated","fraccion_UMI","PVL",0.0448654117876594,0.0419082276786626
+"CID3586","U50_S4_N50","simulated","fraccion_UMI","PVL",0.0210162745900389,0.00283735895103775
+"CID3921","U50_S4_N50","simulated","fraccion_UMI","PVL",0.0321421543187726,0.0362912843634924
+"CID4290A","U50_S4_N50","simulated","fraccion_UMI","PVL",0.0460401287545809,0.0328878176263876
+"CID4398","U50_S4_N50","simulated","fraccion_UMI","PVL",0.0704280133590336,0.0157602976626287
+"CID4495","U50_S4_N50","simulated","fraccion_UMI","PVL",0.057414005031641,0.0182644524190652
+"CID44971","U50_S4_N50","simulated","fraccion_UMI","PVL",0.0350962077524157,0.0193858230735492
+"CID4515","U50_S4_N50","simulated","fraccion_UMI","PVL",0.0542868197389678,0.0151747709864806
+"CID4530N","U50_S4_N50","simulated","fraccion_UMI","PVL",0.0448654117876594,0.0250951605921143
+"CID3586","BASE","natural","fraccion_celular","T-cells",0.743930074457753,0.312591749503217
+"CID3921","BASE","natural","fraccion_celular","T-cells",0.487103174603175,0.312591749503217
+"CID4290A","BASE","natural","fraccion_celular","T-cells",0.0936258421143548,0.312591749503217
+"CID4398","BASE","natural","fraccion_celular","T-cells",0.838687935295439,0.312591749503217
+"CID4495","BASE","natural","fraccion_celular","T-cells",0.438822792736381,0.312591749503217
+"CID44971","BASE","natural","fraccion_celular","T-cells",0.546706736789381,0.312591749503217
+"CID4515","BASE","natural","fraccion_celular","T-cells",0.100988189925283,0.312591749503217
+"CID4530N","BASE","natural","fraccion_celular","T-cells",0.0662281696529825,0.312591749503217
+"CID3586","MuSiC","natural","fraccion_celular","T-cells",0.743930074457753,0.586953824034751
+"CID3921","MuSiC","natural","fraccion_celular","T-cells",0.487103174603175,0.371673500546928
+"CID4290A","MuSiC","natural","fraccion_celular","T-cells",0.0936258421143548,0.054480749509074
+"CID4398","MuSiC","natural","fraccion_celular","T-cells",0.838687935295439,0.606342612409155
+"CID4495","MuSiC","natural","fraccion_celular","T-cells",0.438822792736381,0.398034258254431
+"CID44971","MuSiC","natural","fraccion_celular","T-cells",0.546706736789381,0.507344360370719
+"CID4515","MuSiC","natural","fraccion_celular","T-cells",0.100988189925283,0.289928065634935
+"CID4530N","MuSiC","natural","fraccion_celular","T-cells",0.0662281696529825,0
+"CID3586","U50_S4_N50","natural","fraccion_celular","T-cells",0.743930074457753,0.894561820195688
+"CID3921","U50_S4_N50","natural","fraccion_celular","T-cells",0.487103174603175,0.391958836022081
+"CID4290A","U50_S4_N50","natural","fraccion_celular","T-cells",0.0936258421143548,0.313803212239668
+"CID4398","U50_S4_N50","natural","fraccion_celular","T-cells",0.838687935295439,0.645576448951529
+"CID4495","U50_S4_N50","natural","fraccion_celular","T-cells",0.438822792736381,0
+"CID44971","U50_S4_N50","natural","fraccion_celular","T-cells",0.546706736789381,0.504493325911215
+"CID4515","U50_S4_N50","natural","fraccion_celular","T-cells",0.100988189925283,0
+"CID4530N","U50_S4_N50","natural","fraccion_celular","T-cells",0.0662281696529825,0.211062377579186
+"CID3586","BASE","simulated","fraccion_celular","T-cells",0.372533333333333,0.312591749503217
+"CID3921","BASE","simulated","fraccion_celular","T-cells",0.278533333333333,0.312591749503217
+"CID4290A","BASE","simulated","fraccion_celular","T-cells",0.135333333333333,0.312591749503217
+"CID4398","BASE","simulated","fraccion_celular","T-cells",0.4192,0.312591749503217
+"CID4495","BASE","simulated","fraccion_celular","T-cells",0.235133333333333,0.312591749503217
+"CID44971","BASE","simulated","fraccion_celular","T-cells",0.284933333333333,0.312591749503217
+"CID4515","BASE","simulated","fraccion_celular","T-cells",0.1426,0.312591749503217
+"CID4530N","BASE","simulated","fraccion_celular","T-cells",0.0971333333333333,0.312591749503217
+"CID3586","MuSiC","simulated","fraccion_celular","T-cells",0.372533333333333,0.284042945837659
+"CID3921","MuSiC","simulated","fraccion_celular","T-cells",0.278533333333333,0.201576170353302
+"CID4290A","MuSiC","simulated","fraccion_celular","T-cells",0.135333333333333,0.0332189704369113
+"CID4398","MuSiC","simulated","fraccion_celular","T-cells",0.4192,0.288334252193867
+"CID4495","MuSiC","simulated","fraccion_celular","T-cells",0.235133333333333,0.233724634501993
+"CID44971","MuSiC","simulated","fraccion_celular","T-cells",0.284933333333333,0.282345718412635
+"CID4515","MuSiC","simulated","fraccion_celular","T-cells",0.1426,0.283088856170837
+"CID4530N","MuSiC","simulated","fraccion_celular","T-cells",0.0971333333333333,0.00328493217943444
+"CID3586","U50_S4_N50","simulated","fraccion_celular","T-cells",0.372533333333333,0.600554025804912
+"CID3921","U50_S4_N50","simulated","fraccion_celular","T-cells",0.278533333333333,0.270146280399453
+"CID4290A","U50_S4_N50","simulated","fraccion_celular","T-cells",0.135333333333333,0.217356235008253
+"CID4398","U50_S4_N50","simulated","fraccion_celular","T-cells",0.4192,0.203767696922296
+"CID4495","U50_S4_N50","simulated","fraccion_celular","T-cells",0.235133333333333,0.0144536307163992
+"CID44971","U50_S4_N50","simulated","fraccion_celular","T-cells",0.284933333333333,0.192633511406762
+"CID4515","U50_S4_N50","simulated","fraccion_celular","T-cells",0.1426,0.226045987890084
+"CID4530N","U50_S4_N50","simulated","fraccion_celular","T-cells",0.0971333333333333,0.225763632149013
+"CID3586","BASE","natural","fraccion_UMI","T-cells",0.553885719258876,0.312591749503217
+"CID3921","BASE","natural","fraccion_UMI","T-cells",0.157808071893858,0.312591749503217
+"CID4290A","BASE","natural","fraccion_UMI","T-cells",0.0135092571191655,0.312591749503217
+"CID4398","BASE","natural","fraccion_UMI","T-cells",0.617409790921751,0.312591749503217
+"CID4495","BASE","natural","fraccion_UMI","T-cells",0.234903708427526,0.312591749503217
+"CID44971","BASE","natural","fraccion_UMI","T-cells",0.253554026336271,0.312591749503217
+"CID4515","BASE","natural","fraccion_UMI","T-cells",0.0158290854944787,0.312591749503217
+"CID4530N","BASE","natural","fraccion_UMI","T-cells",0.0118033187262252,0.312591749503217
+"CID3586","MuSiC","natural","fraccion_UMI","T-cells",0.553885719258876,0.586953824034751
+"CID3921","MuSiC","natural","fraccion_UMI","T-cells",0.157808071893858,0.371673500546928
+"CID4290A","MuSiC","natural","fraccion_UMI","T-cells",0.0135092571191655,0.054480749509074
+"CID4398","MuSiC","natural","fraccion_UMI","T-cells",0.617409790921751,0.606342612409155
+"CID4495","MuSiC","natural","fraccion_UMI","T-cells",0.234903708427526,0.398034258254431
+"CID44971","MuSiC","natural","fraccion_UMI","T-cells",0.253554026336271,0.507344360370719
+"CID4515","MuSiC","natural","fraccion_UMI","T-cells",0.0158290854944787,0.289928065634935
+"CID4530N","MuSiC","natural","fraccion_UMI","T-cells",0.0118033187262252,0
+"CID3586","U50_S4_N50","natural","fraccion_UMI","T-cells",0.553885719258876,0.894561820195688
+"CID3921","U50_S4_N50","natural","fraccion_UMI","T-cells",0.157808071893858,0.391958836022081
+"CID4290A","U50_S4_N50","natural","fraccion_UMI","T-cells",0.0135092571191655,0.313803212239668
+"CID4398","U50_S4_N50","natural","fraccion_UMI","T-cells",0.617409790921751,0.645576448951529
+"CID4495","U50_S4_N50","natural","fraccion_UMI","T-cells",0.234903708427526,0
+"CID44971","U50_S4_N50","natural","fraccion_UMI","T-cells",0.253554026336271,0.504493325911215
+"CID4515","U50_S4_N50","natural","fraccion_UMI","T-cells",0.0158290854944787,0
+"CID4530N","U50_S4_N50","natural","fraccion_UMI","T-cells",0.0118033187262252,0.211062377579186
+"CID3586","BASE","simulated","fraccion_UMI","T-cells",0.264532145136322,0.312591749503217
+"CID3921","BASE","simulated","fraccion_UMI","T-cells",0.0905568567897034,0.312591749503217
+"CID4290A","BASE","simulated","fraccion_UMI","T-cells",0.0331686402571927,0.312591749503217
+"CID4398","BASE","simulated","fraccion_UMI","T-cells",0.256109240845352,0.312591749503217
+"CID4495","BASE","simulated","fraccion_UMI","T-cells",0.117487434886545,0.312591749503217
+"CID44971","BASE","simulated","fraccion_UMI","T-cells",0.127497495249007,0.312591749503217
+"CID4515","BASE","simulated","fraccion_UMI","T-cells",0.0394018199513858,0.312591749503217
+"CID4530N","BASE","simulated","fraccion_UMI","T-cells",0.0208827182005054,0.312591749503217
+"CID3586","MuSiC","simulated","fraccion_UMI","T-cells",0.264532145136322,0.284042945837659
+"CID3921","MuSiC","simulated","fraccion_UMI","T-cells",0.0905568567897034,0.201576170353302
+"CID4290A","MuSiC","simulated","fraccion_UMI","T-cells",0.0331686402571927,0.0332189704369113
+"CID4398","MuSiC","simulated","fraccion_UMI","T-cells",0.256109240845352,0.288334252193867
+"CID4495","MuSiC","simulated","fraccion_UMI","T-cells",0.117487434886545,0.233724634501993
+"CID44971","MuSiC","simulated","fraccion_UMI","T-cells",0.127497495249007,0.282345718412635
+"CID4515","MuSiC","simulated","fraccion_UMI","T-cells",0.0394018199513858,0.283088856170837
+"CID4530N","MuSiC","simulated","fraccion_UMI","T-cells",0.0208827182005054,0.00328493217943444
+"CID3586","U50_S4_N50","simulated","fraccion_UMI","T-cells",0.264532145136322,0.600554025804912
+"CID3921","U50_S4_N50","simulated","fraccion_UMI","T-cells",0.0905568567897034,0.270146280399453
+"CID4290A","U50_S4_N50","simulated","fraccion_UMI","T-cells",0.0331686402571927,0.217356235008253
+"CID4398","U50_S4_N50","simulated","fraccion_UMI","T-cells",0.256109240845352,0.203767696922296
+"CID4495","U50_S4_N50","simulated","fraccion_UMI","T-cells",0.117487434886545,0.0144536307163992
+"CID44971","U50_S4_N50","simulated","fraccion_UMI","T-cells",0.127497495249007,0.192633511406762
+"CID4515","U50_S4_N50","simulated","fraccion_UMI","T-cells",0.0394018199513858,0.226045987890084
+"CID4530N","U50_S4_N50","simulated","fraccion_UMI","T-cells",0.0208827182005054,0.225763632149013
