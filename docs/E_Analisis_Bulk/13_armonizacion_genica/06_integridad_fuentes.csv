@@ -1,0 +1,9 @@
+"archivo","md5_antes","md5_despues","intacto"
+"data/processed/TCGA_BRCA/10_qc_completo/matriz_unstranded_1093.rds","09a478b46241c4d35a17f63f5855d979","09a478b46241c4d35a17f63f5855d979",TRUE
+"data/processed/TCGA_BRCA/10_qc_completo/anotacion_genes_GDC.csv","ac05887434c7e2d33b9520341914a6f4","ac05887434c7e2d33b9520341914a6f4",TRUE
+"data/processed/TCGA_BRCA/10_qc_completo/metricas_por_muestra.csv","2a4d1e2e4369845b9c97afb7541a44c7","2a4d1e2e4369845b9c97afb7541a44c7",TRUE
+"data/processed/TCGA_BRCA/12_auditoria_preservacion/01_flags_preservacion_por_muestra.csv","3bbb01caa0f5a0e4f0fdfac341b18c30","3bbb01caa0f5a0e4f0fdfac341b18c30",TRUE
+"data/processed/GSE176078/B/04_perfiles/01_conteos_agregados.rds","de354d5d3ee4483f2125d5f8e47cf7c5","de354d5d3ee4483f2125d5f8e47cf7c5",TRUE
+"data/processed/GSE176078/B/04_perfiles/04_metadata_perfiles.rds","a35491f12fe771cc0d269390cb5dd22c","a35491f12fe771cc0d269390cb5dd22c",TRUE
+"data/processed/GSE176078/B/06_referencias_definitivas/01_referencias_congeladas.rds","efc045af80485c84410984012fe35fdc","efc045af80485c84410984012fe35fdc",TRUE
+"docs/E_Analisis_Bulk/06_cohorte_completa/cohorte_1093_seleccionada.csv","7b38cf6ecad5fe21959d684ad6821d72","7b38cf6ecad5fe21959d684ad6821d72",TRUE

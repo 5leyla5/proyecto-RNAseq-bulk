@@ -19,3 +19,21 @@ renv/library/
 renv/staging/
 renv/sandbox/
 .DS_Store
+
+
+# Resultados individuales TCGA: conservar localmente
+/docs/E_Analisis_Bulk/16a_ABSOLUTE/01_cruce_50_muestras.csv
+/docs/E_Analisis_Bulk/16a_ABSOLUTE/02_predicciones_y_pureza.csv
+/docs/E_Analisis_Bulk/16a_ABSOLUTE/gdc_json/
+/docs/E_Analisis_Bulk/16b_TILs/01_TILs_fuente_sin_repeticiones.csv
+/docs/E_Analisis_Bulk/16b_TILs/02_cruce_50_muestras.csv
+/docs/E_Analisis_Bulk/16b_TILs/03_predicciones_y_TILs.csv
+/docs/E_Analisis_Bulk/17_PAM50/01_cruce_50_muestras.csv
+/docs/E_Analisis_Bulk/17_PAM50/02_predicciones_PAM50.csv
+
+# Auditorias individuales del piloto TCGA
+/docs/R_Rescate_TCGA/02_unidades/01_auditoria_por_muestra.csv
+/docs/R_Rescate_TCGA/02b_marcadores_unidades/05_cobertura_muestras.csv
+
+# Respaldos temporales
+*.bak

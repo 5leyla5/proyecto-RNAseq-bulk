@@ -1,0 +1,7 @@
+"path","md5_antes","md5_despues"
+"data/processed/TCGA_BRCA/15_piloto/01_entradas_piloto_50.rds","46085aa6e41d0c59f74a8576df201a0c","46085aa6e41d0c59f74a8576df201a0c"
+"data/processed/TCGA_BRCA/15_piloto/03_resultados_piloto.rds","2475ffa484f3c057dd24b5fb714e30a6","2475ffa484f3c057dd24b5fb714e30a6"
+"data/processed/GSE176078/B/06_referencias_definitivas/01_referencias_congeladas.rds","efc045af80485c84410984012fe35fdc","efc045af80485c84410984012fe35fdc"
+"docs/E_Analisis_Bulk/13_armonizacion_genica/02_auditoria_genes_single_cell.csv","35f778a00b505d3cea82a09083030bd0","35f778a00b505d3cea82a09083030bd0"
+"docs/E_Analisis_Bulk/14_cobertura_marcadores/01_auditoria_450_marcadores.csv","90933ee43a63f54d5e92d379f4b6e011","90933ee43a63f54d5e92d379f4b6e011"
+"data/processed/GSE176078/B/05f_MuSiC/01_sce_train.rds","e901324f8a4977598561550d68fd951f","e901324f8a4977598561550d68fd951f"

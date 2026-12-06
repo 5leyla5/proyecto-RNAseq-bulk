@@ -1,0 +1,13 @@
+"gene","target","estado_mapeo","en_firma_original","en_firma_425","mediana_TPM","mediana_CPM","detectados_tpm","detectados_counts"
+"CD3D","T-cells","Compartido univoco",TRUE,TRUE,19.6726,3.97508043447183,50,50
+"CD3E","T-cells","Compartido univoco",TRUE,TRUE,17.37365,12.8768908357571,50,50
+"TRAC","T-cells","Compartido univoco",TRUE,TRUE,77.23935,20.7974568062576,50,50
+"CD247","T-cells","Compartido univoco",TRUE,TRUE,3.66335,4.16962030687899,50,50
+"RGS5","PVL","Simbolo ambiguo en bulk",TRUE,FALSE,NA,NA,NA,NA
+"MCAM","PVL","Compartido univoco",TRUE,TRUE,46.49185,92.679884751033,50,50
+"CSPG4","PVL","Compartido univoco",FALSE,FALSE,8.9682,21.1875104076229,50,50
+"PDGFRB","PVL","Compartido univoco",FALSE,FALSE,91.0743,189.926018543452,50,50
+"ADIRF","PVL","Compartido univoco",TRUE,TRUE,0,0,0,0
+"CD79A","B-cells","Compartido univoco",TRUE,TRUE,11.26255,4.45776580803534,50,50
+"MS4A1","B-cells","Compartido univoco",TRUE,TRUE,1.1099,1.48273590270236,49,49
+"CD37","B-cells","Compartido univoco",TRUE,TRUE,12.07185,13.5785037249582,50,50

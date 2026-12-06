@@ -519,3 +519,11 @@ del objetivo D permanece pendiente.
 
 El informe se genera a partir de resultados
 previamente ejecutados y versionados.
+
+## Actualización final — 5–6 de diciembre de 2026
+
+Las entradas previas reflejan estados históricos, no tareas actuales. Se completó D sin reajustar referencias (MAE simulado BASE 8,4487; MuSiC 7,8110; NNLS 9,8403 pp; IC95% diferencia MuSiC–BASE [-1,9141; 0,9821] pp). Ante la interrupción de BeegFS se continuó en Windows. E10–E14 verificaron 1.093 muestras, 55 alertas QC, 20.288 genes compartidos y 425 marcadores mapeados. E15 evaluó 50 muestras y cuatro configuraciones. La sensibilidad Counts/TPM motivó R02 y R02b; el filtrado protein_coding estricto se descartó como corrección automática (solo 2/50 marcadores plasmablastos conservados). R03a agregó retrospectivamente las predicciones TEST en cuatro compartimentos; R03b y nuevos métodos quedaron como trabajo futuro.
+
+E16a corrigió un cruce erróneo de código TCGA frente a UUID GDC; se obtuvieron 48 coincidencias por vial. E16b obtuvo 42 coincidencias, 41 con código RNA exacto. E17 cruzó 35 muestras PAM50; las pruebas no fueron evaluables por el mínimo de cinco por grupo. Se corrigió el warning de stripchart y se verificaron cinco CSV idénticos mediante MD5. E18b consolidó D y E. F documenta limitaciones y conclusiones. No se ejecutó la deconvolución masiva ni se modificaron las firmas congeladas.
+
+La selección MuSiC TPM para contraste tumoral y NNLS425 TPM para contraste B+T se realizó retrospectivamente en el piloto. No se declara validación confirmatoria, superioridad estadística o proporciones clínicas verdaderas. Se mantiene la política de no publicar cruces individuales con datos clínicos o mediciones externas ni JSON de GDC. El estado de publicación se verificará mediante commit y push, no por esta actualización documental.

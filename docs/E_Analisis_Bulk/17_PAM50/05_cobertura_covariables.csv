@@ -1,0 +1,16 @@
+"subset","PAM50","n","age_available","age_median","stage_available","histology_available","QC_alerts"
+"all_matched","LumA",16,16,56,16,16,2
+"all_matched","LumB",8,8,63.5,8,8,0
+"all_matched","Her2",3,3,63,3,3,1
+"all_matched","Basal",7,7,59,7,6,0
+"all_matched","Normal",1,1,48,1,1,0
+"sin_alertas_QC","LumA",14,14,57.5,14,14,0
+"sin_alertas_QC","LumB",8,8,63.5,8,8,0
+"sin_alertas_QC","Her2",2,2,66,2,2,0
+"sin_alertas_QC","Basal",7,7,59,7,6,0
+"sin_alertas_QC","Normal",1,1,48,1,1,0
+"vial_exacto","LumA",14,14,54,14,14,2
+"vial_exacto","LumB",7,7,71,7,7,0
+"vial_exacto","Her2",2,2,66,2,2,0
+"vial_exacto","Basal",5,5,59,5,4,0
+"vial_exacto","Normal",1,1,48,1,1,0

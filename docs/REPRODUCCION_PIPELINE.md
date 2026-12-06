@@ -342,3 +342,30 @@ actualizadas del proyecto completo.
 - [README principal](../README.md).
 - [Historial y trazabilidad](HISTORIAL_Y_TRAZABILIDAD.md).
 - [Diccionario de variables](DICCIONARIO_VARIABLES.md).
+
+## Actualización final — 6 de diciembre de 2026
+
+Esta sección sustituye las afirmaciones de etapas pendientes de las secciones históricas anteriores. A–F se desarrollaron; E es un piloto de 50 muestras, no una deconvolución de 1.093. Tras problemas de acceso al montaje BeegFS de Kutral, la continuación y las auditorías finales se ejecutaron en Windows (R 4.5.3). Conservar los registros Slurm como evidencia histórica. No se ha demostrado restauración integral desde cero; R07 verificó únicamente regeneración del HTML Entrega 2 con entorno ya instalado.
+
+Desde la raíz del proyecto, con las fuentes originales, dependencias y objetos B06 disponibles, ejecutar en orden los siguientes scripts mediante `Rscript --vanilla <ruta>`. Los scripts pueden bloquear la sobrescritura de resultados completados; para reproducir usar una copia de trabajo limpia y conservar respaldos.
+
+| Orden | Script | Dependencia / resultado |
+|---|---|---|
+| 1 | [`10_qc_expresion_1093_windows.R`](../scripts/E_Analisis_Bulk/10_qc_expresion_1093_windows.R) | 1093 TSV y manifiesto |
+| 2 | [`11_auditar_atipicos_TCGA_BRCA_windows.R`](../scripts/E_Analisis_Bulk/11_auditar_atipicos_TCGA_BRCA_windows.R) | E10 |
+| 3 | [`12_auditar_flags_preservacion_windows.R`](../scripts/E_Analisis_Bulk/12_auditar_flags_preservacion_windows.R) | E11 |
+| 4 | [`13_armonizacion_genica.R`](../scripts/E_Analisis_Bulk/13_armonizacion_genica.R) | E12 y referencia |
+| 5 | [`14_cobertura_marcadores.R`](../scripts/E_Analisis_Bulk/14_cobertura_marcadores.R) | E13 y B06 |
+| 6 | [`15a_preparar_piloto.R`](../scripts/E_Analisis_Bulk/15a_preparar_piloto.R) | E14 y manifiesto piloto |
+| 7 | [`15c_deconvolucion_piloto.R`](../scripts/E_Analisis_Bulk/15c_deconvolucion_piloto.R) | E15a y B06 |
+| 8 | [`15d_auditoria_piloto.R`](../scripts/E_Analisis_Bulk/15d_auditoria_piloto.R) | E15c |
+| 9 | [`E16a_contraste_ABSOLUTE.R`](../scripts/E_Analisis_Bulk/E16a_contraste_ABSOLUTE.R) | E15c y ABSOLUTE; API GDC (jsonlite) |
+| 10 | [`E16b_contraste_TILs.R`](../scripts/E_Analisis_Bulk/E16b_contraste_TILs.R) | E16a y suplemento 7 (readxl) |
+| 11 | [`E17_asociacion_PAM50.R`](../scripts/E_Analisis_Bulk/E17_asociacion_PAM50.R) | E16a y Xena |
+| 12 | [`E18b_integracion_resultados.R`](../scripts/E_Analisis_Bulk/E18b_integracion_resultados.R) | D y E16–E17 |
+
+Auditorías complementarias (después de E15d): [R02](../scripts/R_Rescate_TCGA/R02_auditar_unidades_TCGA.R), [R02b](../scripts/R_Rescate_TCGA/R02b_auditar_marcadores_unidades.R), [R03a](../scripts/R_Rescate_TCGA/R03a_diagnostico_compartimentos.R). R03a usa predicciones TEST existentes de manera retrospectiva. No se ejecutó R03b.
+
+Insumos locales en `data/raw/TCGA_BRCA/validacion_externa/`: `TCGA_mastercalls.abs_tables_JSedit.fixed.txt` ([GDC](https://api.gdc.cancer.gov/data/4f277128-f793-4354-a13d-30cc7fe9f6b5)); `41467_2023_41385_MOESM10_ESM.xlsx` y `41467_2023_41385_MOESM3_ESM.pdf` ([Tran et al.](https://doi.org/10.1038/s41467-023-41385-5)); `BRCA_clinicalMatrix` ([Xena](https://tcga.xenahubs.net/download/TCGA.BRCA.sampleMap/BRCA_clinicalMatrix)). Verificar MD5 contra los registros de integridad de E16/E17. Los cruces individuales y JSON se regeneran localmente; no se publican. Las tablas agregadas y figuras se conservan en Git. No se afirma que renv haya sido restaurado íntegramente para E16–E18; consultar sessionInfo de cada ejecución.
+
+E17 se reejecutó tras corregir un argumento gráfico: los cinco CSV científicos conservaron MD5 idéntico y el código de salida fue cero. E18b integra resultados sin ajustar modelos. La generación histórica del diccionario no incluye la extensión final; ejecutar el actualizador documental solo sobre una copia previa al cierre.

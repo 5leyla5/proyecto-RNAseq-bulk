@@ -1,0 +1,11 @@
+"subset","model","outcome","PAM50","n","median","q25","q75","n_zero"
+"all_matched","MuSiC_tpm","Cancer_Epithelial","LumA",16,0.597899494263455,0.340325032987694,0.707690651017512,0
+"all_matched","MuSiC_tpm","Cancer_Epithelial","LumB",8,0.569853770753453,0.472507066649553,0.700010300726313,0
+"all_matched","MuSiC_tpm","Cancer_Epithelial","Her2",3,0.349504406909323,0.297930480002896,0.457758845384371,0
+"all_matched","MuSiC_tpm","Cancer_Epithelial","Basal",7,0.610097152126945,0.542777397607165,0.696750626015148,0
+"all_matched","MuSiC_tpm","Cancer_Epithelial","Normal",1,0.153497774842239,0.153497774842239,0.153497774842239,0
+"all_matched","NNLS425_tpm","B_plus_T","LumA",16,0.140641127311617,0.0800646751467739,0.329539620258733,2
+"all_matched","NNLS425_tpm","B_plus_T","LumB",8,0,0,0.0996357599574986,5
+"all_matched","NNLS425_tpm","B_plus_T","Her2",3,0.45844385184334,0.352528793961508,0.616173764535401,0
+"all_matched","NNLS425_tpm","B_plus_T","Basal",7,0.539703927664712,0.00364872097576603,0.592506870944144,2
+"all_matched","NNLS425_tpm","B_plus_T","Normal",1,0,0,0,1

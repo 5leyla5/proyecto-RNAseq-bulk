@@ -203,3 +203,93 @@ Desde la raiz del proyecto:
 ```r
 source('scripts/00_Reproducibilidad/01_diccionario_variables.R')
 ```
+
+## Extensión final E13–E18 (6 de diciembre de 2026)
+
+Los registros nuevos corresponden a encabezados comprobados. PAM50 ya se utilizó en el piloto; la entrada histórica prevista queda superada. No se imputan faltantes.
+
+### E13_armonizacion
+
+| Variable | Unidad | Tipo | Definición | Codificación | Faltantes | Origen | Estado |
+|---|---|---|---|---|---|---|---|
+| `gene_symbol` | Gen | Texto | Simbolo compartido univoco | Simbolo exacto | Excluir ambiguos o ausentes | E13; 01_mapeo_genes_compartidos.csv | Utilizada |
+| `gene_id_GDC` | Gen | Texto | Identificador Ensembl original GDC | Con version | No permitido | E13; 01_mapeo_genes_compartidos.csv | Utilizada |
+| `gene_type_GDC` | Gen | Categorica | Biotipo GENCODE v36 | Etiqueta original | No permitido | E13; 01_mapeo_genes_compartidos.csv | Utilizada |
+| `indice_single_cell` | Gen | Entero | Posicion en matriz single-cell | Indice R desde 1 | No permitido | E13; 01_mapeo_genes_compartidos.csv | Utilizada |
+| `indice_bulk_original` | Gen | Entero | Posicion en matriz bulk original | Indice R desde 1 | No permitido | E13; 01_mapeo_genes_compartidos.csv | Utilizada |
+| `marcador_NNLS450` | Gen | Logico | Pertenece a firma congelada | TRUE/FALSE | No permitido | E13; 01_mapeo_genes_compartidos.csv | Utilizada |
+| `n_muestras_detectado` | Gen | Entero | Muestras bulk con conteo positivo | 0 a 1093 | No permitido | E13; 01_mapeo_genes_compartidos.csv | Utilizada |
+| `porcentaje_muestras_detectado` | Gen | Numerica | Porcentaje de muestras con deteccion | 0 a 100 | No permitido | E13; 01_mapeo_genes_compartidos.csv | Utilizada |
+| `activo_TRAIN_elegible` | Gen | Logico | Activo en perfiles TRAIN elegibles | TRUE/FALSE | No permitido | E13; 01_mapeo_genes_compartidos.csv | Utilizada |
+| `activo_en_bulk` | Gen | Logico | Activo en bulk | TRUE/FALSE | No permitido | E13; 01_mapeo_genes_compartidos.csv | Utilizada |
+
+### E15_piloto
+
+| Variable | Unidad | Tipo | Definición | Codificación | Faltantes | Origen | Estado |
+|---|---|---|---|---|---|---|---|
+| `model` | Configuracion | Categorica | Metodo y unidad de entrada | MuSiC_counts; MuSiC_tpm; NNLS425_counts; NNLS425_tpm | No permitido | E15c; 01_resumen_proporciones.csv; 04_auditoria_modelos.csv | Utilizada |
+| `celltype_major` | Tipo celular | Categorica | Tipo celular original del atlas | Nueve tipos | No permitido | E15c; 01_resumen_proporciones.csv; 04_auditoria_modelos.csv | Utilizada |
+| `median` | Modelo-tipo | Numerica | Mediana de proporcion estimada | 0 a 1 | No permitido | E15c; 01_resumen_proporciones.csv; 04_auditoria_modelos.csv | Utilizada |
+| `mean` | Modelo-tipo | Numerica | Media de proporcion estimada | 0 a 1 | No permitido | E15c; 01_resumen_proporciones.csv; 04_auditoria_modelos.csv | Utilizada |
+| `min` | Modelo-tipo | Numerica | Minimo estimado | 0 a 1 | No permitido | E15c; 01_resumen_proporciones.csv; 04_auditoria_modelos.csv | Utilizada |
+| `max` | Modelo-tipo | Numerica | Maximo estimado | 0 a 1 | No permitido | E15c; 01_resumen_proporciones.csv; 04_auditoria_modelos.csv | Utilizada |
+| `zero` | Modelo-tipo | Entero | Numero de predicciones exactamente cero | 0 a 50 | No permitido | E15c; 01_resumen_proporciones.csv; 04_auditoria_modelos.csv | Utilizada |
+| `n` | Modelo | Entero | Numero de muestras procesadas | 50 | No permitido | E15c; 01_resumen_proporciones.csv; 04_auditoria_modelos.csv | Utilizada |
+| `seconds` | Modelo | Numerica | Tiempo de ejecucion registrado | Segundos | No permitido | E15c; 01_resumen_proporciones.csv; 04_auditoria_modelos.csv | Utilizada |
+| `genes_min` | Modelo | Entero | Minimo de genes utilizados por muestra | Genes | No permitido | E15c; 01_resumen_proporciones.csv; 04_auditoria_modelos.csv | Utilizada |
+| `genes_max` | Modelo | Entero | Maximo de genes utilizados por muestra | Genes | No permitido | E15c; 01_resumen_proporciones.csv; 04_auditoria_modelos.csv | Utilizada |
+
+### E16_contraste
+
+| Variable | Unidad | Tipo | Definición | Codificación | Faltantes | Origen | Estado |
+|---|---|---|---|---|---|---|---|
+| `model` | Configuracion | Categorica | Metodo y unidad | Cuatro escenarios E15 | No permitido | E16a; E16b; tablas de correlaciones | Utilizada |
+| `subset` | Subconjunto | Categorica | Poblacion evaluada | all_matched; sin_alertas_QC; RNA_barcode_exacto (TILs) | No permitido | E16a; E16b; tablas de correlaciones | Utilizada |
+| `n` | Modelo-subconjunto | Entero | Numero de pares evaluados | Pacientes/muestras | Cero si no hay pares | E16a; E16b; tablas de correlaciones | Utilizada |
+| `spearman` | Modelo-subconjunto | Numerica | Correlacion por rangos | -1 a 1 | NA si no estimable | E16a; E16b; tablas de correlaciones | Utilizada |
+| `IC95_low` | Modelo-subconjunto | Numerica | Limite inferior bootstrap Spearman | -1 a 1 | NA si no estimable | E16a; E16b; tablas de correlaciones | Utilizada |
+| `IC95_high` | Modelo-subconjunto | Numerica | Limite superior bootstrap Spearman | -1 a 1 | NA si no estimable | E16a; E16b; tablas de correlaciones | Utilizada |
+| `bootstrap_valid` | Modelo-subconjunto | Entero | Remuestreos con correlacion estimable | 0 a 2000 | No permitido | E16a; E16b; tablas de correlaciones | Utilizada |
+| `pearson` | Modelo-subconjunto | Numerica | Correlacion lineal | -1 a 1 | NA si no estimable | E16a; E16b; tablas de correlaciones | Utilizada |
+| `median_prediction` | Modelo-subconjunto | Numerica | Mediana de fraccion estimada | 0 a 1 | NA sin datos | E16a; E16b; tablas de correlaciones | Utilizada |
+| `median_purity` | Modelo-subconjunto | Numerica | Mediana de pureza ABSOLUTE | 0 a 1 | NA sin datos | E16a; E16b; tablas de correlaciones | Utilizada |
+| `median_TIL_reported` | Modelo-subconjunto | Numerica | Mediana TIL histologico | Escala original del suplemento; no equivale a fraccion celular | NA sin datos | E16a; E16b; tablas de correlaciones | Utilizada |
+| `n_zero` | Modelo-subconjunto | Entero | Predicciones B+T iguales a cero | 0 a n | No permitido | E16a; E16b; tablas de correlaciones | Utilizada |
+| `status` | Modelo-subconjunto | Categorica | Evaluabilidad de correlacion TIL | evaluado u otro estado registrado | No permitido | E16a; E16b; tablas de correlaciones | Utilizada |
+
+### E17_PAM50
+
+| Variable | Unidad | Tipo | Definición | Codificación | Faltantes | Origen | Estado |
+|---|---|---|---|---|---|---|---|
+| `subset` | Subconjunto | Categorica | Conjunto evaluado | all_matched; sin_alertas_QC; vial_exacto | No permitido | E17; resumen, pruebas y cobertura | Utilizada |
+| `model` | Configuracion | Categorica | Metodo y unidad | Cuatro escenarios E15 | No permitido | E17; resumen, pruebas y cobertura | Utilizada |
+| `outcome` | Resultado | Categorica | Componente evaluado | Cancer_Epithelial; B_plus_T | No permitido | E17; resumen, pruebas y cobertura | Utilizada |
+| `PAM50` | Muestra | Categorica | Subtipo intrinseco de PAM50Call_RNAseq | LumA; LumB; Her2; Basal; Normal | Sin imputacion; excluir de asociacion si falta | E17; resumen, pruebas y cobertura | Utilizada |
+| `n` | Grupo o contraste | Entero | Numero de muestras | Conteo | No permitido | E17; resumen, pruebas y cobertura | Utilizada |
+| `median` | Grupo | Numerica | Mediana estimada | 0 a 1 | NA sin datos | E17; resumen, pruebas y cobertura | Utilizada |
+| `q25` | Grupo | Numerica | Primer cuartil | 0 a 1 | NA sin datos | E17; resumen, pruebas y cobertura | Utilizada |
+| `q75` | Grupo | Numerica | Tercer cuartil | 0 a 1 | NA sin datos | E17; resumen, pruebas y cobertura | Utilizada |
+| `n_zero` | Grupo | Entero | Predicciones iguales a cero | 0 a n | No permitido | E17; resumen, pruebas y cobertura | Utilizada |
+| `min_group` | Contraste | Entero | Menor tamano de los cuatro grupos principales | Pacientes | No permitido | E17; resumen, pruebas y cobertura | Utilizada |
+| `status` | Contraste | Categorica | Estado de evaluabilidad | evaluado; no_evaluable | No permitido | E17; resumen, pruebas y cobertura | Utilizada |
+| `H` | Contraste | Numerica | Estadistico Kruskal-Wallis | Sin unidad | NA si no evaluable | E17; resumen, pruebas y cobertura | Utilizada |
+| `p` | Contraste | Numerica | Valor p exploratorio | 0 a 1 | NA si no evaluable | E17; resumen, pruebas y cobertura | Utilizada |
+| `p_BH` | Contraste | Numerica | Valor p ajustado Benjamini-Hochberg | 0 a 1 | NA si no evaluable | E17; resumen, pruebas y cobertura | Utilizada |
+| `age_available` | Grupo | Entero | Pacientes con edad disponible | Conteo | No permitido | E17; resumen, pruebas y cobertura | Utilizada |
+| `age_median` | Grupo | Numerica | Mediana de edad al diagnostico | Anos | NA sin datos | E17; resumen, pruebas y cobertura | Utilizada |
+| `stage_available` | Grupo | Entero | Pacientes con estadio disponible | Conteo | No permitido | E17; resumen, pruebas y cobertura | Utilizada |
+| `histology_available` | Grupo | Entero | Pacientes con histologia disponible | Conteo | No permitido | E17; resumen, pruebas y cobertura | Utilizada |
+| `QC_alerts` | Grupo | Entero | Pacientes con alerta QC | Conteo | No permitido | E17; resumen, pruebas y cobertura | Utilizada |
+
+### E18_integracion
+
+| Variable | Unidad | Tipo | Definición | Codificación | Faltantes | Origen | Estado |
+|---|---|---|---|---|---|---|---|
+| `n_ABSOLUTE` | Configuracion | Entero | Pares con pureza | Pacientes | NA si no estimable | E18b; 02_contraste_externo.csv | Utilizada |
+| `rho_ABSOLUTE` | Configuracion | Numerica | Spearman pureza | -1 a 1 | NA si no estimable | E18b; 02_contraste_externo.csv | Utilizada |
+| `low_ABSOLUTE` | Configuracion | Numerica | IC95 inferior pureza | -1 a 1 | NA si no estimable | E18b; 02_contraste_externo.csv | Utilizada |
+| `high_ABSOLUTE` | Configuracion | Numerica | IC95 superior pureza | -1 a 1 | NA si no estimable | E18b; 02_contraste_externo.csv | Utilizada |
+| `n_TIL` | Configuracion | Entero | Pares con TILs | Pacientes | NA si no estimable | E18b; 02_contraste_externo.csv | Utilizada |
+| `rho_TIL` | Configuracion | Numerica | Spearman TILs | -1 a 1 | NA si no estimable | E18b; 02_contraste_externo.csv | Utilizada |
+| `low_TIL` | Configuracion | Numerica | IC95 inferior TILs | -1 a 1 | NA si no estimable | E18b; 02_contraste_externo.csv | Utilizada |
+| `high_TIL` | Configuracion | Numerica | IC95 superior TILs | -1 a 1 | NA si no estimable | E18b; 02_contraste_externo.csv | Utilizada |

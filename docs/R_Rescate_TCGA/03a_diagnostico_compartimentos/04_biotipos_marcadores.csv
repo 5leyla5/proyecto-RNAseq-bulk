@@ -1,0 +1,25 @@
+"celltype_major","gene_type","Freq"
+"Plasmablasts","IG_C_gene",9
+"Plasmablasts","IG_C_pseudogene",1
+"Plasmablasts","IG_V_gene",38
+"B-cells","lncRNA",1
+"CAFs","lncRNA",1
+"Cancer Epithelial","lncRNA",2
+"Normal Epithelial","lncRNA",1
+"PVL","lncRNA",1
+"B-cells","No mapeado",7
+"CAFs","No mapeado",2
+"Cancer Epithelial","No mapeado",6
+"Endothelial","No mapeado",3
+"Normal Epithelial","No mapeado",2
+"PVL","No mapeado",5
+"B-cells","protein_coding",42
+"CAFs","protein_coding",47
+"Cancer Epithelial","protein_coding",42
+"Endothelial","protein_coding",47
+"Myeloid","protein_coding",50
+"Normal Epithelial","protein_coding",47
+"Plasmablasts","protein_coding",2
+"PVL","protein_coding",44
+"T-cells","protein_coding",47
+"T-cells","TR_C_gene",3

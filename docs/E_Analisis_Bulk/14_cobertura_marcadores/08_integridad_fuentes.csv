@@ -1,0 +1,8 @@
+"archivo","md5_antes","md5_despues","intacto"
+"data/processed/TCGA_BRCA/13_armonizacion_genica/01_matriz_bulk_armonizada.rds","9bf4c71f4c1af145cf27f137289604c9","9bf4c71f4c1af145cf27f137289604c9",TRUE
+"data/processed/TCGA_BRCA/13_armonizacion_genica/02_metadata_bulk_armonizada.csv","b0c68adbf85740b5dcf92404dc074ac6","b0c68adbf85740b5dcf92404dc074ac6",TRUE
+"docs/E_Analisis_Bulk/13_armonizacion_genica/01_mapeo_genes_compartidos.csv","02f051b3e9c75154184ac81940228d6b","02f051b3e9c75154184ac81940228d6b",TRUE
+"docs/E_Analisis_Bulk/13_armonizacion_genica/02_auditoria_genes_single_cell.csv","35f778a00b505d3cea82a09083030bd0","35f778a00b505d3cea82a09083030bd0",TRUE
+"data/processed/GSE176078/B/06_referencias_definitivas/01_referencias_congeladas.rds","efc045af80485c84410984012fe35fdc","efc045af80485c84410984012fe35fdc",TRUE
+"docs/B_Referencia_Celular/06_referencias_definitivas/03_marcadores_NNLS.csv","f0343edd3fb0604b2eaacacf9472b581","f0343edd3fb0604b2eaacacf9472b581",TRUE
+"docs/B_Referencia_Celular/08_DESeq2/03_respaldo_marcadores/01_detalle_marcador_comparador.csv","e0f49401ec490c9f2e84ab8def60d06d","e0f49401ec490c9f2e84ab8def60d06d",TRUE

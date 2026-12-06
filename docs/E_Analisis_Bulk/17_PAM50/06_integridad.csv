@@ -1,0 +1,5 @@
+"file","md5"
+"data/raw/TCGA_BRCA/validacion_externa/BRCA_clinicalMatrix","2192a1772da7df9e9599d005d3a0a483"
+"data/processed/TCGA_BRCA/15_piloto/01_entradas_piloto_50.rds","46085aa6e41d0c59f74a8576df201a0c"
+"data/processed/TCGA_BRCA/15_piloto/03_resultados_piloto.rds","2475ffa484f3c057dd24b5fb714e30a6"
+"docs/E_Analisis_Bulk/16a_ABSOLUTE/01_cruce_50_muestras.csv","6be9ea97e26b6e60c07d72f867036363"

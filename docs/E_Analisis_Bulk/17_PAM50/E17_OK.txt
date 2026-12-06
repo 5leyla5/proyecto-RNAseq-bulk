@@ -1,0 +1,1 @@
+OK computacional; n=35; pruebas principales evaluables=0

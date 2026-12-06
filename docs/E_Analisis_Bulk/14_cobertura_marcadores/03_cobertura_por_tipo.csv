@@ -1,0 +1,10 @@
+"celltype_major","marcadores_originales","marcadores_mapeados","marcadores_no_mapeados","cobertura_pct","marcadores_detectados_alguna_muestra","marcadores_detectados_todas_muestras","marcadores_detectados_90pct","marcadores_detectados_menos_50pct","mediana_deteccion_pct"
+"B-cells",50,43,7,86,43,24,39,0,100
+"CAFs",50,48,2,96,48,44,48,0,100
+"Cancer Epithelial",50,44,6,88,44,36,42,0,100
+"Endothelial",50,47,3,94,47,44,47,0,100
+"Myeloid",50,50,0,100,50,45,49,0,100
+"Normal Epithelial",50,48,2,96,48,22,46,0,99.9085086916743
+"Plasmablasts",50,50,0,100,50,7,48,0,99.0393412625801
+"PVL",50,45,5,90,44,40,44,1,100
+"T-cells",50,50,0,100,50,37,49,0,100

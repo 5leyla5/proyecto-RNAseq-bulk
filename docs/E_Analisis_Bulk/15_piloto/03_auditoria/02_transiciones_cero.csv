@@ -1,0 +1,19 @@
+"unit","celltype_major","zero_unweighted","zero_weighted","positive_to_zero","zero_to_positive","mean_unweighted_pct","mean_weighted_pct"
+"counts","B-cells",50,45,0,5,0,0.406346786037427
+"counts","CAFs",2,0,0,2,66.4733130721095,51.7712617838861
+"counts","Cancer Epithelial",30,4,0,26,8.05954069978915,20.4961453935284
+"counts","Endothelial",50,0,0,50,0,18.1428962921791
+"counts","Myeloid",27,5,0,22,5.9449354524718,4.692713686797
+"counts","Normal Epithelial",27,31,9,5,16.7634008571522,2.72008228823155
+"counts","Plasmablasts",26,21,0,5,2.75880991847732,1.33707969256006
+"counts","PVL",50,50,0,0,0,0
+"counts","T-cells",50,45,0,5,0,0.433474076780321
+"tpm","B-cells",50,48,0,2,0,0.441036308170811
+"tpm","CAFs",39,1,0,38,6.79868185793374,24.4350664903001
+"tpm","Cancer Epithelial",2,1,0,1,67.0537325688864,53.8515371649793
+"tpm","Endothelial",50,4,0,46,0,5.88581927605135
+"tpm","Myeloid",10,0,0,10,12.831027947836,9.43376709634852
+"tpm","Normal Epithelial",41,43,5,3,3.75408582774072,0.525152350586517
+"tpm","Plasmablasts",11,5,0,6,9.56247179760315,5.42762131356336
+"tpm","PVL",50,50,0,0,0,0
+"tpm","T-cells",50,50,0,0,0,0

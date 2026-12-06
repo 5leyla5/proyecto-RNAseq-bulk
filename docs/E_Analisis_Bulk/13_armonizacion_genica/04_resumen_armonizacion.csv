@@ -1,0 +1,17 @@
+"indicador","valor"
+"Genes_single_cell",29733
+"Genes_bulk",60660
+"Filas_bulk_simbolo_ambiguo",1343
+"Simbolos_bulk_unicos_no_ambiguos",59317
+"Genes_compartidos_univocos",20288
+"Genes_single_cell_no_mapeados",9445
+"Genes_compartidos_activos_TRAIN",20008
+"Genes_compartidos_activos_bulk",20176
+"Genes_compartidos_activos_ambos",19898
+"Genes_compartidos_detectados_todas_muestras",12548
+"Marcadores_NNLS_totales",450
+"Marcadores_NNLS_mapeados",425
+"Marcadores_NNLS_no_mapeados",25
+"Muestras_bulk",1093
+"Muestras_con_alertas_QC",55
+"Muestras_sin_alertas_QC",1038

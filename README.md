@@ -4,7 +4,7 @@
 
 **Responsable:** Leyla Victoria Saavedra Quinteros\
 **Programa:** Magíster en Informática Médica, Universidad de Chile\
-**Actualización:** 5 de diciembre de 2026
+**Actualización:** 6 de diciembre de 2026
 
 ## 1. Documentos principales
 
@@ -53,8 +53,8 @@ La hipótesis recibió apoyo descriptivo en TEST, aunque el contraste bootstrap 
 | B | Partición por donante, referencia y validación interna | Completado |
 | C | Pseudobulk TEST y aplicación de métodos congelados | Completado |
 | D | Evaluación cuantitativa independiente | Completado |
-| E | Aplicación exploratoria a TCGA-BRCA | Preparación y QC completados |
-| F | Discusión crítica y limitaciones | Pendiente |
+| E | Aplicación exploratoria a TCGA-BRCA | Completado: piloto de 50 muestras |
+| F | Discusión crítica y limitaciones | Desarrollado |
 
 ### Independencia de entrenamiento y prueba
 
@@ -73,7 +73,7 @@ La unidad biológica independiente es el donante. Las mezclas repetidas de un mi
 
 [Asignación de donantes](docs/B_Referencia_Celular/02_particion/01_asignacion_26_donantes.csv).
 
-## 5. Resultados preliminares
+## 5. Resultados finales
 
 ### A. Análisis single-cell
 
@@ -191,48 +191,39 @@ La hipótesis recibe apoyo descriptivo, pero el resultado es inconcluso respecto
 
 ![MAE por tipo celular](figures/D_Evaluacion_Independiente/07_figuras_conclusiones/02_heatmap_MAE_tipo.png)
 
-### E. Preparación y QC de TCGA-BRCA
+### E. Aplicación exploratoria a TCGA-BRCA
 
-- 1.111 archivos catalogados, correspondientes a 1.095 pacientes.
-- Selección determinista de una muestra por paciente.
-- Exclusión de 2 pacientes con muestra seleccionada FFPE.
-- 1.093 muestras no FFPE seleccionadas.
-- 1.093 archivos verificados por MD5 y procesados.
-- 679 muestras OCT y 414 con preservación Unknown.
-- 55 muestras con alertas exploratorias de QC.
-- 0 exclusiones adicionales por QC.
-- 20.288 símbolos génicos compartidos no ambiguos en comparación preliminar.
+Se verificaron 1.093 archivos de tumores primarios mediante MD5 (679 OCT, 414 Unknown; 55 alertas QC, sin exclusión automática). Se armonizaron 20.288 símbolos génicos unívocos y 425 de 450 marcadores NNLS. La deconvolución se limitó a un piloto de 50 muestras, no a la cohorte completa. Se conservaron las cuatro combinaciones MuSiC/NNLS425 y Counts/TPM.
 
-Las alertas exploratorias no equivalen automáticamente a fallas técnicas.
+| Configuración | Spearman ABSOLUTE (n=48) | Spearman TILs (n=42) |
+|---|---:|---:|
+| MuSiC Counts | 0,371 | 0,236 |
+| MuSiC TPM | 0,471 | -0,004 |
+| NNLS425 Counts | 0,396 | 0,195 |
+| NNLS425 TPM | 0,257 | 0,405 |
 
-El QC de expresión de la cohorte completa se ejecutó en Kutral mediante Slurm.
+MuSiC TPM mostró la mayor correlación tumoral observada (IC95% 0,163–0,718); NNLS425 TPM la mayor correlación B+T con TILs (IC95% 0,098–0,674). No se demuestra superioridad entre métodos ni exactitud de las nueve poblaciones. MuSiC TPM estimó B+T igual a cero en 40/42 muestras. La sensibilidad a unidades es una limitación central.
 
-La armonización génica, adaptación entre plataformas y deconvolución de TCGA-BRCA todavía están pendientes.
+PAM50 estuvo disponible en 35/50 muestras (LumA 16, LumB 8, Basal 7, Her2 3, Normal 1). No se ejecutó Kruskal-Wallis por no cumplir el mínimo predefinido de cinco pacientes por cada subtipo principal. Asociaciones descriptivas, sin ajuste multivariable ni interpretación causal.
 
-[Resultados del objetivo E](docs/E_Analisis_Bulk/).
+Las auditorías R02, R02b y R03a documentaron consistencia FPKM/TPM, efectos diferenciales por marcador y limitaciones de agregación de compartimentos. No se modificaron las referencias congeladas. La selección retrospectiva de configuraciones en E16 es exploratoria.
 
-[Figuras QC bulk](figures/E_Analisis_Bulk/10_qc_completo/).
+[Resultados integrados E18b](docs/E_Analisis_Bulk/18b_integracion/) · [Auditorías](docs/R_Rescate_TCGA/).
 
-[Auditoría de valores atípicos](docs/E_Analisis_Bulk/11_auditoria_atipicos/).
+![Pureza tumoral](figures/E_Analisis_Bulk/16a_ABSOLUTE/01_pureza.png)
 
-[Auditoría de preservación](docs/E_Analisis_Bulk/12_auditoria_preservacion/).
+![Infiltración linfocitaria](figures/E_Analisis_Bulk/16b_TILs/01_TILs.png)
 
-### Decision de conservacion y sensibilidad
+![PAM50 descriptivo](figures/E_Analisis_Bulk/17_PAM50/01_PAM50.png)
 
-- Analisis principal previsto: 1.093 pacientes elegibles.
-- Analisis de sensibilidad previsto: 1.038 pacientes sin alertas.
-- Las 55 muestras con alertas se conservan provisionalmente.
-- No se excluyen muestras solo por atipicidad estadistica.
+### F. Discusión y conclusiones
 
-La comparacion de sensibilidad se realizara en el objetivo E.
-
-[Decision metodologica de QC](docs/00_Reproducibilidad/04_decisiones_QC/DECISION_FINAL_QC_TCGA_BRCA.md).
-
+[Discusión crítica](docs/F_Discusion_Conclusiones/F_discusion_conclusiones.md). La evidencia apoya el uso exploratorio, no clínico, de la deconvolución. El rendimiento depende de población, método y unidad; el contraste bootstrap de TEST no demuestra superioridad de MuSiC frente al basal. No se combinan fracciones de métodos diferentes.
 ## 6. Diccionario de variables
 
-Se documentan las variables principales utilizadas en los objetivos A, B, C y E:
+Se documentan variables principales de A, B, C y E, incluida la extensión final E13–E18:
 
-- 95 registros distribuidos en 12 grupos.
+- 156 registros; extensión E13–E18 verificada por encabezados.
 - 44 columnas verificadas automáticamente en cuatro tablas públicas.
 - Definición, unidad de análisis, tipo, codificación, origen y tratamiento de faltantes.
 
@@ -304,21 +295,9 @@ La prueba utiliza el entorno Windows previamente instalado. No equivale a restau
 
 [Evidencia de reproduccion R07](docs/00_Reproducibilidad/07_prueba_clon/).
 
-## 8. Plan de análisis final
+## 8. Alcance metodológico final
 
-### D. Evaluación independiente
-
-Completado. Se calcularon métricas globales y desagregadas, correlaciones, errores en poblaciones ausentes e intervalos bootstrap pareados por donante. Los resultados se encuentran auditados en D08.
-
-### E. Aplicación bulk real
-
-Resolver identificadores génicos, auditar cobertura de la firma NNLS y definir transformaciones compatibles con cada método. Aplicar deconvolución exploratoria y estudiar asociaciones clínicas o moleculares, considerando faltantes y factores técnicos.
-
-### F. Discusión crítica
-
-Discutir generalización, variabilidad entre donantes, ausencia de poblaciones celulares, sesgos de captura, diferencias tecnológicas y reproducibilidad.
-
-TCGA-BRCA no dispone de proporciones celulares verdaderas directamente comparables con las estimaciones obtenidas.
+A–D completados; E exploratorio y F desarrollado. Los resultados no constituyen validación clínica. Las ejecuciones finales se realizaron en Windows tras problemas de infraestructura Kutral. No se ejecutó la deconvolución masiva de TCGA.
 
 ## 9. Referencias principales
 
@@ -328,10 +307,13 @@ TCGA-BRCA no dispone de proporciones celulares verdaderas directamente comparabl
 
 La metodología y las referencias específicas de cada etapa se encuentran en sus correspondientes carpetas de documentación.
 
+- Tran et al. (2023). Performance of tumour microenvironment deconvolution methods in breast cancer using single-cell simulated bulk mixtures. https://doi.org/10.1038/s41467-023-41385-5
+- Carter et al. (2012). Absolute quantification of somatic DNA alterations in human cancer. https://doi.org/10.1038/nbt.2203
+- Saltz et al. (2018). Spatial Organization and Molecular Correlation of Tumor-Infiltrating Lymphocytes Using Deep Learning on Pathology Images. https://doi.org/10.1016/j.celrep.2018.03.086
+- UCSC Xena: https://tcga.xenahubs.net/download/TCGA.BRCA.sampleMap/BRCA_clinicalMatrix
+
 ## 10. Alcance de la entrega
 
-El presente repositorio conserva la Entrega Parcial 2 y documenta adicionalmente la evaluación independiente completa del objetivo D.
+El repositorio conserva las entregas parciales y documenta los objetivos A–F. El piloto TCGA incluye 50 muestras; las asociaciones son descriptivas. No se distribuyen datos clínicos individuales. La publicación final y la restauración integral desde datos crudos requieren verificación.
 
-La evaluación independiente TEST fue completada sin reajustar los métodos. La aplicación de la deconvolución a TCGA-BRCA y las asociaciones clínicas o moleculares todavía no se han ejecutado.
-
-El historial de decisiones, resultados anteriores y procedimientos detallados se conserva en [HISTORIAL_Y_TRAZABILIDAD.md](docs/HISTORIAL_Y_TRAZABILIDAD.md).
+[Historial y trazabilidad](docs/HISTORIAL_Y_TRAZABILIDAD.md).

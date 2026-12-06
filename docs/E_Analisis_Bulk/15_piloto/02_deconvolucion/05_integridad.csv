@@ -1,0 +1,5 @@
+"archivo","md5_antes","md5_despues"
+"data/processed/TCGA_BRCA/15_piloto/01_entradas_piloto_50.rds","46085aa6e41d0c59f74a8576df201a0c","46085aa6e41d0c59f74a8576df201a0c"
+"data/processed/GSE176078/B/06_referencias_definitivas/01_referencias_congeladas.rds","efc045af80485c84410984012fe35fdc","efc045af80485c84410984012fe35fdc"
+"data/processed/TCGA_BRCA/14_cobertura_marcadores/02_referencia_NNLS425_TCGA.rds","a3555213b89ce077f79c1c68980255d9","a3555213b89ce077f79c1c68980255d9"
+"data/processed/GSE176078/B/05f_MuSiC/01_sce_train.rds","e901324f8a4977598561550d68fd951f","e901324f8a4977598561550d68fd951f"

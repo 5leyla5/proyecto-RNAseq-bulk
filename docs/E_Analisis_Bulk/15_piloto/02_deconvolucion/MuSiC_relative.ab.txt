@@ -1,0 +1,15 @@
+function (X, by.col = TRUE)
+{
+    if (sum(X < 0) > 0) {
+        stop("Negative entry appears!")
+    }
+    if (by.col == T) {
+        RX = sweep(X, 2, colSums(X), "/")
+    }
+    else {
+        RX = sweep(X, 1, rowSums(X), "/")
+    }
+    return(RX)
+}
+<bytecode: 0x000001fe7f42b0a8>
+<environment: namespace:MuSiC>
