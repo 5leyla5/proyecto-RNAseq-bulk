@@ -1,0 +1,49 @@
+body{font-family:'Segoe UI',Arial,sans-serif;color:#233248;background:#eff3f7;font-size:10.5pt;line-height:1.32;margin:0}main{max-width:850px;margin:18px auto} .report-page{background:white;padding:24px;margin-bottom:15px;border-top:4px solid #344b70}h1{font-size:20pt;line-height:1.13;margin:7px 0}h2{font-size:14pt;color:#344b70;border-bottom:1px solid #b3c2d6;padding-bottom:4px;margin:5px 0 9px}h3{font-size:10.8pt;color:#344b70;margin:8px 0 3px}p{margin:5px 0 7px;text-align:justify}table{border-collapse:collapse;width:100%;font-size:9pt;margin:6px 0 9px}th,td{padding:4px 6px;border:1px solid #cbd5e1}th{background:#344b70;color:white}tr:nth-child(even){background:#f0f4f9}figure{margin:6px 0;text-align:center}figure img{max-width:100%;width:auto;height:auto;object-fit:contain}figcaption{font-size:8pt;color:#43536a;line-height:1.15;margin:3px 0}.pair{display:grid;grid-template-columns:1fr 1fr;gap:7px;align-items:start}.pipeline{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin:8px 0}.pipeline div{border:1px solid #b6c5d8;padding:7px;background:#eef4fa;text-align:center;font-size:9pt}.kicker{font-size:8pt;font-weight:bold;color:#344b70;letter-spacing:.07em}.refs{font-size:8pt;line-height:1.18}.refs li{margin:3px 0}a{color:#31599a}code{font-size:.87em;overflow-wrap:anywhere}
+@media print{@page{size:A4 portrait;margin:12mm 13mm}body{background:white;font-size:9.6pt;line-height:1.22}main{margin:0;max-width:none}.report-page{padding:0;margin:0;border-top:2px solid #344b70;break-after:page;page-break-after:always}.report-page:last-of-type{break-after:auto;page-break-after:auto}h1{font-size:17pt}h2{font-size:13pt;margin:6px 0}p{margin:4px 0 6px}table{font-size:8.1pt;margin:4px 0 6px}th,td{padding:3px 4px}figure{margin:4px 0}figcaption{font-size:7.5pt}.refs{font-size:7.5pt;line-height:1.15}.pipeline div{padding:5px;font-size:8.4pt}table,figure,.pair,h2,h3{break-inside:avoid}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
+.flow{margin:8px 0;text-align:center}.flow-node{border:1px solid #aabbd0;background:#edf3f9;padding:5px 8px;font-size:9pt;text-align:center;line-height:1.2}.flow-arrow{color:#344b70;font-size:8pt;line-height:1.25;margin:2px 0}.flow .pair{gap:10px;align-items:stretch}.flow .flow-node{border-radius:3px}@media print{.flow-node{font-size:8.5pt;padding:4px 6px}.flow-arrow{font-size:8pt}.report-page:nth-of-type(1),.report-page:nth-of-type(2),.report-page:nth-of-type(8){font-size:10.4pt;line-height:1.34}.report-page:nth-of-type(8) .refs{font-size:8pt;line-height:1.22}}
+
+/* Ajuste definitivo de impresion A4 */
+
+@media print {
+
+    @page {
+        size: A4 portrait;
+        margin: 14mm;
+    }
+
+    .report-page {
+        page-break-before: auto !important;
+        page-break-after: auto !important;
+        page-break-inside: auto !important;
+        break-before: auto !important;
+        break-after: auto !important;
+        break-inside: auto !important;
+        min-height: 0 !important;
+        height: auto !important;
+    }
+
+    h1, h2, h3 {
+        break-after: avoid;
+        page-break-after: avoid;
+    }
+
+    figure, .pair, table, .flow {
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    figure img {
+        max-width: 100%;
+    }
+
+    p {
+        orphans: 3;
+        widows: 3;
+    }
+
+    .refs li {
+        break-inside: avoid;
+    }
+
+}

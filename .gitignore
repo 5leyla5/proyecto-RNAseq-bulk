@@ -37,3 +37,28 @@ renv/sandbox/
 
 # Respaldos temporales
 *.bak
+
+# Resultados individuales de la revision final
+/docs/Revision_Final/REV03_compartimentos/01_proporciones_compartimentos.csv
+/docs/Revision_Final/REV03_compartimentos/04_distancias_composicionales.csv
+/docs/Revision_Final/REV05_TCGA_ampliado/01_log_MuSiC.txt
+
+# Resultados individuales y metadata GEO local
+/docs/R_Rescate_TCGA/04_datasets_alternativos/GSE255359/02_metadata_SOFT_literal.csv
+/docs/R_Rescate_TCGA/04_datasets_alternativos/GSE255359/03_metadata_series_literal.txt
+/docs/R_Rescate_TCGA/04_datasets_alternativos/GSE255359/04_columnas.csv
+/docs/R_Rescate_TCGA/04_datasets_alternativos/GSE255359/06_QC_columnas_numericas.csv
+/docs/R_Rescate_TCGA/04_datasets_alternativos/GSE255359/07_cruce_columnas_exacto.csv
+/docs/R_Rescate_TCGA/04_datasets_alternativos/GSE255359/10_metadata_candidata.csv
+/docs/R_Rescate_TCGA/04_datasets_alternativos/GSE255359/11_pacientes_candidatos.csv
+/docs/R_Rescate_TCGA/04_datasets_alternativos/GSE255359/15_cruce_muestras_validado.csv
+/docs/R_Rescate_TCGA/04_datasets_alternativos/GSE255359/69_QC_cohorte_BASE.csv
+/docs/R_Rescate_TCGA/04_datasets_alternativos/GSE255359/71_cohorte_BASE_definitiva.csv
+/docs/R_Rescate_TCGA/04_datasets_alternativos/GSE255359/72_cohorte_POST_reservada.csv
+/docs/R_Rescate_TCGA/04_datasets_alternativos/GSE255359/76_proporciones_NNLS.csv
+/docs/R_Rescate_TCGA/04_datasets_alternativos/GSE255359/77_QC_NNLS.csv
+/docs/R_Rescate_TCGA/04_datasets_alternativos/GSE255359/80_proporciones_MuSiC.csv
+/docs/R_Rescate_TCGA/04_datasets_alternativos/GSE255359/81_predicciones_consolidadas.csv
+/docs/R_Rescate_TCGA/04_datasets_alternativos/GSE255359/84_diferencias_por_muestra.csv
+/docs/R_Rescate_TCGA/05_integracion_final/22_equivalencia_NNLS_muestras.csv
+/docs/R_Rescate_TCGA/05_integracion_final/01_diagnostico_ajuste_MuSiC.txt

@@ -1,0 +1,6 @@
+"cohorte","n","mapeo_OK","ABSOLUTE","TILs","TIL_RNA_exacto","PAM50","PAM50_vial_exacto","tres_variables","al_menos_una","edad_disponible","estadio_disponible","histologia_disponible","alertas_QC"
+"Total",1093,1093,1018,892,890,841,714,694,1087,1092,1067,1091,55
+"Piloto",50,50,48,42,41,35,29,33,50,50,50,49,4
+"No_piloto",1043,1043,970,850,849,806,685,661,1037,1042,1017,1042,51
+"Adicional_elegible",1037,1037,970,850,849,806,685,661,1037,1036,1011,1036,49
+"Adicional_sin_alertas",988,988,923,844,844,771,658,656,988,987,963,987,0

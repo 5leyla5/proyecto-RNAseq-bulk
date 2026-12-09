@@ -1,0 +1,12 @@
+"indicador","valor"
+"muestras",76
+"tipos_celulares",9
+"mediana_distancia_TV",0.496022075077892
+"media_distancia_TV",0.507828013858659
+"mediana_residuo_relativo_NNLS",0.842426421937166
+"estimaciones_cero_MuSiC",0.480994152046784
+"estimaciones_cero_NNLS",0.587719298245614
+"media_endotelial_MuSiC",0.544661759149574
+"media_endotelial_NNLS",0.135632823605002
+"media_CAFs_MuSiC",0.227305729773298
+"media_CAFs_NNLS",0.458350266703796

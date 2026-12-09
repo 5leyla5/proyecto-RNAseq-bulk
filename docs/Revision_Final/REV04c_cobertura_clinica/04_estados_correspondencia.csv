@@ -1,0 +1,9 @@
+"variable","estado","n"
+"mapping_status","ok",1043
+"ABSOLUTE_status","matched_vial",970
+"ABSOLUTE_status","sin_ABSOLUTE_called_mismo_vial",73
+"TIL_status","matched_vial",850
+"TIL_status","sin_TIL_mismo_vial",193
+"PAM50_status","matched_sample",806
+"PAM50_status","sin_PAM50",236
+"PAM50_status","vial_discordante",1

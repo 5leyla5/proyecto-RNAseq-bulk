@@ -1,0 +1,8 @@
+"componente","resultado","interpretacion"
+"Precision TEST","MAE MuSiC 7.8110 pp; basal 8.4487 pp","Precision cuantificada en pseudobulk independiente"
+"Hipotesis original","Delta -0.6377 pp; IC95% [-1.9141, 0.9821]","Apoyo descriptivo; superioridad inconclusa"
+"Factibilidad TCGA","Deconvolucion realizada en 50 muestras","Factibilidad computacional"
+"Factibilidad GSE255359","Deconvolucion realizada en 76 muestras BASE","Factibilidad computacional"
+"Contraste clinico","Asociaciones exploratorias con ABSOLUTE y TILs","Coherencia externa parcial, no validacion clinica"
+"Transferibilidad cuantitativa","Discrepancias entre metodos y unidades","Robustez de proporciones reales no demostrada"
+"Superioridad dataset alternativo","No demostrada","Mayor ajuste interno no demuestra mayor exactitud"

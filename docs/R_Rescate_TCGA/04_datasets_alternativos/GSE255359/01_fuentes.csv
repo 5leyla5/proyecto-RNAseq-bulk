@@ -1,0 +1,6 @@
+"role","path","bytes","md5"
+"counts","data/raw/GSE255359/GSE255359_RAW_RNAseq_counts.csv.gz",5007081,"9e7002a6d7d6c544468173cf7de7035f"
+"soft","data/raw/GSE255359/GSE255359_family.soft.gz",8696,"b75ea2505f05b8b05501311bb4541648"
+"series","data/raw/GSE255359/GSE255359_series_matrix.txt.gz",7213,"04e497bfb33fc1cc2fdd6cad4ac1df79"
+"ref","data/processed/GSE176078/B/06_referencias_definitivas/01_referencias_congeladas.rds",36188,"efc045af80485c84410984012fe35fdc"
+"map","docs/E_Analisis_Bulk/13_armonizacion_genica/01_mapeo_genes_compartidos.csv",1770324,"02f051b3e9c75154184ac81940228d6b"

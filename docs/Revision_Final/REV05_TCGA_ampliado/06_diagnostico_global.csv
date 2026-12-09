@@ -1,0 +1,14 @@
+"indicador","valor"
+"muestras",1037
+"tipos_celulares",9
+"predicciones",18666
+"mediana_TV",0.351390094220831
+"media_TV",0.356038233861635
+"mediana_R2_MuSiC",0.124084854795135
+"R2_negativos",118
+"R2_no_finitos",0
+"mediana_residuo_relativo_NNLS",0.647253785262833
+"NNLS_KKT_OK",1037
+"segundos_NNLS",0.242140054702759
+"segundos_MuSiC",172.813741922379
+"advertencias_MuSiC",0

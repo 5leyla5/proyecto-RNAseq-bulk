@@ -1,0 +1,273 @@
+---
+title: "Deconvolución celular de RNA-seq bulk en cáncer de mama"
+lang: es
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo=FALSE, warning=FALSE, message=FALSE, results='asis')
+stopifnot(file.exists('README.md'))
+E <- 'docs/E_Analisis_Bulk/'
+I <- paste0(E,'18b_integracion/')
+read <- function(p) {stopifnot(file.exists(p)); read.csv(p,check.names=FALSE,stringsAsFactors=FALSE)}
+d <- read(paste0(I,'01_metricas_TEST_simulado.csv'))
+lodo <- read('docs/B_Referencia_Celular/06_referencias_definitivas/04_metricas_internas.csv')
+stopifnot(nrow(d)==3)
+num <- function(z,k=2) formatC(z, digits=k,format='f',decimal.mark=',')
+lab <- function(z) {z <- as.character(z); z[z=='BASE'] <- 'Basal'; z[z=='U50_S4_N50'] <- 'NNLS450'; gsub('_',' ',z,fixed=TRUE)}
+tab <- function(z) cat(knitr::kable(z,format='html',escape=TRUE,row.names=FALSE),sep='\n')
+fig <- function(path,cap,h=90) {stopifnot(file.exists(path)); paste0('<figure><img alt="',cap,'" style="max-height:',h,'mm" src="',base64enc::dataURI(file=path,mime='image/png'),'"/><figcaption>',cap,'</figcaption></figure>')}
+A <- 'figures/A_Analisis_SingleCell/'
+B <- 'figures/B_Referencia_Celular/'
+C <- 'figures/C_Pseudobulk_Deconvolucion/'
+D <- 'figures/D_Evaluacion_Independiente/'
+F <- 'figures/E_Analisis_Bulk/'
+V <- 'docs/Revision_Final/'
+V4 <- paste0(V,'REV04c_cobertura_clinica/')
+V5 <- paste0(V,'REV05_TCGA_ampliado/')
+V6 <- paste0(V,'REV06ab_asociaciones/')
+V7 <- paste0(V,'REV06cd_profundizacion/')
+cover <- read(paste0(V4,'01_cobertura_clinica.csv'))
+co <- read(paste0(V5,'04_resumen_proporciones.csv'))
+dg <- read(paste0(V5,'06_diagnostico_global.csv'))
+cr <- read(paste0(V6,'01_correlaciones_ABSOLUTE_TILs.csv'))
+kw <- read(paste0(V7,'09_PAM50_tamano_efecto_corregido.csv'))
+adj <- read(paste0(V7,'02_correlaciones_ajustadas.csv'))
+stopifnot(nrow(co)==18, nrow(cr)==10, nrow(adj)==8)
+ci <- function(r,l,h) paste0(num(r,3),' [',num(l,3),'; ',num(h,3),']')
+pfmt <- function(z) formatC(z, format='e', digits=2)
+mod <- function(z) sub('_counts$','',z)
+
+```
+
+::: {.report-page}
+<div class="kicker">UNIVERSIDAD DE CHILE · MAGÍSTER EN INFORMÁTICA MÉDICA · BIOINFORMÁTICA II</div>
+
+# Deconvolución celular de RNA-seq bulk en cáncer de mama mediante una referencia scRNA-seq
+
+**Evaluación independiente en pseudobulk y caracterización exploratoria de tumores TCGA-BRCA**  
+Leyla Victoria Saavedra Quinteros · Entrega final · 11 de diciembre de 2026
+
+## 1. Resumen y planteamiento científico
+
+**Resumen.** Se evaluó la deconvolución de RNA-seq bulk de cáncer de mama mediante una referencia scRNA-seq de GSE176078 (100.064 células, 26 donantes, nueve poblaciones). La referencia se construyó con 18 donantes TRAIN y se evaluó en 248 mezclas de ocho donantes TEST. MuSiC obtuvo un MAE de `r num(d$MAE_pp[d$model=='MuSiC'])` puntos porcentuales (pp), frente a `r num(d$MAE_pp[d$model=='BASE'])` del basal en mezclas simuladas; la diferencia no demostró superioridad estadística. En TCGA-BRCA se analizaron 50 pacientes piloto y 1.037 adicionales. En estos últimos, la asociación MuSiC–ABSOLUTE fue moderada (ρ = 0,515; n = 970), mientras que las asociaciones con TILs fueron bajas (ρ = 0,171 y 0,270 para MuSiC y NNLS425; n = 850). Se observaron diferencias según PAM50 (784 pacientes de cuatro subtipos principales). Los resultados muestran factibilidad técnica y coherencia biológica parcial, no exactitud clínica de las proporciones celulares.
+
+**Introducción.** El RNA-seq bulk mide una señal transcriptómica conjunta del tejido, mientras que scRNA-seq permite distinguir poblaciones celulares. La deconvolución estima contribuciones celulares a partir de perfiles de referencia; su precisión depende de la representatividad de los donantes, la similitud entre poblaciones y las diferencias de cuantificación [1–4]. En cáncer de mama, distinguir el componente maligno, inmune y estromal resulta relevante para caracterizar heterogeneidad tumoral. La mezcla de células malignas, fibroblastos asociados a cáncer (CAFs), endotelio y poblaciones inmunitarias puede producir perfiles transcriptómicos distintos aun dentro de un mismo subtipo. En consecuencia, una señal diferencial en bulk puede reflejar tanto regulación génica como variaciones de composición. Separar ambas contribuciones es relevante para formular hipótesis sobre el microambiente, sin atribuir automáticamente significado pronóstico o terapéutico a las fracciones estimadas[1,4].
+
+**Pregunta.** ¿Con qué precisión puede una referencia celular construida a partir de scRNA-seq estimar proporciones conocidas de tipos celulares en mezclas pseudobulk de donantes independientes, y es técnicamente factible aplicar ese procedimiento a tumores primarios de TCGA-BRCA?
+
+**Hipótesis.** Un método de deconvolución desarrollado con donantes TRAIN obtendrá menor MAE en donantes TEST que un comparador basal basado en la composición promedio de TRAIN.
+
+**Objetivo general.** Desarrollar y evaluar un procedimiento reproducible de estimación de composición celular en RNA-seq bulk de cáncer de mama utilizando scRNA-seq como referencia.
+
+| Fuente | GSE176078 [1] | TCGA-BRCA (GDC/Xena) |
+|---|---|---|
+| Tecnología | scRNA-seq, UMI | Bulk STAR Counts / TPM |
+| Unidad independiente | Donante | Paciente |
+| Tamaño | 26 donantes; 100.064 células | 1.093 elegibles; 50 piloto + 1.037 adicionales |
+| Genes originales | 29.733 | 60.660 |
+| Tipos celulares | 9 anotados | Estimados, sin verdad completa |
+
+::: 
+
+::: {.report-page}
+## 2. Diseño metodológico y reproducibilidad
+
+<div class="flow">
+<div class="flow-node">A · Atlas GSE176078<br>QC, PCA y UMAP descriptivos</div>
+<div class="flow-arrow">↓ Partición por donante ↓</div>
+<div class="pair"><div class="flow-node">B · TRAIN (18)<br>Referencia y selección LODO</div><div class="flow-node">C · TEST (8)<br>Mezclas de composición conocida</div></div>
+<div class="flow-arrow">↓ Referencia congelada + mezclas ↓</div>
+<div class="flow-node">D · Evaluación independiente<br>MAE, RMSE, bootstrap por donante</div>
+<div class="flow-arrow">↓ Aplicación de las referencias congeladas ↓</div>
+<div class="pair"><div class="flow-node">TCGA-BRCA<br>QC 1.093; piloto 50 + 1.037 adicionales</div><div class="flow-node">E · Bulk real<br>Counts; sensibilidad TPM en piloto y contrastes tumorales</div></div>
+<div class="flow-arrow">↓</div>
+<div class="flow-node">F · Interpretación crítica y conclusiones</div>
+</div>
+
+**Objetivos específicos.** A: caracterizar el atlas celular; B: construir referencias con donantes de entrenamiento; C: generar pseudobulk de donantes reservados y estimar proporciones; D: evaluar el rendimiento frente a composición conocida; E: aplicar las referencias a tumores reales y explorar contrastes; F: discutir limitaciones y transferibilidad.
+
+**Separación por donante.** Partición estratificada por subtipo con semilla 20261204, previa a la selección predictiva de genes. La caracterización descriptiva global A no se usó para optimizar las referencias. Las mezclas repetidas de un donante no se consideran réplicas independientes. En D, las métricas globales simuladas ponderan por igual a los donantes. La ampliación de TCGA se definió después del piloto, antes de estimar las proporciones adicionales, sin reajustar las referencias ni incluir los 50 pacientes originales.
+
+```{r partition}
+q <- read('docs/B_Referencia_Celular/02_particion/01_asignacion_26_donantes.csv')
+# La tabla documentada se conserva en el repositorio; se verifica el numero de filas.
+stopifnot(nrow(q)==26)
+```
+
+| Subtipo atlas | TRAIN | TEST | Total |
+|---|---:|---:|---:|
+| ER+ | 8 | 3 | 11 |
+| HER2+ | 3 | 2 | 5 |
+| TNBC | 7 | 3 | 10 |
+| Total | 18 | 8 | 26 |
+| Células | 56.093 | 43.971 | 100.064 |
+
+**Métodos.** El basal predice la composición media de entrenamiento. NNLS minimiza el error cuadrático con coeficientes no negativos y normaliza los coeficientes a suma uno. MuSiC [2] emplea perfiles multidonante, abundancia relativa, tamaño celular aproximado mediante UMI y ponderación iterativa por variabilidad. El basal permite distinguir el valor agregado del modelo respecto de una composición promedio sin información de expresión de la muestra; NNLS proporciona una alternativa interpretable y MuSiC incorpora variabilidad entre donantes. Se congelaron las configuraciones antes de TEST. Para D se comparó la fracción estimada con la fracción por número de células; la fracción UMI fue complementaria. MAE = media del error absoluto; RMSE = raíz del error cuadrático medio. Se usó bootstrap pareado por donante (10.000 remuestreos).
+
+**Entorno y trazabilidad.** Desarrollo inicial en Kutral (R 4.5.1, Slurm); continuación en Windows/Positron (R 4.5.3, Seurat 5.6.0, BPCells 0.3.1, MuSiC 1.0.0) tras problemas de acceso al almacenamiento compartido BeegFS. No se completó toda la ejecución en Kutral. El repositorio conserva scripts, parámetros, manifiestos, hashes, resultados y `renv.lock` (213 paquetes). No se distribuyen matrices originales ni las nuevas tablas clínicas individuales. La regeneración del informe parcial desde clon independiente fue verificada con el entorno instalado; no equivale a una reconstrucción integral desde datos crudos en ambiente limpio.
+
+**Código y datos:** [Repositorio](https://github.com/5leyla5/proyecto-RNAseq-bulk) · [GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE176078) · [GDC](https://portal.gdc.cancer.gov/projects/TCGA-BRCA). Resultados originales A–D y piloto: commit `6ff7e6e16dc44b89ea3434484f4a7deb1f8e7b57`.
+:::
+
+::: {.report-page}
+## 3. Caracterización single-cell (A)
+
+Se utilizaron los datos previamente procesados de GSE176078 [1]. La mediana inicial fue 1.339 genes detectados por célula, 3.573 UMI y 5,145 % mitocondrial. Se examinaron genes detectados, profundidad UMI y porcentaje mitocondrial por célula y por grupos; los escenarios evaluados implicaban exclusiones hipotéticas de 0 %, 6,77 % y 15,22 %. No se aplicaron exclusiones adicionales al atlas ya procesado; estos escenarios no representan pérdidas efectivas de células. Se normalizó la expresión, se seleccionaron 2.000 genes altamente variables y se calcularon 30 componentes principales (20 utilizados). Se compararon resoluciones 0,2; 0,3; 0,5 y 0,8; se seleccionó 0,2 (24 clústeres).
+
+```{r afig}
+cat('<div class="pair">',fig(paste0(A,'10_concordancia_final/02_UMAP_tipos_originales.png'),'Figura 1. UMAP por anotación original.',83),fig(paste0(A,'10_concordancia_final/01_UMAP_clusters_r02.png'),'Figura 2. Clústeres, resolución 0,2.',83),'</div>')
+cat(fig(paste0(A,'10_concordancia_final/04_DotPlot_marcadores_biologicos.png'),'Figura 3. Expresión y detección de marcadores biológicos por población.',82))
+```
+
+**Resultados.** Pureza ponderada descriptiva de clústeres: 96,79 %; ARI medio entre semillas: 0,9970. Se conservaron nueve tipos originales: B-cells (3.206), CAFs (6.573), Cancer Epithelial (24.489), Endothelial (7.605), Myeloid (9.675), Normal Epithelial (4.355), Plasmablasts (3.524), PVL (5.423) y T-cells (35.214). Los marcadores apoyaron la identidad biológica; se identificaron clústeres dominados por determinados donantes. La concordancia no es una validación predictiva independiente y los contrastes célula a célula pueden presentar pseudorreplicación. Se utilizaron las anotaciones originales `celltype_major`, no los clústeres, para la referencia.
+:::
+
+::: {.report-page}
+## 4. Referencia celular y pseudobulk (B–C)
+
+Se sumaron conteos UMI por donante y tipo en TRAIN: 133 perfiles observados, 103 con ≥50 células. Para NNLS se evaluaron 51 configuraciones candidatas, con selección por contraste de expresión, detección entre perfiles y especificidad relativa. Se congeló U50_S4_N50 (450 genes, 50 por tipo); MuSiC utilizó la referencia multidonante completa. La validación leave-one-donor-out (LODO) incluyó 540 mezclas simuladas y 18 naturales de TRAIN.
+
+```{r lodotab}
+z <- lodo[lodo$evaluation=='simulated',]; z <- z[match(c('BASE','MuSiC','U50_S4_N50'),z$config_id),]; stopifnot(!anyNA(z$MAE)); tab(data.frame(Método=lab(z$config_id),`MAE LODO (pp)`=num(100*z$MAE),`RMSE LODO (pp)`=num(100*z$RMSE),check.names=FALSE))
+```
+
+MuSiC fue seleccionado como método principal por MAE simulado de TRAIN. Los contrastes DESeq2 pareados por donante (28 de 36 evaluables) respaldaron 396 de 400 marcadores evaluables en al menos un contraste. De ellos, 326 de 400 (81,5 %) presentaron respaldo en los siete contrastes elegibles. Myeloid mostró respaldo completo en sus 50 marcadores, mientras que Cancer Epithelial alcanzó un 46 %. Esta evaluación utiliza los mismos donantes TRAIN empleados para seleccionar los marcadores y no constituye una validación predictiva independiente. La escasez de perfiles epiteliales normales y la similitud inmunitaria limitan la referencia. El diagnóstico complementario de similitud entre perfiles TRAIN mostró que la selección de marcadores no garantiza la separación entre todas las poblaciones; los contrastes con pocos donantes no son concluyentes.
+
+```{r bcfig}
+cat(fig(paste0(C,'06b_figuras_conclusiones/01_composicion_natural.png'),'Figura 4. Composición conocida de las ocho mezclas naturales TEST.',84))
+cat(fig(paste0(B,'08_DESeq2/03_respaldo_marcadores/04_respaldo_completo_marcadores.png'),'Figura 5. Marcadores con respaldo completo en los siete contrastes elegibles.',82))
+```
+
+**Pseudobulk TEST.** Se sumaron conteos crudos UMI de células de cada donante reservado. Se generaron ocho mezclas naturales y 240 simuladas (80 uniformes, 80 balanceadas y 80 variables); se registraron composición conocida, número de células y UMI. Se obtuvieron 6.696 predicciones (248 × 9 × 3) sin reajustar referencias usando TEST. La fracción celular difiere de la contribución transcriptómica: en TEST, las células epiteliales malignas aportaron aproximadamente 16,3 % de células y 30,5 % de UMI; los linfocitos T, 24,6 % y 11,9 %, respectivamente.
+:::
+
+::: {.report-page}
+## 5. Evaluación independiente en pseudobulk (D)
+
+```{r dtab}
+tab(data.frame(Método=lab(d$model),`MAE simulado (pp)`=num(d$MAE_pp),`RMSE simulado (pp)`=num(d$RMSE_pp),check.names=FALSE))
+```
+
+MuSiC redujo descriptivamente el MAE del basal en `r num(d$MAE_pp[d$model=='BASE']-d$MAE_pp[d$model=='MuSiC'])` pp (7,55 % relativo), pero el RMSE fue mayor. Diferencia pareada MuSiC − basal: −0,638 pp; IC95 % bootstrap por donante [−1,914; 0,982]. Seis de ocho donantes favorecieron MuSiC. En mezclas naturales, los MAE fueron 8,83 (basal), 6,62 (MuSiC) y 9,29 pp (NNLS450). El intervalo incluye cero: la hipótesis recibe apoyo descriptivo, no confirmatorio.
+
+```{r dfig}
+cat('<div class="pair">',fig(paste0(D,'07_figuras_conclusiones/02_heatmap_MAE_tipo.png'),'Figura 6. Error por tipo celular.',77),fig(paste0(D,'06_bootstrap_donantes/03_contraste_IC95.png'),'Figura 7. Contraste primario e IC95 %.',77),'</div>')
+# Solo visualizacion de predicciones TEST ya calculadas; no ajusta modelos.
+v <- read('docs/C_Pseudobulk_Deconvolucion/06_predicciones_consolidadas/01_predicciones_TEST_consolidadas.csv')
+tipos <- c('Cancer Epithelial','B-cells','T-cells')
+met <- c('BASE','U50_S4_N50','MuSiC')
+stopifnot(nrow(v)==6696,all(c('truth','prediction','celltype_major','config_id') %in% names(v)),all(tipos %in% v$celltype_major),all(met %in% v$config_id))
+vp <- v[v$celltype_major %in% tipos & v$config_id %in% met,]
+stopifnot(nrow(vp)==2232,all(is.finite(vp$truth)),all(is.finite(vp$prediction)))
+asset <- 'docs/Entrega_Final/assets/08_observado_estimado_seleccion.png'
+dir.create(dirname(asset),recursive=TRUE,showWarnings=FALSE)
+png(asset,width=2100,height=1550,res=240,bg='white')
+par(mfrow=c(3,3),mar=c(2.4,2.6,1.6,.6),oma=c(3,3,1,0),mgp=c(1.5,.45,0),cex=.9)
+cols <- c('#68798D','#B86C24','#226D8D')
+for(i in seq_along(tipos)) for(j in seq_along(met)) {
+  w <- vp[vp$celltype_major==tipos[i] & vp$config_id==met[j],]
+  stopifnot(nrow(w)==248)
+  plot(100*w$truth,100*w$prediction,xlim=c(0,100),ylim=c(0,100),xlab='',ylab='',pch=16,cex=.55,col=adjustcolor(cols[j],alpha.f=.5),main=paste(c('Epitelial maligna','Linfocitos B','Linfocitos T')[i],lab(met[j]),sep=' / '),cex.main=.82)
+  abline(0,1,lty=2,col='grey45')
+}
+mtext('Proporcion conocida (%)',side=1,outer=TRUE,line=1,cex=1)
+mtext('Proporcion estimada (%)',side=2,outer=TRUE,line=1,cex=1)
+invisible(dev.off())
+cat(fig(asset,'Figura 8. Tres poblaciones ilustrativas; 248 mezclas por panel. Diagonal: identidad. El gráfico completo de nueve tipos permanece en GitHub.',104))
+```
+
+**Heterogeneidad del error.** MuSiC obtuvo menor MAE en tres de cuatro escenarios y cinco de nueve tipos. B-cells mostró sesgo positivo (+21,46 pp) y MAE 22,24 pp, frente a 7,31 pp del basal. En 30 mezclas simuladas de un donante sin B-cells observadas, MuSiC estimó en promedio 34,41 %. La agregación retrospectiva en cuatro compartimentos (R03a) no eliminó el sesgo linfoide ni estromal; no constituyó una nueva validación independiente. Estos hallazgos obligan a evaluar la transferencia al bulk por población, no solo por error global.
+:::
+
+::: {.report-page}
+## 6. Transferencia a muestras bulk reales (E)
+
+**Cohorte.** Se catalogaron 1.095 pacientes TCGA-BRCA; se excluyeron dos muestras FFPE y se conservó una muestra primaria por paciente (1.093 archivos STAR Counts verificados por MD5). Se analizaron 50 pacientes piloto. De los 1.043 restantes, seis no tenían ninguna de las tres variables tumorales previstas (ABSOLUTE, TILs o PAM50); los otros 1.037 se incluyeron en la ampliación. Se conservaron las 49 muestras adicionales con alertas QC y se consideraron 988 sin alertas en sensibilidad. OCT y Unknown son categorías registradas; Unknown no identifica una técnica de preservación.
+
+```{r ecob}
+z <- cover[cover$cohorte=='Adicional_elegible',,drop=FALSE]
+stopifnot(nrow(z)==1,z$n==1037,z$ABSOLUTE==970,z$TILs==850,z$PAM50==806)
+tab(data.frame(Indicador=c('Cohorte adicional','ABSOLUTE','TILs','PAM50','Sin alertas QC'),N=c(z$n,z$ABSOLUTE,z$TILs,z$PAM50,z$n-z$alertas_QC)))
+```
+
+**Armonización y aplicación.** Se conservaron 20.288 genes con correspondencia unívoca y 425 de los 450 marcadores NNLS (94,44 %). MuSiC utilizó la referencia TRAIN completa y NNLS la submatriz de genes mapeados, sin reoptimizar marcadores. En la ampliación se utilizaron conteos STAR; la normalización NNLS empleó la biblioteca original completa. Las predicciones se normalizaron a suma uno. Se obtuvieron 18.666 estimaciones (1.037 × 9 × 2), sin advertencias de MuSiC y con todos los controles KKT de NNLS satisfechos. Estos controles acreditan ejecución numérica, no exactitud biológica.
+
+```{r efig}
+cat(fig(paste0(V7,'figuras/REV06cd_F04_composicion_individual.png'),'Figura 9. Composición estimada en 1.037 pacientes adicionales; mismo orden de muestras en ambos métodos.',105))
+z <- co[,c('metodo','tipo_celular','media_pct','porcentaje_ceros')]
+a <- z[z$metodo=='MuSiC_counts',]; b <- z[z$metodo=='NNLS425_counts',]; b <- b[match(a$tipo_celular,b$tipo_celular),]
+stopifnot(nrow(a)==9,nrow(b)==9,!anyNA(b$media_pct))
+tab(data.frame(Población=a$tipo_celular,`MuSiC media (%)`=num(a$media_pct),`NNLS media (%)`=num(b$media_pct),`MuSiC ceros (%)`=num(a$porcentaje_ceros,1),`NNLS ceros (%)`=num(b$porcentaje_ceros,1),check.names=FALSE))
+```
+
+**Interpretación.** Ambos métodos estimaron predominio estromal, con discrepancias cuantitativas importantes. La mediana de TV entre métodos fue 0,351 (escala 0–1), y el R² interno mediano de MuSiC fue 0,124 (118 negativos). NNLS estimó cero componente maligno en 480 pacientes y MuSiC cero linfocitos T en 950 (umbral operativo ≤10⁻⁸). Los ceros no demuestran ausencia biológica.
+
+**Sensibilidades complementarias.** En el piloto de 50 pacientes, el cambio de Counts a TPM alteró sustancialmente las estimaciones (medianas TV por unidad: 0,441 MuSiC y 0,488 NNLS). La sensibilidad TPM no se extendió a la cohorte adicional. En GSE255359 se aplicaron las referencias congeladas a 76 muestras BASE con conteos y armonización específica (436 marcadores NNLS mapeados); se reservaron 32 POST. No se dispuso de variables tumorales individuales suficientes para repetir los contrastes. El R² mediano de MuSiC fue 0,318 y la TV entre métodos 0,496. Un ajuste transcriptómico mayor no implica mayor concordancia celular. No se realizó selección de modelos con estos resultados. [Fuente GEO GSE255359](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE255359).
+
+:::
+
+::: {.report-page}
+## 7. Contrastes externos y asociación molecular
+
+**Métodos.** Se cruzaron datos de pureza ABSOLUTE [5] y TILs histológicos de Saltz [6], recuperados de Tran [4], por vial; PAM50 se cruzó por muestra primaria, excluyendo discordancias de vial conocidas. Se evaluaron cuatro correlaciones de Spearman principales, con IC95 % bootstrap por paciente (2.000 remuestreos) y ajuste BH. Se repitieron los contrastes sin alertas QC y, cuando correspondía, con coincidencia exacta. Cancer Epithelial se contrastó con ABSOLUTE y B-cells + T-cells con TILs (sin plasmablastos). Las escalas no constituyen mediciones equivalentes de proporciones celulares.
+
+```{r ext}
+z <- cr[cr$subset=='all_matched',]
+stopifnot(nrow(z)==4)
+tab(data.frame(Método=mod(z$model),Contraste=z$variable,N=z$n,`Rho [IC95%]`=ci(z$rho,z$IC95_low,z$IC95_high),`p BH`=pfmt(z$p_BH),check.names=FALSE))
+cat('<div class="pair">',fig(paste0(V6,'figuras/REV06_F01_ABSOLUTE.png'),'Figura 10. Componente maligno estimado y pureza ABSOLUTE.',76),fig(paste0(V6,'figuras/REV06_F02_TILs.png'),'Figura 11. B+T estimado frente a TILs en su escala publicada.',76),'</div>')
+```
+
+**Resultados.** Las cuatro asociaciones fueron positivas; la de MuSiC con ABSOLUTE fue de magnitud moderada y se mantuvo sin alertas QC (ρ = 0,527). Las asociaciones con TILs fueron bajas. En los 850 pacientes con TILs, MuSiC estimó B+T nulo en 704 (82,8 %) y NNLS en 596 (70,1 %). Entre las estimaciones positivas, las correlaciones fueron 0,196 y 0,073, respectivamente; este contraste es descriptivo y está condicionado por selección y restricción del rango. En el piloto, las correlaciones con conteos fueron de igual dirección; los resultados TPM del piloto se consideran sensibilidad retrospectiva, no elección confirmada del método.
+
+**PAM50.** Se caracterizaron 806 pacientes (LumA 405, LumB 183, Her2 64, Basal 132, Normal-like 22). Se compararon los cuatro subtipos principales (n = 784) mediante Kruskal–Wallis, eta cuadrado basado en H y ajuste BH de cuatro contrastes. Normal-like fue descriptivo y no equivale a tejido sano. Las comparaciones post-hoc Wilcoxon fueron exploratorias (BH sobre 24 contrastes).
+
+```{r pamfig}
+z <- kw[kw$subset=='all_matched',]
+stopifnot(nrow(z)==4,all(z$n==784))
+tab(data.frame(Método=mod(z$model),Variable=z$outcome,H=num(z$H),`Eta2 H`=num(z$eta2_H,3),`p BH`=pfmt(z$p_BH),check.names=FALSE))
+cat(fig(paste0(V6,'figuras/REV06_F04_PAM50.png'),'Figura 12. Composición estimada según PAM50; Normal-like exclusivamente descriptivo.',102))
+```
+
+Se observaron diferencias en las cuatro distribuciones, con tamaños del efecto modestos. Ambos métodos estimaron mayor mediana maligna en LumB que en LumA (MuSiC: +15,30 pp; NNLS: +9,72 pp). Para B+T, las diferencias de rangos incluyen cambios en la frecuencia de estimaciones positivas; no implican necesariamente diferencias de medianas. PAM50 deriva de expresión génica y no constituye una medición independiente de composición.
+
+**Ajustes exploratorios.** Se residualizaron rangos por edad, estadio y preservación registrada (M1), agregando PAM50 en M2. Se emplearon casos completos e IC95 % bootstrap; no se imputaron datos. La correlación no ajustada se calculó sobre los mismos casos que cada ajuste.
+
+```{r ajustestab}
+z <- adj[adj$especificacion=='M2',]
+stopifnot(nrow(z)==4)
+tab(data.frame(Método=mod(z$model),Contraste=z$variable,N=z$n,`Rho sin ajuste`=num(z$rho_no_ajustado_mismos_casos,3),`Rho parcial [IC95%]`=ci(z$rho_parcial,z$IC95_low,z$IC95_high),check.names=FALSE))
+```
+
+La asociación MuSiC–ABSOLUTE permaneció estable (0,506 a 0,495 en los mismos 732 pacientes). Las asociaciones con TILs se atenuaron y fueron bajas. No se realizó una comparación formal de correlaciones entre métodos ni un análisis causal. Histología no se incluyó en estos ajustes.
+
+:::
+
+::: {.report-page}
+## 8. Discusión, limitaciones y conclusiones (F)
+
+**Precisión y contraste de hipótesis.** La evaluación con ocho donantes TEST independientes demuestra que el procedimiento puede estimar composiciones conocidas, pero su rendimiento es heterogéneo. El menor MAE simulado de MuSiC no se acompañó de menor RMSE ni de superioridad estadística demostrada respecto del basal. El bootstrap por donante evita tratar mezclas repetidas como observaciones independientes. La escasez de perfiles y la semejanza entre tipos limitan la identificabilidad: el sesgo positivo de B-cells, incluso en mezclas sin células B observadas, muestra por qué un buen error global o una firma diferencial no garantizan precisión por población [1–4]. La selección de método se realizó en TRAIN; no se modificó la hipótesis tras conocer TEST.
+
+**Transferencia a bulk.** El RNA-seq bulk de tejido completo y el scRNA-seq de células disociadas difieren en captura, composición, contribución de RNA por célula y cuantificación. Una población escasa, ausente de la referencia o con perfil alterado puede contribuir a soluciones ambiguas. Los genes compartidos y la representatividad de la referencia condicionan el ajuste; TPM no elimina automáticamente las diferencias entre plataformas [2–4]. La ampliación de TCGA reproduce las discrepancias del piloto, y GSE255359 muestra que la transferencia técnica es posible aun con desacuerdo importante entre métodos. Agrupar nueve tipos en cuatro compartimentos redujo la TV mediana de 0,351 a 0,174 en TCGA ampliado; esta reducción es matemáticamente esperable y no demuestra mayor precisión. El compartimento linfoide incluye plasmablastos y no es el mismo desenlace que B+T.
+
+**Coherencia biológica.** La asociación moderada MuSiC–ABSOLUTE, persistente en sensibilidad QC y ajuste exploratorio, indica que la referencia recupera información relacionada con el componente maligno. ABSOLUTE estima pureza mediante información genómica [5]; los TILs histológicos aportan una medida diferente de infiltración [6]. Ninguno proporciona la composición verdadera de las nueve poblaciones. La asociación inmunitaria fue débil y los numerosos ceros limitan la discriminación cuantitativa. Las diferencias según PAM50 apoyan una caracterización exploratoria del microambiente, no una demostración de diferencias celulares verdaderas. Los resultados son compatibles con la heterogeneidad de rendimiento entre poblaciones y pipelines descrita en los estudios de referencia y benchmarking [1–4].
+
+**Limitaciones.** (i) Solo 26 donantes del atlas y ocho TEST; las mezclas pseudobulk no reproducen todas las diferencias del tejido bulk. (ii) Diferencias de captura, disociación, tamaño celular, longitud transcriptómica y genes mapeados; no se conoce la causa única del desacuerdo. (iii) No hay medición independiente de las nueve poblaciones en bulk real; correlación no equivale a calibración. (iv) La ampliación TCGA fue posterior al piloto, con selección por disponibilidad de variables, datos faltantes, preservación desconocida y ajuste exploratorio por casos completos, sin histología; TPM solo se evaluó en el piloto. (v) GSE255359 no permitió contrastes tumorales equivalentes. (vi) Ejecución mixta Kutral/Windows y reconstrucción integral desde datos crudos en un entorno limpio aún no demostrada.
+
+**Conclusión.** Una referencia scRNA-seq multidonante permite estimar proporciones conocidas con precisión variable en pseudobulk y aplicar técnicamente la deconvolución a tumores reales. MuSiC obtuvo un MAE simulado de 7,81 pp frente a 8,45 pp del basal, sin superioridad estadística demostrada. La aplicación a 1.087 pacientes TCGA (50 piloto y 1.037 adicionales) recuperó información asociada a pureza tumoral y PAM50, pero la cuantificación inmunitaria fue limitada. Por tanto, la respuesta a la pregunta del proyecto es favorable en factibilidad y coherencia biológica parcial, no en exactitud clínica. Se requieren mediciones celulares independientes y comparables antes de interpretar las estimaciones como porcentajes celulares reales.
+
+**Reproducibilidad.** El [índice de resultados A–F](INDICE_RESULTADOS.md) concentra los resultados principales y complementarios. El informe se genera a partir de resultados previamente calculados, sin reajustar los modelos. [Repositorio y guía de ejecución](https://github.com/5leyla5/proyecto-RNAseq-bulk).
+
+### Referencias
+<div class="refs">
+
+1. Wu SZ, et al. A single-cell and spatially resolved atlas of human breast cancers. Nat Genet. 2021;53:1334–1347. [doi:10.1038/s41588-021-00911-1](https://doi.org/10.1038/s41588-021-00911-1).
+2. Wang X, et al. Bulk tissue cell type deconvolution with multi-subject single-cell expression reference. Nat Commun. 2019;10:380. [doi:10.1038/s41467-018-08023-x](https://doi.org/10.1038/s41467-018-08023-x).
+3. Avila Cobos F, et al. Benchmarking of cell type deconvolution pipelines for transcriptomics data. Nat Commun. 2020;11:5650. [doi:10.1038/s41467-020-19015-1](https://doi.org/10.1038/s41467-020-19015-1).
+4. Tran KA, et al. Performance of tumour microenvironment deconvolution methods in breast cancer using single-cell simulated bulk mixtures. Nat Commun. 2023;14:5758.[doi:10.1038/s41467-023-41385-5](https://doi.org/10.1038/s41467-023-41385-5).
+5. Carter SL, et al. Absolute quantification of somatic DNA alterations in human cancer. Nat Biotechnol. 2012;30:413–421. [doi:10.1038/nbt.2203](https://doi.org/10.1038/nbt.2203).
+6. Saltz J, et al. Spatial organization and molecular correlation of tumor-infiltrating lymphocytes using deep learning on pathology images. Cell Rep. 2018;23:181–193.e7. [doi:10.1016/j.celrep.2018.03.086](https://doi.org/10.1016/j.celrep.2018.03.086).
+
+</div>
+:::

@@ -510,15 +510,23 @@ p2 <- ggplot(
 ) +
   geom_boxplot(
     fill = "#BDD9E2",
-    outlier.shape = NA
+    outlier.shape = NA,
+    width = 0.55
   ) +
   geom_jitter(
-    width = 0.15,
-    height = 0,
+    position = position_jitter(
+      width = 0.12,
+      height = 0,
+      seed = 20261209
+    ),
     alpha = 0.6,
     size = 1.6
   ) +
-  coord_flip() +
+  scale_y_continuous(
+    breaks = seq(0, 120, 20),
+    expand = expansion(mult = 0)
+  ) +
+  coord_flip(ylim = c(0, 120)) +
   labs(
     title = "Respaldo de los marcadores individuales",
     subtitle = "Porcentaje de contrastes elegibles",
@@ -526,7 +534,20 @@ p2 <- ggplot(
     y = "Respaldo (%)",
     caption = "Epiteliales normales: sin contrastes elegibles."
   ) +
-  tema
+  theme_minimal(base_size = 14) +
+  theme(
+    plot.title = element_text(
+      face = "bold",
+      size = 16
+    ),
+    plot.subtitle = element_text(size = 12),
+    axis.text.y = element_text(size = 12),
+    axis.text.x = element_text(size = 11),
+    axis.title = element_text(size = 13),
+    plot.caption = element_text(size = 10),
+    panel.grid.minor = element_blank(),
+    plot.margin = margin(12, 20, 12, 12)
+  )
 
 inmunes <- detalle[
   detalle$celltype_major == "B-cells" &
@@ -582,7 +603,7 @@ for (nombre in names(graficos)) {
       file.path(figs, paste0(nombre, ".", ext)),
       graficos[[nombre]],
       width = 12,
-      height = 9,
+      height = if (nombre == "02_respaldo_por_marcador") 7 else 9,
       dpi = 300,
       bg = "white"
     )

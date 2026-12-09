@@ -1,0 +1,37 @@
+"dataset","metodo","tipo_celular","n","cero_exacto","cero_operativo","porcentaje_cero_operativo"
+"TCGA-BRCA","MuSiC","Cancer Epithelial",50,4,4,8
+"TCGA-BRCA","MuSiC","Normal Epithelial",50,31,31,62
+"TCGA-BRCA","MuSiC","CAFs",50,0,0,0
+"TCGA-BRCA","MuSiC","Endothelial",50,0,0,0
+"TCGA-BRCA","MuSiC","PVL",50,50,50,100
+"TCGA-BRCA","MuSiC","B-cells",50,45,45,90
+"TCGA-BRCA","MuSiC","T-cells",50,45,45,90
+"TCGA-BRCA","MuSiC","Plasmablasts",50,21,21,42
+"TCGA-BRCA","MuSiC","Myeloid",50,5,5,10
+"TCGA-BRCA","NNLS","Cancer Epithelial",50,26,26,52
+"TCGA-BRCA","NNLS","Normal Epithelial",50,33,33,66
+"TCGA-BRCA","NNLS","CAFs",50,0,0,0
+"TCGA-BRCA","NNLS","Endothelial",50,32,32,64
+"TCGA-BRCA","NNLS","PVL",50,45,45,90
+"TCGA-BRCA","NNLS","B-cells",50,38,38,76
+"TCGA-BRCA","NNLS","T-cells",50,42,42,84
+"TCGA-BRCA","NNLS","Plasmablasts",50,27,27,54
+"TCGA-BRCA","NNLS","Myeloid",50,30,30,60
+"GSE255359","MuSiC","Cancer Epithelial",76,2,2,2.63157894736842
+"GSE255359","MuSiC","Normal Epithelial",76,66,66,86.8421052631579
+"GSE255359","MuSiC","CAFs",76,0,0,0
+"GSE255359","MuSiC","Endothelial",76,0,0,0
+"GSE255359","MuSiC","PVL",76,20,20,26.3157894736842
+"GSE255359","MuSiC","B-cells",76,68,68,89.4736842105263
+"GSE255359","MuSiC","T-cells",76,41,41,53.9473684210526
+"GSE255359","MuSiC","Plasmablasts",76,66,66,86.8421052631579
+"GSE255359","MuSiC","Myeloid",76,66,66,86.8421052631579
+"GSE255359","NNLS","Cancer Epithelial",76,23,23,30.2631578947368
+"GSE255359","NNLS","Normal Epithelial",76,38,38,50
+"GSE255359","NNLS","CAFs",76,1,1,1.31578947368421
+"GSE255359","NNLS","Endothelial",76,24,24,31.5789473684211
+"GSE255359","NNLS","PVL",76,58,58,76.3157894736842
+"GSE255359","NNLS","B-cells",76,70,70,92.1052631578947
+"GSE255359","NNLS","T-cells",76,49,49,64.4736842105263
+"GSE255359","NNLS","Plasmablasts",76,72,72,94.7368421052632
+"GSE255359","NNLS","Myeloid",76,67,67,88.1578947368421

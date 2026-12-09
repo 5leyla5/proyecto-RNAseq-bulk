@@ -1,0 +1,2 @@
+"muestras","tipos","diferencia_maxima","diferencia_media","tolerancia_proporciones","equivalencia_numerica","KKT_primal_OK","KKT_dual_OK","KKT_complementariedad_OK","diferencia_maxima_residuo_relativo"
+76,9,2.06779038336435e-15,1.04372489510666e-16,1e-08,TRUE,76,76,76,2.22044604925031e-16

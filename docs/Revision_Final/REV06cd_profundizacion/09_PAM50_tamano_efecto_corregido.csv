@@ -1,0 +1,13 @@
+"model","subset","outcome","n","min_group","H","p","eta2_H","status","p_BH"
+"MuSiC_counts","all_matched","Cancer_Epithelial",784,64,62.0820995244884,2.11008738283643e-13,0.0757462814416518,"evaluado",8.44034953134572e-13
+"MuSiC_counts","all_matched","B_plus_T",784,64,17.4117468239885,0.000581472777131112,0.0184765984922929,"evaluado",0.000581472777131112
+"MuSiC_counts","sin_alertas_QC","Cancer_Epithelial",749,56,65.4037272896074,4.11146503758157e-14,0.0837633923350435,"evaluado",
+"MuSiC_counts","sin_alertas_QC","B_plus_T",749,56,13.4761870583775,0.00371222767603807,0.0140619960515134,"evaluado",
+"MuSiC_counts","vial_exacto","Cancer_Epithelial",667,54,56.9407500398261,2.6458215551798e-12,0.0813585973451374,"evaluado",
+"MuSiC_counts","vial_exacto","B_plus_T",667,54,14.2053198669034,0.00263858935261813,0.0169009349425391,"evaluado",
+"NNLS425_counts","all_matched","Cancer_Epithelial",784,64,51.8531069116205,3.21894817362813e-11,0.0626321883482314,"evaluado",6.43789634725626e-11
+"NNLS425_counts","all_matched","B_plus_T",784,64,48.6860673804553,1.52144981561525e-10,0.058571881256994,"evaluado",2.02859975415366e-10
+"NNLS425_counts","sin_alertas_QC","Cancer_Epithelial",749,56,54.998597610078,6.87090136624768e-12,0.0697967753155409,"evaluado",
+"NNLS425_counts","sin_alertas_QC","B_plus_T",749,56,38.5122062784427,2.20184680020284e-08,0.0476673909777754,"evaluado",
+"NNLS425_counts","vial_exacto","Cancer_Epithelial",667,54,40.0483869078215,1.04063958772665e-08,0.0558799199212994,"evaluado",
+"NNLS425_counts","vial_exacto","B_plus_T",667,54,43.370801903556,2.05294334781624e-09,0.0608911039269321,"evaluado",
